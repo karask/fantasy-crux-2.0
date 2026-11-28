@@ -1,11 +1,12 @@
 # Available Fantasy Crux illustrations
 
-The collection contains 300 original Vivid Inked Adventure Comic scenes.
+The collection contains 400 original Vivid Inked Adventure Comic scenes.
 
 | Scenes | Content | Image index | Prompts |
 |---|---|---|---|
 | 001–160 | [Last Wagon Company battles and scenery](001-160-last-wagon-and-scenery/originals) | [Index](001-160-last-wagon-and-scenery/image-index.csv) | [Prompts](001-160-last-wagon-and-scenery/prompts.json) |
 | 161–300 | [Scenery and the new cast](161-300-new-scenery-and-cast/originals) | [Index](161-300-new-scenery-and-cast/image-index.csv) | [Prompts](161-300-new-scenery-and-cast/prompts.json) |
+| 301–400 | [Scenery](301-400-scenery/originals) | [Index](301-400-scenery/index.csv) | [Prompts](301-400-scenery/prompts.json) |
 
 The [new character profiles](161-300-new-scenery-and-cast/characters.md) link to scenes 201–210, which provide the visual references for the cast.
 

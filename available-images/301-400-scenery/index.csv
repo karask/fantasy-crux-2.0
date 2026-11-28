@@ -1,0 +1,101 @@
+scene,format,subject,category,original,print_copy,native_pixels,export_pixels,true_source_ppi_at_export_size,enlarged_from_original,bleed_mm
+301,spot,scenery,Craft and household,originals/301-flour-in-the-quern.png,output/a4-scenery-301-400/print/301-flour-in-the-quern.png,1254 × 1254,886 × 886,425,no,0
+302,spot,scenery,Craft and household,originals/302-pigments-for-an-illuminator.png,output/a4-scenery-301-400/print/302-pigments-for-an-illuminator.png,1254 × 1254,886 × 886,425,no,0
+303,spot,scenery,Craft and household,originals/303-the-stained-coopers-block.png,output/a4-scenery-301-400/print/303-the-stained-coopers-block.png,1254 × 1254,886 × 886,425,no,0
+304,panel,scenery,Craft and household,originals/304-the-spinning-loft.png,output/a4-scenery-301-400/print/304-the-spinning-loft.png,1536 × 1024,2008 × 1339,229,yes,0
+305,panel,scenery,Craft and household,originals/305-the-laundry-room.png,output/a4-scenery-301-400/print/305-the-laundry-room.png,1536 × 1024,2008 × 1339,229,yes,0
+306,panel,scenery,Craft and household,originals/306-the-tile-makers-oven.png,output/a4-scenery-301-400/print/306-the-tile-makers-oven.png,1536 × 1024,2008 × 1339,229,yes,0
+307,page,scenery,Craft and household,originals/307-the-granary-loft.png,output/a4-scenery-301-400/print/307-the-granary-loft.png,1055 × 1491,2551 × 3579,124,yes,3
+308,page,scenery,Craft and household,originals/308-the-paper-drying-tower.png,output/a4-scenery-301-400/print/308-the-paper-drying-tower.png,1055 × 1491,2551 × 3579,124,yes,3
+309,spread,scenery,Craft and household,originals/309-the-kiln-valley-at-night.png,output/a4-scenery-301-400/print/309-the-kiln-valley-at-night.png,1491 × 1055,5031 × 3579,88,yes,3
+310,spread,scenery,Craft and household,originals/310-the-dyers-fields.png,output/a4-scenery-301-400/print/310-the-dyers-fields.png,1491 × 1055,5031 × 3579,88,yes,3
+311,spot,scenery,Civic spaces,originals/311-the-town-criers-bell.png,output/a4-scenery-301-400/print/311-the-town-criers-bell.png,1254 × 1254,886 × 886,425,no,0
+312,spot,scenery,Civic spaces,originals/312-window-beneath-the-shutter.png,output/a4-scenery-301-400/print/312-window-beneath-the-shutter.png,1254 × 1254,886 × 886,425,no,0
+313,spot,scenery,Civic spaces,originals/313-an-empty-gaol-cell.png,output/a4-scenery-301-400/print/313-an-empty-gaol-cell.png,1254 × 1254,886 × 886,425,no,0
+314,panel,scenery,Civic spaces,originals/314-morris-board-in-the-cloister.png,output/a4-scenery-301-400/print/314-morris-board-in-the-cloister.png,1536 × 1024,2008 × 1339,229,yes,0
+315,panel,scenery,Civic spaces,originals/315-the-fairground-on-monday.png,output/a4-scenery-301-400/print/315-the-fairground-on-monday.png,1536 × 1024,2008 × 1339,229,yes,0
+316,panel,scenery,Civic spaces,originals/316-the-chain-library.png,output/a4-scenery-301-400/print/316-the-chain-library.png,1536 × 1024,2008 × 1339,229,yes,0
+317,page,scenery,Civic spaces,originals/317-the-long-countinghouse.png,output/a4-scenery-301-400/print/317-the-long-countinghouse.png,1055 × 1491,2551 × 3579,124,yes,3
+318,page,scenery,Civic spaces,originals/318-balconies-above-the-stone-lane.png,output/a4-scenery-301-400/print/318-balconies-above-the-stone-lane.png,1055 × 1491,2551 × 3579,124,yes,3
+319,spread,scenery,Civic spaces,originals/319-after-the-candle-vigil.png,output/a4-scenery-301-400/print/319-after-the-candle-vigil.png,1492 × 1054,5031 × 3579,88,yes,3
+320,spread,scenery,Civic spaces,originals/320-the-open-air-theatre-at-low-sun.png,output/a4-scenery-301-400/print/320-the-open-air-theatre-at-low-sun.png,1491 × 1055,5031 × 3579,88,yes,3
+321,spot,scenery,Roads and engineering,originals/321-the-worn-axle-track.png,output/a4-scenery-301-400/print/321-the-worn-axle-track.png,1254 × 1254,886 × 886,425,no,0
+322,spot,scenery,Roads and engineering,originals/322-chain-above-the-moat.png,output/a4-scenery-301-400/print/322-chain-above-the-moat.png,1254 × 1254,886 × 886,425,no,0
+323,spot,scenery,Roads and engineering,originals/323-the-plumb-line.png,output/a4-scenery-301-400/print/323-the-plumb-line.png,1254 × 1254,886 × 886,425,no,0
+324,panel,scenery,Roads and engineering,originals/324-empty-baskets-on-the-ropeway.png,output/a4-scenery-301-400/print/324-empty-baskets-on-the-ropeway.png,1536 × 1024,2008 × 1339,229,yes,0
+325,panel,scenery,Roads and engineering,originals/325-the-dry-branch-of-the-mine.png,output/a4-scenery-301-400/print/325-the-dry-branch-of-the-mine.png,1536 × 1024,2008 × 1339,229,yes,0
+326,panel,scenery,Roads and engineering,originals/326-the-unfinished-pass-gate.png,output/a4-scenery-301-400/print/326-the-unfinished-pass-gate.png,1536 × 1024,2008 × 1339,229,yes,0
+327,page,scenery,Roads and engineering,originals/327-the-hanging-timber-stairs.png,output/a4-scenery-301-400/print/327-the-hanging-timber-stairs.png,1055 × 1491,2551 × 3579,124,yes,3
+328,page,scenery,Roads and engineering,originals/328-walks-inside-the-dam.png,output/a4-scenery-301-400/print/328-walks-inside-the-dam.png,1055 × 1491,2551 × 3579,124,yes,3
+329,spread,scenery,Roads and engineering,originals/329-road-under-the-fallen-colossus.png,output/a4-scenery-301-400/print/329-road-under-the-fallen-colossus.png,1491 × 1055,5031 × 3579,88,yes,3
+330,spread,scenery,Roads and engineering,originals/330-three-cuts-through-the-pass.png,output/a4-scenery-301-400/print/330-three-cuts-through-the-pass.png,1491 × 1055,5031 × 3579,88,yes,3
+331,spot,scenery,Inland waters,originals/331-silt-scales-at-the-bank.png,output/a4-scenery-301-400/print/331-silt-scales-at-the-bank.png,1254 × 1254,886 × 886,425,no,0
+332,spot,scenery,Inland waters,originals/332-the-rust-red-spring.png,output/a4-scenery-301-400/print/332-the-rust-red-spring.png,1254 × 1254,886 × 886,425,no,0
+333,spot,scenery,Inland waters,originals/333-the-upturned-coracle.png,output/a4-scenery-301-400/print/333-the-upturned-coracle.png,1254 × 1254,886 × 886,425,no,0
+334,panel,scenery,Inland waters,originals/334-the-water-meadow-recedes.png,output/a4-scenery-301-400/print/334-the-water-meadow-recedes.png,1536 × 1024,2008 × 1339,229,yes,0
+335,panel,scenery,Inland waters,originals/335-the-tamarack-lake.png,output/a4-scenery-301-400/print/335-the-tamarack-lake.png,1536 × 1024,2008 × 1339,229,yes,0
+336,panel,scenery,Inland waters,originals/336-the-old-rapids-walls.png,output/a4-scenery-301-400/print/336-the-old-rapids-walls.png,1536 × 1024,2008 × 1339,229,yes,0
+337,page,scenery,Inland waters,originals/337-ice-slabs-over-running-water.png,output/a4-scenery-301-400/print/337-ice-slabs-over-running-water.png,1055 × 1491,2551 × 3579,124,yes,3
+338,page,scenery,Inland waters,originals/338-the-streams-last-turn.png,output/a4-scenery-301-400/print/338-the-streams-last-turn.png,1055 × 1491,2551 × 3579,124,yes,3
+339,spread,scenery,Inland waters,originals/339-the-silver-braids.png,output/a4-scenery-301-400/print/339-the-silver-braids.png,1491 × 1055,5031 × 3579,88,yes,3
+340,spread,scenery,Inland waters,originals/340-first-light-on-the-black-lake.png,output/a4-scenery-301-400/print/340-first-light-on-the-black-lake.png,1491 × 1055,5031 × 3579,88,yes,3
+341,spot,scenery,Coast,originals/341-cracked-reed-traps.png,output/a4-scenery-301-400/print/341-cracked-reed-traps.png,1254 × 1254,886 × 886,425,no,0
+342,spot,scenery,Coast,originals/342-the-foam-line.png,output/a4-scenery-301-400/print/342-the-foam-line.png,1254 × 1254,886 × 886,425,no,0
+343,spot,scenery,Coast,originals/343-the-beacon-mirror.png,output/a4-scenery-301-400/print/343-the-beacon-mirror.png,1254 × 1254,886 × 886,425,no,0
+344,panel,scenery,Coast,originals/344-the-mudflat-stakes.png,output/a4-scenery-301-400/print/344-the-mudflat-stakes.png,1536 × 1024,2008 × 1339,229,yes,0
+345,panel,scenery,Coast,originals/345-basalt-barrier-at-sunup.png,output/a4-scenery-301-400/print/345-basalt-barrier-at-sunup.png,1536 × 1024,2008 × 1339,229,yes,0
+346,panel,scenery,Coast,originals/346-the-sheltered-lagoon.png,output/a4-scenery-301-400/print/346-the-sheltered-lagoon.png,1536 × 1024,2008 × 1339,229,yes,0
+347,page,scenery,Coast,originals/347-the-blowhole-below-the-steps.png,output/a4-scenery-301-400/print/347-the-blowhole-below-the-steps.png,1055 × 1491,2551 × 3579,124,yes,3
+348,page,scenery,Coast,originals/348-beacon-shadow-over-the-quay.png,output/a4-scenery-301-400/print/348-beacon-shadow-over-the-quay.png,1055 × 1491,2551 × 3579,124,yes,3
+349,spread,scenery,Coast,originals/349-ice-drift-in-the-sound.png,output/a4-scenery-301-400/print/349-ice-drift-in-the-sound.png,1491 × 1055,5031 × 3579,88,yes,3
+350,spread,scenery,Coast,originals/350-three-cliff-islands-at-daybreak.png,output/a4-scenery-301-400/print/350-three-cliff-islands-at-daybreak.png,1491 × 1055,5031 × 3579,88,yes,3
+351,spot,scenery,Woodland,originals/351-beech-husks-in-the-puddle.png,output/a4-scenery-301-400/print/351-beech-husks-in-the-puddle.png,1254 × 1254,886 × 886,425,no,0
+352,spot,scenery,Woodland,originals/352-brackets-on-the-fallen-trunk.png,output/a4-scenery-301-400/print/352-brackets-on-the-fallen-trunk.png,1254 × 1254,886 × 886,425,no,0
+353,spot,scenery,Woodland,originals/353-the-foresters-cut.png,output/a4-scenery-301-400/print/353-the-foresters-cut.png,1254 × 1254,886 × 886,425,no,0
+354,panel,scenery,Woodland,originals/354-a-still-yard-of-birches.png,output/a4-scenery-301-400/print/354-a-still-yard-of-birches.png,1536 × 1024,2008 × 1339,229,yes,0
+355,panel,scenery,Woodland,originals/355-ferns-along-the-spring-gully.png,output/a4-scenery-301-400/print/355-ferns-along-the-spring-gully.png,1536 × 1024,2008 × 1339,229,yes,0
+356,panel,scenery,Woodland,originals/356-sunlight-after-the-burn.png,output/a4-scenery-301-400/print/356-sunlight-after-the-burn.png,1536 × 1024,2008 × 1339,229,yes,0
+357,page,scenery,Woodland,originals/357-the-coppice-canopy.png,output/a4-scenery-301-400/print/357-the-coppice-canopy.png,1055 × 1491,2551 × 3579,124,yes,3
+358,page,scenery,Woodland,originals/358-hornbeam-above-the-silt.png,output/a4-scenery-301-400/print/358-hornbeam-above-the-silt.png,1055 × 1491,2551 × 3579,124,yes,3
+359,spread,scenery,Woodland,originals/359-the-forest-beyond-the-fireline.png,output/a4-scenery-301-400/print/359-the-forest-beyond-the-fireline.png,1491 × 1055,5031 × 3579,88,yes,3
+360,spread,scenery,Woodland,originals/360-autumn-reservoir.png,output/a4-scenery-301-400/print/360-autumn-reservoir.png,1491 × 1055,5031 × 3579,88,yes,3
+361,spot,scenery,Severe weather,originals/361-gusts-at-the-culvert-mouth.png,output/a4-scenery-301-400/print/361-gusts-at-the-culvert-mouth.png,1254 × 1254,886 × 886,425,no,0
+362,spot,scenery,Severe weather,originals/362-snow-through-the-crossbar.png,output/a4-scenery-301-400/print/362-snow-through-the-crossbar.png,1254 × 1254,886 × 886,425,no,0
+363,spot,scenery,Severe weather,originals/363-hail-on-a-flue-tile.png,output/a4-scenery-301-400/print/363-hail-on-a-flue-tile.png,1254 × 1254,886 × 886,425,no,0
+364,panel,scenery,Severe weather,originals/364-double-rainbow-over-the-pasture.png,output/a4-scenery-301-400/print/364-double-rainbow-over-the-pasture.png,1536 × 1024,2008 × 1339,229,yes,0
+365,panel,scenery,Severe weather,originals/365-a-strike-in-the-open-field.png,output/a4-scenery-301-400/print/365-a-strike-in-the-open-field.png,1536 × 1024,2008 × 1339,229,yes,0
+366,panel,scenery,Severe weather,originals/366-freezing-fog-at-the-empty-mooring.png,output/a4-scenery-301-400/print/366-freezing-fog-at-the-empty-mooring.png,1536 × 1024,2008 × 1339,229,yes,0
+367,page,scenery,Severe weather,originals/367-surge-through-the-freight-arch.png,output/a4-scenery-301-400/print/367-surge-through-the-freight-arch.png,1055 × 1491,2551 × 3579,124,yes,3
+368,page,scenery,Severe weather,originals/368-the-dust-front-at-the-pass.png,output/a4-scenery-301-400/print/368-the-dust-front-at-the-pass.png,1055 × 1491,2551 × 3579,124,yes,3
+369,spread,scenery,Severe weather,originals/369-shelf-cloud-over-the-toll-road.png,output/a4-scenery-301-400/print/369-shelf-cloud-over-the-toll-road.png,1492 × 1054,5031 × 3579,88,yes,3
+370,spread,scenery,Severe weather,originals/370-sundogs-after-the-front.png,output/a4-scenery-301-400/print/370-sundogs-after-the-front.png,1491 × 1055,5031 × 3579,88,yes,3
+371,spot,scenery,Drylands,originals/371-palm-frond-on-white-clay.png,output/a4-scenery-301-400/print/371-palm-frond-on-white-clay.png,1254 × 1254,886 × 886,425,no,0
+372,spot,scenery,Drylands,originals/372-the-glazed-drain-screen.png,output/a4-scenery-301-400/print/372-the-glazed-drain-screen.png,1254 × 1254,886 × 886,425,no,0
+373,spot,scenery,Drylands,originals/373-lattice-shadow-at-midday.png,output/a4-scenery-301-400/print/373-lattice-shadow-at-midday.png,1254 × 1254,886 × 886,425,no,0
+374,panel,scenery,Drylands,originals/374-a-spring-at-the-gypsum-wall.png,output/a4-scenery-301-400/print/374-a-spring-at-the-gypsum-wall.png,1536 × 1024,2008 × 1339,229,yes,0
+375,panel,scenery,Drylands,originals/375-the-rills-below-the-mesa.png,output/a4-scenery-301-400/print/375-the-rills-below-the-mesa.png,1536 × 1024,2008 × 1339,229,yes,0
+376,panel,scenery,Drylands,originals/376-the-wind-tower-at-dusk.png,output/a4-scenery-301-400/print/376-the-wind-tower-at-dusk.png,1536 × 1024,2008 × 1339,229,yes,0
+377,page,scenery,Drylands,originals/377-down-to-the-stepwell.png,output/a4-scenery-301-400/print/377-down-to-the-stepwell.png,1055 × 1491,2551 × 3579,124,yes,3
+378,page,scenery,Drylands,originals/378-the-fountain-under-rain.png,output/a4-scenery-301-400/print/378-the-fountain-under-rain.png,1055 × 1491,2551 × 3579,124,yes,3
+379,spread,scenery,Drylands,originals/379-black-mesas-white-dunes.png,output/a4-scenery-301-400/print/379-black-mesas-white-dunes.png,1491 × 1055,5031 × 3579,88,yes,3
+380,spread,scenery,Drylands,originals/380-the-wadi-from-the-south-rim.png,output/a4-scenery-301-400/print/380-the-wadi-from-the-south-rim.png,1491 × 1055,5031 × 3579,88,yes,3
+381,spot,scenery,Winter,originals/381-frost-on-the-loose-chain.png,output/a4-scenery-301-400/print/381-frost-on-the-loose-chain.png,1254 × 1254,886 × 886,425,no,0
+382,spot,scenery,Winter,originals/382-the-sleet-tile-pattern.png,output/a4-scenery-301-400/print/382-the-sleet-tile-pattern.png,1254 × 1254,886 × 886,425,no,0
+383,spot,scenery,Winter,originals/383-snow-under-the-bridge-ledges.png,output/a4-scenery-301-400/print/383-snow-under-the-bridge-ledges.png,1254 × 1254,886 × 886,425,no,0
+384,panel,scenery,Winter,originals/384-moon-fog-around-the-cairns.png,output/a4-scenery-301-400/print/384-moon-fog-around-the-cairns.png,1536 × 1024,2008 × 1339,229,yes,0
+385,panel,scenery,Winter,originals/385-the-heated-stone-barn.png,output/a4-scenery-301-400/print/385-the-heated-stone-barn.png,1536 × 1024,2008 × 1339,229,yes,0
+386,panel,scenery,Winter,originals/386-steps-under-the-drift.png,output/a4-scenery-301-400/print/386-steps-under-the-drift.png,1536 × 1024,2008 × 1339,229,yes,0
+387,page,scenery,Winter,originals/387-sunlight-in-a-glacier-cleft.png,output/a4-scenery-301-400/print/387-sunlight-in-a-glacier-cleft.png,1055 × 1491,2551 × 3579,124,yes,3
+388,page,scenery,Winter,originals/388-ice-at-the-watergate.png,output/a4-scenery-301-400/print/388-ice-at-the-watergate.png,1055 × 1491,2551 × 3579,124,yes,3
+389,spread,scenery,Winter,originals/389-the-untouched-terraces.png,output/a4-scenery-301-400/print/389-the-untouched-terraces.png,1492 × 1054,5031 × 3579,88,yes,3
+390,spread,scenery,Winter,originals/390-high-moon-over-the-spindrift.png,output/a4-scenery-301-400/print/390-high-moon-over-the-spindrift.png,1492 × 1054,5031 × 3579,88,yes,3
+391,spot,scenery,Wonders,originals/391-the-empty-lantern-in-the-pool.png,output/a4-scenery-301-400/print/391-the-empty-lantern-in-the-pool.png,1254 × 1254,886 × 886,425,no,0
+392,spot,scenery,Wonders,originals/392-sun-halo-in-the-casement.png,output/a4-scenery-301-400/print/392-sun-halo-in-the-casement.png,1254 × 1254,886 × 886,425,no,0
+393,spot,scenery,Wonders,originals/393-the-water-marks-uphill.png,output/a4-scenery-301-400/print/393-the-water-marks-uphill.png,1254 × 1254,886 × 886,425,no,0
+394,panel,scenery,Wonders,originals/394-quiet-glow-of-the-tesserae.png,output/a4-scenery-301-400/print/394-quiet-glow-of-the-tesserae.png,1536 × 1024,2008 × 1339,229,yes,0
+395,panel,scenery,Wonders,originals/395-the-glass-rooted-cave.png,output/a4-scenery-301-400/print/395-the-glass-rooted-cave.png,1536 × 1024,2008 × 1339,229,yes,0
+396,panel,scenery,Wonders,originals/396-the-roof-hole-observatory-v2.png,output/a4-scenery-301-400/print/396-the-roof-hole-observatory-v2.png,1536 × 1024,2008 × 1339,229,yes,0
+397,page,scenery,Wonders,originals/397-red-moon-behind-the-brick-tower.png,output/a4-scenery-301-400/print/397-red-moon-behind-the-brick-tower.png,1055 × 1491,2551 × 3579,124,yes,3
+398,page,scenery,Wonders,originals/398-the-hanging-water-gate.png,output/a4-scenery-301-400/print/398-the-hanging-water-gate.png,1055 × 1491,2551 × 3579,124,yes,3
+399,spread,scenery,Wonders,originals/399-the-suspended-falls.png,output/a4-scenery-301-400/print/399-the-suspended-falls.png,1491 × 1055,5031 × 3579,88,yes,3
+400,spread,scenery,Wonders,originals/400-the-cloud-arch-over-chalk.png,output/a4-scenery-301-400/print/400-the-cloud-arch-over-chalk.png,1492 × 1054,5031 × 3579,88,yes,3
