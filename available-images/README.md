@@ -1,6 +1,6 @@
 # Available Fantasy Crux illustrations
 
-The collection contains 550 original Vivid Inked Adventure Comic scenes.
+The collection contains 650 original Vivid Inked Adventure Comic scenes.
 
 | Scenes | Content | Image index | Prompts |
 |---|---|---|---|
@@ -8,6 +8,7 @@ The collection contains 550 original Vivid Inked Adventure Comic scenes.
 | 161–300 | [Scenery and the new cast](161-300-new-scenery-and-cast/originals) | [Index](161-300-new-scenery-and-cast/image-index.csv) | [Prompts](161-300-new-scenery-and-cast/prompts.json) |
 | 301–400 | [Scenery](301-400-scenery/originals) | [Index](301-400-scenery/index.csv) | [Prompts](301-400-scenery/prompts.json) |
 | 401–550 | [Static portraits of fifteen archetype characters](401-550-class-portraits/originals) | [Index](401-550-class-portraits/index.csv) | [Prompts](401-550-class-portraits/prompts.json) |
+| 551–650 | [Large battles and transparent spots](551-650-battles-and-fillers/originals) | [Index](551-650-battles-and-fillers/index.csv) | [Prompts](551-650-battles-and-fillers/prompts.json) |
 
 The [new character profiles](161-300-new-scenery-and-cast/characters.md) link to scenes 201–210, which provide the visual references for the cast.
 
