@@ -1,0 +1,2468 @@
+[
+  {
+    "id": 551,
+    "slug": "saltford-two-banners",
+    "title": "Saltford at the break of dawn",
+    "participants": "Human river garrison versus an orc border company",
+    "scene": "Above an S-shaped ford, the human shield line reaches across worn stone pilings while the orc vanguard enters from the upstream shallows. Two distinct banners and silhouettes, floodwater curling between formations, crowded far shore, figural action associated with fantasy shields and spears, amber light behind dark violet water.",
+    "creatures": [
+      "orc"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "551-saltford-two-banners.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/orc.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nSaltford at the break of dawn\nHuman river garrison versus an orc border company\nAbove an S-shaped ford, the human shield line reaches across worn stone pilings while the orc vanguard enters from the upstream shallows. Two distinct banners and silhouettes, floodwater curling between formations, crowded far shore, figural action associated with fantasy shields and spears, amber light behind dark violet water.\nReferences after the style anchor provide creature appearance only in the following order: orc.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "96b49ce657c454f8359c6337585b7894f9b489ea37b11fc39948efd3772ff365"
+    ],
+    "original_sha256": "e59ac29441ec01b9d7268b92830ab5bbc4a5187e0d325d0e81d811d416131fa2"
+  },
+  {
+    "id": 552,
+    "slug": "seven-lamps-against-the-demons",
+    "title": "The siege of Seven Lamps",
+    "participants": "Human, elf, dwarf, goblin, orc, and lizardfolk defenders against original fantasy demons",
+    "scene": "At the foot of a cliff, a small mixed-race guard holds a damaged gate beneath seven lit lamps. Upright ember-red demons with obsidian carapaces and thin backward horns spill down the broad outer stair, while additional defenders gather on the lower terrace. Clearly distinguish low predatory demon shapes from the playable peoples. Turquoise twilight against warm firelight.",
+    "creatures": [],
+    "format": "page",
+    "subject": "battle",
+    "file": "552-seven-lamps-against-the-demons.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe siege of Seven Lamps\nHuman, elf, dwarf, goblin, orc, and lizardfolk defenders against original fantasy demons\nAt the foot of a cliff, a small mixed-race guard holds a damaged gate beneath seven lit lamps. Upright ember-red demons with obsidian carapaces and thin backward horns spill down the broad outer stair, while additional defenders gather on the lower terrace. Clearly distinguish low predatory demon shapes from the playable peoples. Turquoise twilight against warm firelight.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fbeb210b163812772ee3a2e6739789bfacff60c84a26c2e0b03bf6dded693fc6"
+  },
+  {
+    "id": 553,
+    "slug": "the-clay-procession",
+    "title": "The clay procession at the White Span",
+    "participants": "Dwarf engineers and goblin bridge wardens versus runaway clay golems",
+    "scene": "From a raised truss, look down over several broad clay golems trampling the empty cargo yard at a stone bridge. Dwarf wardens in ash-grey aprons hold the yard opening while russet-clad goblins guide civilians behind the bridge railing. Strong scale differences, architectural vertical lines and clear paths, harsh midday shadow.",
+    "creatures": [
+      "golem",
+      "goblin",
+      "dwarf"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "553-the-clay-procession.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/golem.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/goblin.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/dwarf.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe clay procession at the White Span\nDwarf engineers and goblin bridge wardens versus runaway clay golems\nFrom a raised truss, look down over several broad clay golems trampling the empty cargo yard at a stone bridge. Dwarf wardens in ash-grey aprons hold the yard opening while russet-clad goblins guide civilians behind the bridge railing. Strong scale differences, architectural vertical lines and clear paths, harsh midday shadow.\nReferences after the style anchor provide creature appearance only in the following order: golem, goblin, dwarf.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "a6293926e4ed592acf36056872152b33aca7d9c0dc68e2fc7de36b8269e845ed",
+      "0ffd8106aa009656c2e32f3d2cfc45cc1ae586c8319f4aadcd4a7cfe99d7438b",
+      "112fe7a0e5863e05d25aff094ea35c32117fdf8d49b75ae7f854c27526b6d325"
+    ],
+    "original_sha256": "acb6bd8a3bbf73af01b4ba9c8c4d9eaf4ca78bf046fc9b94464a80304d2ece90"
+  },
+  {
+    "id": 554,
+    "slug": "three-terraces-of-stone",
+    "title": "The battle for three terraces",
+    "participants": "Human and dwarf hill wardens versus giant clan skirmishers and ogre retainers",
+    "scene": "Three tall cultivated hill terraces rise from foreground to horizon. A six-metre giant pulls at a gateway in the upper background while a giant companion and ogre retainers confront successive ranks of wardens. Keep buildings recognizable and terrain (garden ledges, stone stairs, distant terraces) legible. Pale green hills in rain.",
+    "creatures": [
+      "giant",
+      "ogre"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "554-three-terraces-of-stone.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/giant.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/ogre.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe battle for three terraces\nHuman and dwarf hill wardens versus giant clan skirmishers and ogre retainers\nThree tall cultivated hill terraces rise from foreground to horizon. A six-metre giant pulls at a gateway in the upper background while a giant companion and ogre retainers confront successive ranks of wardens. Keep buildings recognizable and terrain (garden ledges, stone stairs, distant terraces) legible. Pale green hills in rain.\nReferences after the style anchor provide creature appearance only in the following order: giant, ogre.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "30d1fa6ac6ddd58e2c973bc3498b7cf910f7c659a448ae120bdb6e7661679de0",
+      "73959fc2ff79d02939b394006d963dae0092dea6c658f5b880ed2a7ab4649e6d"
+    ],
+    "original_sha256": "0a8d2484ff79b3d64b64dbc20121a647a500541d32fd706a3dcdf847dcc4de4d"
+  },
+  {
+    "id": 555,
+    "slug": "a-sky-of-stingers",
+    "title": "A sky of stingers",
+    "participants": "Mixed human, orc, and goblin watch versus a flight of wyverns",
+    "scene": "A dark two-legged wyvern banks low over a hill town’s slant roofs with its venomous tail visible. Shield bearers and archers hold different heights of the crooked street and upper walls. Further wyverns cut angular shapes above the bell loft in a pale ochre sky. Readable vertical levels and several separate figures.",
+    "creatures": [
+      "wyvern"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "555-a-sky-of-stingers.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/wyvern.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nA sky of stingers\nMixed human, orc, and goblin watch versus a flight of wyverns\nA dark two-legged wyvern banks low over a hill town’s slant roofs with its venomous tail visible. Shield bearers and archers hold different heights of the crooked street and upper walls. Further wyverns cut angular shapes above the bell loft in a pale ochre sky. Readable vertical levels and several separate figures.\nReferences after the style anchor provide creature appearance only in the following order: wyvern.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "58100c53fd674f1dfdf802ff04d71477ff35c410ab5ba09903ce9ba5c3f21b7b"
+    ],
+    "original_sha256": "88687472138dcf641a1318033b1b101bfe024f44e96f30f24a8ecd87d4478565"
+  },
+  {
+    "id": 556,
+    "slug": "the-tomb-army-advances",
+    "title": "The tomb army advances",
+    "participants": "Human escorts and orc grave wardens versus a mummy and its skeleton retinue",
+    "scene": "From halfway up the monumental burial stair, look down as an intelligent mummy marches behind a wave of skeletons spreading toward living wardens. The defenders are backlit by the muted light of a few sheltered braziers. Square tomb openings, wide tiered stairs, lapis stone and ivory bone.",
+    "creatures": [
+      "skeleton",
+      "mummy"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "556-the-tomb-army-advances.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/skeleton.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/mummy.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe tomb army advances\nHuman escorts and orc grave wardens versus a mummy and its skeleton retinue\nFrom halfway up the monumental burial stair, look down as an intelligent mummy marches behind a wave of skeletons spreading toward living wardens. The defenders are backlit by the muted light of a few sheltered braziers. Square tomb openings, wide tiered stairs, lapis stone and ivory bone.\nReferences after the style anchor provide creature appearance only in the following order: skeleton, mummy.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "13cf27d6394cc7868ca625f98052131e69a770b9ef775cbe40063a44a237e02f",
+      "86956aaa0c02766e8770bd1275d193e69908f3932ceed1595453af31dac1f3a0"
+    ],
+    "original_sha256": "51edd0c5758c6b6f902b5e77b6a1ae08f1be7703bab862067b1083a428095baa"
+  },
+  {
+    "id": 557,
+    "slug": "the-webbed-greenward",
+    "title": "The webbed Greenward",
+    "participants": "Elven woodland wardens and a dryad versus giant spiders",
+    "scene": "Vertical composition under an immense canopy. A dryad and two distinct woodland wardens hold a shallow root bridge as more wardens come through a cedar aisle below. Several horse-sized spiders move through strong diagonal webs between widely spaced trunks. Jade leaf masses and the dark purple evening beneath them.",
+    "creatures": [
+      "giant-spider",
+      "dryad",
+      "elf"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "557-the-webbed-greenward.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/giant-spider.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/dryad.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/elf.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe webbed Greenward\nElven woodland wardens and a dryad versus giant spiders\nVertical composition under an immense canopy. A dryad and two distinct woodland wardens hold a shallow root bridge as more wardens come through a cedar aisle below. Several horse-sized spiders move through strong diagonal webs between widely spaced trunks. Jade leaf masses and the dark purple evening beneath them.\nReferences after the style anchor provide creature appearance only in the following order: giant-spider, dryad, elf.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "2a8b827b46472d974d198461bd4fbe38ff9dfeccf32724560e2515d262c6c27e",
+      "86bff0bed603f2b02faa870276aa919317bb90dbf95d301504d3d5fd1765495a",
+      "928eb29f03eef52d32da72ce0cd9b75979ba56e18a5cd10d27843e9c8f327347"
+    ],
+    "original_sha256": "95ffd0205328ff1a8d3c0127a6b5ba9912938d3b9e761f4ff848766ba91a77ff"
+  },
+  {
+    "id": 558,
+    "slug": "when-the-flood-takes-shape",
+    "title": "When the flood takes shape",
+    "participants": "Lizardfolk pilots and human ferrymen versus water elementals",
+    "scene": "An aerial-oblique view over a flooded street at the river port. Rows of lizardfolk and human boat crews form a lit path along a raised causeway while enormous bluish water elementals rise from separate drowned courtyards. Extremely clear bright roof and water separation, flecks of warm copper light.",
+    "creatures": [
+      "elemental",
+      "lizardfolk"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "558-when-the-flood-takes-shape.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/elemental.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/lizardfolk.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nWhen the flood takes shape\nLizardfolk pilots and human ferrymen versus water elementals\nAn aerial-oblique view over a flooded street at the river port. Rows of lizardfolk and human boat crews form a lit path along a raised causeway while enormous bluish water elementals rise from separate drowned courtyards. Extremely clear bright roof and water separation, flecks of warm copper light.\nReferences after the style anchor provide creature appearance only in the following order: elemental, lizardfolk.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "4dcd54d26e4409255132a1786e189df2b2aad0834675f9eec0e52c20d0586623",
+      "65b3afb795c8c8453ee7fd6932105a6bbea573e5b4f97a6babfcf9af9c9e2752"
+    ],
+    "original_sha256": "e9bfd02c4fa5fdd3a39149896b7899a9ccb7bd9d2619735f4dd0d387114fbe5d"
+  },
+  {
+    "id": 559,
+    "slug": "the-raucous-aerie",
+    "title": "The raucous aerie",
+    "participants": "Griffins and elven cliff sentries versus a flock of harpies",
+    "scene": "Several griffins with eagle heads and lion hindquarters fly beneath the rocky aerie ledges as harpy flocks plummet from a cold layered sky. Elf sentries stand on a long clear ledge with silver-brown banners. Keep griffins sharply distinguished from the smaller humanlike harpies and emphasize the height and empty air.",
+    "creatures": [
+      "griffin",
+      "harpy"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "559-the-raucous-aerie.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/griffin.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/harpy.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe raucous aerie\nGriffins and elven cliff sentries versus a flock of harpies\nSeveral griffins with eagle heads and lion hindquarters fly beneath the rocky aerie ledges as harpy flocks plummet from a cold layered sky. Elf sentries stand on a long clear ledge with silver-brown banners. Keep griffins sharply distinguished from the smaller humanlike harpies and emphasize the height and empty air.\nReferences after the style anchor provide creature appearance only in the following order: griffin, harpy.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "68478009f94ffbe6ca2f28f1fc4dbc8d758093963b4824da5eaac208a144291b",
+      "c941c1289f28eb416a0a639764b206719b4a3f6033ef7f9c2b394c7a59aa1477"
+    ],
+    "original_sha256": "9154ef428621f3def2890dfa3c129957d6f5899dd01843cd49a5b788b3b0724d"
+  },
+  {
+    "id": 560,
+    "slug": "wild-moon-over-the-folds",
+    "title": "Wild moon over the folds",
+    "participants": "Dwarf, goblin, and human hill militia versus a pack of werewolves",
+    "scene": "Pale moon at the top of a chalk valley with irregular stone sheepfolds and divided terraces. Several large werewolves in full wolf form charge on four canine paws from the far side toward mixed militia shield lines. Each wolf has four distinctly animal legs and no human posture, clothing or hands. Silver and deep indigo with violet grass.",
+    "creatures": [
+      "wolf"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "560-wild-moon-over-the-folds.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/wolf.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nWild moon over the folds\nDwarf, goblin, and human hill militia versus a pack of werewolves\nPale moon at the top of a chalk valley with irregular stone sheepfolds and divided terraces. Several large werewolves in full wolf form charge on four canine paws from the far side toward mixed militia shield lines. Each wolf has four distinctly animal legs and no human posture, clothing or hands. Silver and deep indigo with violet grass.\nReferences after the style anchor provide creature appearance only in the following order: wolf.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "a2f62798411e9a335aaf4d970b8e8c9d7784c7e7bd46c265a68f0238ed77871f"
+    ],
+    "original_sha256": "e0b13d293b6d5e26b4602b5b0b9adb0cb00b52e2eceb7ab27cfd36b67a1fbaec"
+  },
+  {
+    "id": 561,
+    "slug": "trolls-at-the-lock",
+    "title": "Trolls at the old lock",
+    "participants": "Goblin boat crews and human escort companies versus trolls",
+    "scene": "Looking along parallel channels of a huge river lock, several trolls push straight out of the cold water onto the lower dock. Small separate units of escorts and goblin boat crews protect the torch-lit footpath along the gate stair. Sharp orange pools of light on damp teal timbers.",
+    "creatures": [
+      "troll",
+      "goblin"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "561-trolls-at-the-lock.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/troll.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/goblin.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nTrolls at the old lock\nGoblin boat crews and human escort companies versus trolls\nLooking along parallel channels of a huge river lock, several trolls push straight out of the cold water onto the lower dock. Small separate units of escorts and goblin boat crews protect the torch-lit footpath along the gate stair. Sharp orange pools of light on damp teal timbers.\nReferences after the style anchor provide creature appearance only in the following order: troll, goblin.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "2d5517f779346ba5ee32c58332e79de5bd989aeaf46c5823c5954fbff16ce75f",
+      "0ffd8106aa009656c2e32f3d2cfc45cc1ae586c8319f4aadcd4a7cfe99d7438b"
+    ],
+    "original_sha256": "92f3acb4acfb9eab7f42b86f4fca63fc69e824e027f093d408abe86e58eafe2f"
+  },
+  {
+    "id": 562,
+    "slug": "the-pass-of-white-flame",
+    "title": "The pass of white flame",
+    "participants": "Human, elf, and dwarf pass guards versus original rime demons",
+    "scene": "Across a winter pass, massive pale nonhuman rime demons with jagged ice-like silhouettes and unlit bluish faces descend between dark firs, silhouetted against a wind-whipped sky. A near column of bundled mixed guards holds the front of the snow-swept stone rail. Distinct crisp dark cloaks and no blurry fog at focal contacts.",
+    "creatures": [],
+    "format": "page",
+    "subject": "battle",
+    "file": "562-the-pass-of-white-flame.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe pass of white flame\nHuman, elf, and dwarf pass guards versus original rime demons\nAcross a winter pass, massive pale nonhuman rime demons with jagged ice-like silhouettes and unlit bluish faces descend between dark firs, silhouetted against a wind-whipped sky. A near column of bundled mixed guards holds the front of the snow-swept stone rail. Distinct crisp dark cloaks and no blurry fog at focal contacts.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0c0ef776e8f26de4a9c9bb981e9773c4c9553e9a6a57dc73dcdaa1c43b94fd80"
+  },
+  {
+    "id": 563,
+    "slug": "serpent-between-the-galleys",
+    "title": "The serpent between the galleys",
+    "participants": "Merfolk and lizardfolk crews with human marines versus a sea serpent and its young",
+    "scene": "A high view down the rigging of a wooden galley: the main sea serpent arches between three ships while two much smaller serpents surface farther out. Reptilian pilots, merfolk heads above water, and deck marines are distinct across bounding lines of deck and sea. Bronze sails, pale turquoise surf.",
+    "creatures": [
+      "sea-serpent",
+      "merfolk",
+      "lizardfolk"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "563-serpent-between-the-galleys.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/sea-serpent.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/merfolk.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/lizardfolk.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe serpent between the galleys\nMerfolk and lizardfolk crews with human marines versus a sea serpent and its young\nA high view down the rigging of a wooden galley: the main sea serpent arches between three ships while two much smaller serpents surface farther out. Reptilian pilots, merfolk heads above water, and deck marines are distinct across bounding lines of deck and sea. Bronze sails, pale turquoise surf.\nReferences after the style anchor provide creature appearance only in the following order: sea-serpent, merfolk, lizardfolk.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "6e930ec3d539c4f260bdae84f5fc2f2f66e191049c77fd6e2cbd1a44c69548de",
+      "3f8b68cf6b41fb0603e7f2b4c1bed527766a9392c8345d2727f3bd4a43d9c11b",
+      "65b3afb795c8c8453ee7fd6932105a6bbea573e5b4f97a6babfcf9af9c9e2752"
+    ],
+    "original_sha256": "1969e27d8b8ee2ee22d5a6116a5dabe3e098f6536f4eddbe9b9d6643c81b4086"
+  },
+  {
+    "id": 564,
+    "slug": "the-smoking-kiln-ward",
+    "title": "The smoking kiln ward",
+    "participants": "Dwarf and orc guild crews versus a steam elemental and two flame elementals",
+    "scene": "From an empty overhang, see tiers of red clay kiln roofs, grey passages and sheltered ground. Several broad-shouldered guild crews in work armour retreat in distinct clusters past a bright, faceless steam figure, with smaller flame silhouettes above a pair of low kiln walls. Hard yellow-orange edges against matte smoke grey.",
+    "creatures": [
+      "elemental",
+      "orc",
+      "dwarf"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "564-the-smoking-kiln-ward.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/elemental.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/orc.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/dwarf.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe smoking kiln ward\nDwarf and orc guild crews versus a steam elemental and two flame elementals\nFrom an empty overhang, see tiers of red clay kiln roofs, grey passages and sheltered ground. Several broad-shouldered guild crews in work armour retreat in distinct clusters past a bright, faceless steam figure, with smaller flame silhouettes above a pair of low kiln walls. Hard yellow-orange edges against matte smoke grey.\nReferences after the style anchor provide creature appearance only in the following order: elemental, orc, dwarf.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "4dcd54d26e4409255132a1786e189df2b2aad0834675f9eec0e52c20d0586623",
+      "96b49ce657c454f8359c6337585b7894f9b489ea37b11fc39948efd3772ff365",
+      "112fe7a0e5863e05d25aff094ea35c32117fdf8d49b75ae7f854c27526b6d325"
+    ],
+    "original_sha256": "b3ef3053dc67c212c598209ec688abeec73d51d6b31ea0110fb914f09ffa3499"
+  },
+  {
+    "id": 565,
+    "slug": "the-two-charters",
+    "title": "The battle of the two charters",
+    "participants": "Two rival mixed companies of humans and orcs",
+    "scene": "On an old imperial causeway with cracked milestones, two mixed companies confront one another under banners in very different colors. Horse riders are farther back in autumn haze; in the near foreground a human and an orc in the same colors hold ground next to each other. Their rivals are divided by a stony bank. Earthy chartreuse and wine red.",
+    "creatures": [
+      "horse",
+      "orc"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "565-the-two-charters.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/horse.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/orc.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe battle of the two charters\nTwo rival mixed companies of humans and orcs\nOn an old imperial causeway with cracked milestones, two mixed companies confront one another under banners in very different colors. Horse riders are farther back in autumn haze; in the near foreground a human and an orc in the same colors hold ground next to each other. Their rivals are divided by a stony bank. Earthy chartreuse and wine red.\nReferences after the style anchor provide creature appearance only in the following order: horse, orc.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "3f0114b55782444700e6f60b4c67e249e88a0160d2b197c188299485383de70f",
+      "96b49ce657c454f8359c6337585b7894f9b489ea37b11fc39948efd3772ff365"
+    ],
+    "original_sha256": "f43cdccd3f9a5f8af1611b2198c3e8dc0971f5e9c67cfd77204ffc45bc074055"
+  },
+  {
+    "id": 566,
+    "slug": "the-gargoyle-curfew",
+    "title": "The gargoyle curfew",
+    "participants": "Town watch of humans, elves, and goblins versus grey gargoyles",
+    "scene": "The roof valleys of a walled town rise through rain to a tall bell loft. Several distinct stone-grey winged humanoids are in the sky and on roofs, while mixed town watch clusters hold the lit routes between towers. The dark rain pattern is inky and graphic. Visible grey gargoyle wings without feathers.",
+    "creatures": [
+      "gargoyle"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "566-the-gargoyle-curfew.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/gargoyle.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe gargoyle curfew\nTown watch of humans, elves, and goblins versus grey gargoyles\nThe roof valleys of a walled town rise through rain to a tall bell loft. Several distinct stone-grey winged humanoids are in the sky and on roofs, while mixed town watch clusters hold the lit routes between towers. The dark rain pattern is inky and graphic. Visible grey gargoyle wings without feathers.\nReferences after the style anchor provide creature appearance only in the following order: gargoyle.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "962f4c3a063bddb42c4733d18cdad7cd1bea02ff6226ae841c680f14c7033a3f"
+    ],
+    "original_sha256": "5fd863b762e9bde4e7bec9368c3a4c825aaf0a8d10dccdf7a45df885c483f055"
+  },
+  {
+    "id": 567,
+    "slug": "the-millet-lines",
+    "title": "The millet lines",
+    "participants": "Harvest militia of dwarves, goblins, and humans versus giant ants",
+    "scene": "From a hilltop looking down stacked terraces, dozens of small distant figures hold narrow crop lanes as several pony-sized giant ants come up through broken clay retaining walls. Distinct human-scale silhouettes around fallen millet bundles and visible ant heads. Cream stalks, burnt orange slopes, clear violet cloud-shade.",
+    "creatures": [
+      "giant-ant"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "567-the-millet-lines.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/giant-ant.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe millet lines\nHarvest militia of dwarves, goblins, and humans versus giant ants\nFrom a hilltop looking down stacked terraces, dozens of small distant figures hold narrow crop lanes as several pony-sized giant ants come up through broken clay retaining walls. Distinct human-scale silhouettes around fallen millet bundles and visible ant heads. Cream stalks, burnt orange slopes, clear violet cloud-shade.\nReferences after the style anchor provide creature appearance only in the following order: giant-ant.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "901a432f825777fe9d12bacfd03c53f4f0c89f09c10def70021bebe2b9b00a73"
+    ],
+    "original_sha256": "43a6da2ba4c9f2ca73dccd8f06f26f278c5c085405db1245b025f255c4abab14"
+  },
+  {
+    "id": 568,
+    "slug": "the-dragon-in-the-salt-flats",
+    "title": "The dragon in the salt flats",
+    "participants": "Allied human, orc, elf, and lizardfolk scouts versus an elder dragon",
+    "scene": "Tall composition across shallow tidal salt flats scored with reflections. A full-size flying elder dragon, clearly four legs and two wings, casts a long shadow across ranks of mixed defenders near an abandoned chalk outpost. Front shield bearers, distant scouts and broad water establish scale. Cloud-filtered slate and strip of red sunset.",
+    "creatures": [
+      "dragon"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "568-the-dragon-in-the-salt-flats.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/dragon.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nThe dragon in the salt flats\nAllied human, orc, elf, and lizardfolk scouts versus an elder dragon\nTall composition across shallow tidal salt flats scored with reflections. A full-size flying elder dragon, clearly four legs and two wings, casts a long shadow across ranks of mixed defenders near an abandoned chalk outpost. Front shield bearers, distant scouts and broad water establish scale. Cloud-filtered slate and strip of red sunset.\nReferences after the style anchor provide creature appearance only in the following order: dragon.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "80ea050f97f43e8da3f15b594915d63772340a7c93616af6d2eb05c954458a96"
+    ],
+    "original_sha256": "3fe47ba0fe52b72d66f4f095d5043dd31423b742067156f494257786e0e46066"
+  },
+  {
+    "id": 569,
+    "slug": "under-the-hags-moon",
+    "title": "Under the hag’s moon",
+    "participants": "A company of dwarves, elves, and goblins versus hags and Shade elementals",
+    "scene": "Inside a monumental old mine, hags stand on a broken stone staircase as long black Shade elementals descend into the space. A mixed company’s lamplit ranks occupy a broad lower ledge across clear rock depth, with more silhouettes near old ore rollers. Purple rock and stark yellow shapes of lamp light.",
+    "creatures": [
+      "hag",
+      "elemental"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "569-under-the-hags-moon.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/hag.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/elemental.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nUnder the hag’s moon\nA company of dwarves, elves, and goblins versus hags and Shade elementals\nInside a monumental old mine, hags stand on a broken stone staircase as long black Shade elementals descend into the space. A mixed company’s lamplit ranks occupy a broad lower ledge across clear rock depth, with more silhouettes near old ore rollers. Purple rock and stark yellow shapes of lamp light.\nReferences after the style anchor provide creature appearance only in the following order: hag, elemental.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "5fe6325f775333f5fa8a061be822fa456344d1dbfa2c101a82beb159e68ff784",
+      "4dcd54d26e4409255132a1786e189df2b2aad0834675f9eec0e52c20d0586623"
+    ],
+    "original_sha256": "b630317a97969ca6a1960e0ae540d58bbd4f44788f4ac3bee8ae96258a84784f"
+  },
+  {
+    "id": 570,
+    "slug": "siege-of-the-moon-garden",
+    "title": "Siege of the moon garden",
+    "participants": "A Holy Warrior and a mixed alliance versus a vampire’s undead guard",
+    "scene": "Inside a huge abandoned terraced garden during moonrise, a bright otherworldly champion and allied figures spread along the upper blue path. A vampire in a dark plum coat watches from a distant arch as its zombie and skeleton ranks advance up the broad steps. Distinguish living banners and purposeful poses from the monochrome undead shapes. Copper foliage, blue-black sky.",
+    "creatures": [
+      "holy-warrior",
+      "vampire",
+      "zombie",
+      "skeleton"
+    ],
+    "format": "page",
+    "subject": "battle",
+    "file": "570-siege-of-the-moon-garden.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/holy-warrior.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/vampire.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/zombie.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/skeleton.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nVertical A4 full-page 210:297 trim composition. Stage a few detailed foreground figures, a legible middle-ground clash and many smaller participants in distinct groups behind them. Strong ground plane, clear geography, believable sizes, ample outer edge coverage for 3 mm bleed, important figures within trim. One continuous scene without panel divisions. Non-graphic fictional fantasy action. No graphic injuries.\nSiege of the moon garden\nA Holy Warrior and a mixed alliance versus a vampire’s undead guard\nInside a huge abandoned terraced garden during moonrise, a bright otherworldly champion and allied figures spread along the upper blue path. A vampire in a dark plum coat watches from a distant arch as its zombie and skeleton ranks advance up the broad steps. Distinguish living banners and purposeful poses from the monochrome undead shapes. Copper foliage, blue-black sky.\nReferences after the style anchor provide creature appearance only in the following order: holy-warrior, vampire, zombie, skeleton.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "cc4965b8422ee0b936130d381eac4419a291e884db2c0f9650856288e437f126",
+      "2b2434a3e18e276d19fc81cd2dd1a1dd37ce970244d00673266b36c8be3fa01b",
+      "79accf73eae25385945d809f7901d1277880761c6cbb2572b1fdbf09026ea022",
+      "13cf27d6394cc7868ca625f98052131e69a770b9ef775cbe40063a44a237e02f"
+    ],
+    "original_sha256": "8d4fd77afe22c388538b49e4c629300864555ed73ee0d2abc1c069f8ec0fd73f"
+  },
+  {
+    "id": 571,
+    "slug": "broad-utility-dagger",
+    "category": "Blades",
+    "scene": "A medieval broad utility dagger with a worn ash handle, a small bronze guard and a grey triangular blade pointed down at a slight diagonal.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "571-broad-utility-dagger.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA medieval broad utility dagger with a worn ash handle, a small bronze guard and a grey triangular blade pointed down at a slight diagonal.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "a98452eba1feeadc55eee24533330adf62104a720c18c5f1aa73ae044a86d553"
+  },
+  {
+    "id": 572,
+    "slug": "carvers-knife",
+    "category": "Blades",
+    "scene": "A short medieval carving knife with a gently curved blade and pale bone handle, three-quarter side view.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "572-carvers-knife.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA short medieval carving knife with a gently curved blade and pale bone handle, three-quarter side view.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "212d971e2f2c14703c3231534c23ccfdc9b202b16846b53bdd33a209acbf9bef"
+  },
+  {
+    "id": 573,
+    "slug": "arming-sword",
+    "category": "Blades",
+    "scene": "A straight one-handed medieval arming sword, narrow brown leather grip and simple steel crossguard, diagonal with the complete blade visible.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "573-arming-sword.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA straight one-handed medieval arming sword, narrow brown leather grip and simple steel crossguard, diagonal with the complete blade visible.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "7fe8bf7699e4c14e403bab12adcd60ceb4fd1ae30078bd3ec9bee96ad8e0a5bf"
+  },
+  {
+    "id": 574,
+    "slug": "two-handed-longsword",
+    "category": "Blades",
+    "scene": "A clean, long two-handed sword with a black cord grip, tiny wheel pommel and straight silver blade, oriented almost vertically.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "574-two-handed-longsword.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA clean, long two-handed sword with a black cord grip, tiny wheel pommel and straight silver blade, oriented almost vertically.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "192571d52b4b10b1292d2c87577dd47514a09d19c5680f2ded4352d621460bfd"
+  },
+  {
+    "id": 575,
+    "slug": "broad-falchion",
+    "category": "Blades",
+    "scene": "A broad medieval falchion with a gently rounded blade and grey-blue shadows, dark leather grip, laid diagonally.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "575-broad-falchion.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA broad medieval falchion with a gently rounded blade and grey-blue shadows, dark leather grip, laid diagonally.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b25d4f199395fcaa01cab94ff6227e2969def16fdc8788297c9259561347d9ed"
+  },
+  {
+    "id": 576,
+    "slug": "rapier",
+    "category": "Blades",
+    "scene": "A slender fantasy rapier with a basket-like dark brass hilt, whole from one narrow point to the pommel.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "576-rapier.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA slender fantasy rapier with a basket-like dark brass hilt, whole from one narrow point to the pommel.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1711885761af8d852c386ecee90ada33bec2435ae213b165abec58651998d1bc"
+  },
+  {
+    "id": 577,
+    "slug": "curved-sabre",
+    "category": "Blades",
+    "scene": "A single sweeping cavalry sabre with a blue steel blade and a short russet wrapped hilt, broad curve readable in silhouette.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "577-curved-sabre.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single sweeping cavalry sabre with a blue steel blade and a short russet wrapped hilt, broad curve readable in silhouette.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "82df324210033dfa99b2b0b60be76623c301d34c776490959c855a5d9dddd94b"
+  },
+  {
+    "id": 578,
+    "slug": "field-sickle",
+    "category": "Blades",
+    "scene": "A medieval harvesting sickle with a short wooden grip and a slim moon-shaped dark steel blade, seen from slightly above.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "578-field-sickle.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA medieval harvesting sickle with a short wooden grip and a slim moon-shaped dark steel blade, seen from slightly above.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "e4397c730145c3649e1cd7e7b99e401768a7ca73a9d2efd904dd0afd8f153a2d"
+  },
+  {
+    "id": 579,
+    "slug": "knotted-wooden-club",
+    "category": "Other arms",
+    "scene": "A simple old knotted wooden club made of one curved branch, bark on the handle and thick blunt upper part.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "579-knotted-wooden-club.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA simple old knotted wooden club made of one curved branch, bark on the handle and thick blunt upper part.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "9db480addbfddc24773ed8a82378a7f70ce6936ad87322454d7f0784d611e4e7"
+  },
+  {
+    "id": 580,
+    "slug": "flanged-mace",
+    "category": "Other arms",
+    "scene": "A single plain medieval flanged mace with a dark grey head, a short round wooden grip and a tiny copper cap.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "580-flanged-mace.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single plain medieval flanged mace with a dark grey head, a short round wooden grip and a tiny copper cap.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "bb0d3f78249b1d99211b44c144a5bc17a8ca748844ff4621cc5a672f5449cf24"
+  },
+  {
+    "id": 581,
+    "slug": "short-war-hammer",
+    "category": "Other arms",
+    "scene": "A compact medieval war hammer with a squared dark iron head, ash handle and three restrained forging marks in the ink art.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "581-short-war-hammer.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA compact medieval war hammer with a squared dark iron head, ash handle and three restrained forging marks in the ink art.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "df3750c6970761d719cd7fb50bf587eb03d9a4481289bf96b9e0f76adf158463"
+  },
+  {
+    "id": 582,
+    "slug": "bearded-axe",
+    "category": "Other arms",
+    "scene": "A small bearded axe with a broad dark blue steel head and an ochre wood handle, diagonal profile.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "582-bearded-axe.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small bearded axe with a broad dark blue steel head and an ochre wood handle, diagonal profile.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "e33f0a9a9e67a25e6caed3a17f96ab2ab16ab74fceb082ca5461f605068044ee"
+  },
+  {
+    "id": 583,
+    "slug": "leaf-headed-spear",
+    "category": "Other arms",
+    "scene": "A simple leaf-headed iron spear on a long straight hazel shaft, tip and butt exactly within frame.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "583-leaf-headed-spear.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA simple leaf-headed iron spear on a long straight hazel shaft, tip and butt exactly within frame.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "d7cea65d9abbcb74dbe9d2dc743adfcc418f01d902b5b6f69f4ec0b042443c8c"
+  },
+  {
+    "id": 584,
+    "slug": "weathered-poleaxe",
+    "category": "Other arms",
+    "scene": "A medieval poleaxe with a curved silver axe head on a dark weathered oak shaft, whole item diagonally oriented.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "584-weathered-poleaxe.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA medieval poleaxe with a curved silver axe head on a dark weathered oak shaft, whole item diagonally oriented.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f3a4689eae3b1d28256680148844588f9a30b72b7c3c051ecd20274f78d423a8"
+  },
+  {
+    "id": 585,
+    "slug": "unstrung-longbow",
+    "category": "Other arms",
+    "scene": "An unstrung wooden longbow with a pale sapwood strip, a brown leather grip and no arrow, gracefully curved in silhouette.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "585-unstrung-longbow.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn unstrung wooden longbow with a pale sapwood strip, a brown leather grip and no arrow, gracefully curved in silhouette.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "317aa89530423fa8ae4597a7c83f781c022f07fc2c0780d6dd462496ca48b280"
+  },
+  {
+    "id": 586,
+    "slug": "unloaded-crossbow",
+    "category": "Other arms",
+    "scene": "A compact unloaded medieval wooden crossbow seen in three-quarter view, no ammunition, with richly toned wood and iron.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "586-unloaded-crossbow.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA compact unloaded medieval wooden crossbow seen in three-quarter view, no ammunition, with richly toned wood and iron.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable. No stray marks at the outer canvas edges.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "a773ab964f67af04391b6b63e72e68cf7d72759b6ccfbf547cac089f486c4ba5"
+  },
+  {
+    "id": 587,
+    "slug": "bossed-round-shield",
+    "category": "Armor and shields",
+    "scene": "A battered round wooden shield with red planks, plain steel center boss and thin leather rim, three-quarter front.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "587-bossed-round-shield.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA battered round wooden shield with red planks, plain steel center boss and thin leather rim, three-quarter front.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "32af57e2e6bd119394a446235f937525fd1ff5eea00c02a0f68b80ab396eeac7"
+  },
+  {
+    "id": 588,
+    "slug": "painted-kite-shield",
+    "category": "Armor and shields",
+    "scene": "A tapered medieval kite shield painted with a plain golden diagonal stripe on dark cobalt, no letters or heraldic animal, three-quarter front.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "588-painted-kite-shield.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA tapered medieval kite shield painted with a plain golden diagonal stripe on dark cobalt, no letters or heraldic animal, three-quarter front.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable. No stray marks at the outer canvas edges.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "303f7fe776a4de199c549529f6ee182d4fc3ae6070831d6547129008845eecc6"
+  },
+  {
+    "id": 589,
+    "slug": "steel-buckler",
+    "category": "Armor and shields",
+    "scene": "A small blackened steel buckler viewed at a shallow tilt, central rounded boss and a few scuffs on a clear rim.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "589-steel-buckler.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small blackened steel buckler viewed at a shallow tilt, central rounded boss and a few scuffs on a clear rim.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0f4fdae87c72783bd2b7b7d19b8fca1b9ab4c25776eed272ad864b8bd1b34689"
+  },
+  {
+    "id": 590,
+    "slug": "open-bronze-helm",
+    "category": "Armor and shields",
+    "scene": "An open-faced bronze medieval helmet with a simple nose guard and slight green patina, empty and in three-quarter view.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "590-open-bronze-helm.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn open-faced bronze medieval helmet with a simple nose guard and slight green patina, empty and in three-quarter view.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "308efa9c8064cbd9a822effe15b11a818eb3c73a8d24475c36832312f25eb593"
+  },
+  {
+    "id": 591,
+    "slug": "leather-archers-glove",
+    "category": "Armor and shields",
+    "scene": "A single weathered soft russet archer’s glove with visible stitched seams, empty and gently folded.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "591-leather-archers-glove.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single weathered soft russet archer’s glove with visible stitched seams, empty and gently folded.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1fedbb8a813082b27cc8e265b469f6870143cd68ca8618e30bd361d283c0a9dd"
+  },
+  {
+    "id": 592,
+    "slug": "iron-gauntlet",
+    "category": "Armor and shields",
+    "scene": "An empty closed medieval iron gauntlet at a diagonal, still articulated fingers and a brown leather cuff.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "592-iron-gauntlet.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn empty closed medieval iron gauntlet at a diagonal, still articulated fingers and a brown leather cuff.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "55055bf04c4609e67d748755de939bd2a05380964656db63b271df0888323fb6"
+  },
+  {
+    "id": 593,
+    "slug": "folded-mail-coif",
+    "category": "Armor and shields",
+    "scene": "A folded empty medieval mail coif with a plain cloth edge, layered steel-grey highlights and strong dark shapes.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "593-folded-mail-coif.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA folded empty medieval mail coif with a plain cloth edge, layered steel-grey highlights and strong dark shapes.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "4f9f0be8d5c7e4762a1c8946577cbc9bcc85cf3b25e15d92d9a49a175a4a64f6"
+  },
+  {
+    "id": 594,
+    "slug": "single-steel-greave",
+    "category": "Armor and shields",
+    "scene": "An empty polished steel greave with three rubbed leather straps, angular front plane and crisp silhouette.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "594-single-steel-greave.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn empty polished steel greave with three rubbed leather straps, angular front plane and crisp silhouette.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "10a72133e045127bc804df2726ca1aaad3719f4aea9b8575bf3bbd26c937323d"
+  },
+  {
+    "id": 595,
+    "slug": "crescent-wizard-staff",
+    "category": "Magic and study",
+    "scene": "An ebony wizard staff topped with a small open brass crescent and a plain dark grip, shown completely tip to butt.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "595-crescent-wizard-staff.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn ebony wizard staff topped with a small open brass crescent and a plain dark grip, shown completely tip to butt.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "9aaef66f45f741714658844604f5c71fe2792f86737c1a4a4fbed9956e5c7e2d"
+  },
+  {
+    "id": 596,
+    "slug": "thornwood-wand",
+    "category": "Magic and study",
+    "scene": "A small knotted thornwood wand with a forked tip, dark green thread around the grip and no magic rays.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "596-thornwood-wand.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small knotted thornwood wand with a forked tip, dark green thread around the grip and no magic rays.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "6fe72bb6f1434efae67f58c46a1ebd8aa16c6728147957f68ed83d155e438585"
+  },
+  {
+    "id": 597,
+    "slug": "closed-spellbook",
+    "category": "Magic and study",
+    "scene": "One heavy closed spellbook with violet leather, brass corner protectors and a tiny plain clasp, in three-quarter view.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "597-closed-spellbook.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne heavy closed spellbook with violet leather, brass corner protectors and a tiny plain clasp, in three-quarter view.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "475351075c97080e5f949b0e7ce7523c59189b64b5e8979971866ce6af16a4be"
+  },
+  {
+    "id": 598,
+    "slug": "open-spellbook",
+    "category": "Magic and study",
+    "scene": "One open old spellbook with thick vellum, narrow non-lettered geometric diagrams and a red ribbon marker, no letters or readable runes.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "598-open-spellbook.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne open old spellbook with thick vellum, narrow non-lettered geometric diagrams and a red ribbon marker, no letters or readable runes.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2618930e098664c1ecaf8ce8a04e85a9e997b73413b79d550ed19ad7ab6405b8"
+  },
+  {
+    "id": 599,
+    "slug": "resting-crystal-orb",
+    "category": "Magic and study",
+    "scene": "A teal glass divination orb in a low three-pronged bronze stand, with angular opaque reflections and no emitted glow.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "599-resting-crystal-orb.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA teal glass divination orb in a low three-pronged bronze stand, with angular opaque reflections and no emitted glow.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b6635e2148427017f473fbc17c9cdc021d0e4ebad64ac5a833ef32d1d3110f8c"
+  },
+  {
+    "id": 600,
+    "slug": "wrapped-charm-stones",
+    "category": "Magic and study",
+    "scene": "Three smooth small flat stones, each incised with a different simple non-letter geometry, held together by coarse cloth and thin red thread.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "600-wrapped-charm-stones.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nThree smooth small flat stones, each incised with a different simple non-letter geometry, held together by coarse cloth and thin red thread.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fb0e7eaf102ae4be4c257fc395d4137572873b09524e9bb2cdb58deb0f04b269"
+  },
+  {
+    "id": 601,
+    "slug": "black-feather-quill",
+    "category": "Magic and study",
+    "scene": "One large charcoal feather quill with a very thin turquoise highlight and a cut pale tip, angled across the square.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "601-black-feather-quill.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne large charcoal feather quill with a very thin turquoise highlight and a cut pale tip, angled across the square.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "774b796b6483bdea8532a9b959484e14feba08a4a8e9812b0f877cfe095edcc9"
+  },
+  {
+    "id": 602,
+    "slug": "etched-copper-talisman",
+    "category": "Magic and study",
+    "scene": "A worn copper talisman with circular non-letter decoration dangling from a simple dark leather cord.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "602-etched-copper-talisman.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA worn copper talisman with circular non-letter decoration dangling from a simple dark leather cord.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fa174abc6ed1a5ac997c7234f48e145875f608d19fc8dcc8830c98272d7b66c4"
+  },
+  {
+    "id": 603,
+    "slug": "dry-human-skull",
+    "category": "Bones and memorials",
+    "scene": "One aged dry human skull, full cranium and upper teeth clearly visible in three-quarter view, no gore, lower jaw absent.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "603-dry-human-skull.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne aged dry human skull, full cranium and upper teeth clearly visible in three-quarter view, no gore, lower jaw absent.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "d4c1091a19de20843f762e785543e274e1e87dce89b9114bf6a7b390e527368c"
+  },
+  {
+    "id": 604,
+    "slug": "weathered-goat-skull",
+    "category": "Bones and memorials",
+    "scene": "One bleached dry goat skull with two curved dark grey horns in three-quarter view, aged and clean.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "604-weathered-goat-skull.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne bleached dry goat skull with two curved dark grey horns in three-quarter view, aged and clean.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "7027e75356b3106d80585a32f337043c20074969631e3958030edd9d5a5cffd3"
+  },
+  {
+    "id": 605,
+    "slug": "bird-skull",
+    "category": "Bones and memorials",
+    "scene": "One small dry corvid skull, slim black beak and pale bone in side profile, no blood or tissue.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "605-bird-skull.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne small dry corvid skull, slim black beak and pale bone in side profile, no blood or tissue.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable. No stray marks at the outer canvas edges.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "8702ba0d5a95b995752fdb04c28fb973e248deb2bd62c70f9ffd4c1a5e5ff034"
+  },
+  {
+    "id": 606,
+    "slug": "long-worn-bone",
+    "category": "Bones and memorials",
+    "scene": "One old pale ivory long animal bone with blunt rounded ends and surface cracks, no gore or tissue.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "606-long-worn-bone.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne old pale ivory long animal bone with blunt rounded ends and surface cracks, no gore or tissue.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f09ff73e8753bbafddef0642dbdd47285a2fdac7f25dd525e884b185af78ea2b"
+  },
+  {
+    "id": 607,
+    "slug": "sealed-funerary-urn",
+    "category": "Bones and memorials",
+    "scene": "An empty dark brown sealed pottery funerary urn with a flat round lid and white geometric band, side three-quarter.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "607-sealed-funerary-urn.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn empty dark brown sealed pottery funerary urn with a flat round lid and white geometric band, side three-quarter.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0a7a068221359aa08d6f8fa7b7433f506b3d96b96e25b5fd06b878aaf9615fca"
+  },
+  {
+    "id": 608,
+    "slug": "old-hourglass",
+    "category": "Bones and memorials",
+    "scene": "A small medieval hourglass in a dark ash frame, warm tan sand and clear faceted glass, isolated single object.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "608-old-hourglass.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small medieval hourglass in a dark ash frame, warm tan sand and clear faceted glass, isolated single object.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2699bbe453c5902d91133ed0ac1b84ff0e0fe7cfa129d53a3410bfc10a21cf07"
+  },
+  {
+    "id": 609,
+    "slug": "small-votive-bell",
+    "category": "Bones and memorials",
+    "scene": "A small muted green-bronze votive bell without lettering, suspended by its short loop of grey leather.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "609-small-votive-bell.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small muted green-bronze votive bell without lettering, suspended by its short loop of grey leather.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "6d1f1ad437c1b5ba63f17263d31af61855271ed09ab71437c42d4ee056bca9a2"
+  },
+  {
+    "id": 610,
+    "slug": "carved-bone-token",
+    "category": "Bones and memorials",
+    "scene": "A single flat carved pale bone token with a sunburst and bevelled edge, lying on a slight diagonal with no supporting plane.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "610-carved-bone-token.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single flat carved pale bone token with a sunburst and bevelled edge, lying on a slight diagonal with no supporting plane.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "90bd0749dd543b4c095298db7ce68d89ba2d9b939bf4286e2c2c6ec4b7c2457e"
+  },
+  {
+    "id": 611,
+    "slug": "lit-beeswax-candle",
+    "category": "Light and travel",
+    "scene": "One short lit beeswax candle with a modest steady flame, gold and amber, slight wax drips and a clean isolated base.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "611-lit-beeswax-candle.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne short lit beeswax candle with a modest steady flame, gold and amber, slight wax drips and a clean isolated base.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "12d90922ce307dac5e4e35ae2008466d7e136cf50a126afff4b14eee686d4320"
+  },
+  {
+    "id": 612,
+    "slug": "hooded-travel-lantern",
+    "category": "Light and travel",
+    "scene": "A small early medieval dark-iron lantern with hinged hood and fine glass panes, warm light contained inside.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "612-hooded-travel-lantern.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small early medieval dark-iron lantern with hinged hood and fine glass panes, warm light contained inside.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "e4f0272172bbc8854db2b0dd7835befa82964671ffc08fe47bc93bf2ccbad1e4"
+  },
+  {
+    "id": 613,
+    "slug": "cloth-bound-torch",
+    "category": "Light and travel",
+    "scene": "An old wooden torch with a cloth wrapping at its head and a small clearly bounded flame, short diagonal composition.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "613-cloth-bound-torch.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn old wooden torch with a cloth wrapping at its head and a small clearly bounded flame, short diagonal composition.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "69bbd6ffdc079fdec24c843d2b5869bf11a8dfe54a42276a8478488f37c03a69"
+  },
+  {
+    "id": 614,
+    "slug": "blue-glass-oil-lamp",
+    "category": "Light and travel",
+    "scene": "A small blue glass oil lamp with a bulbous vessel and bronze spout, unlit, distinctly hand-crafted.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "614-blue-glass-oil-lamp.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small blue glass oil lamp with a bulbous vessel and bronze spout, unlit, distinctly hand-crafted.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "6e9e9e70aebec2b6957929be97cad4b3476fe07d68ffb722dd06381defe75d3a"
+  },
+  {
+    "id": 615,
+    "slug": "pair-of-travelling-boots",
+    "category": "Light and travel",
+    "scene": "A pair of empty worn brown travelling boots with folded cuffs, standing close together as one cutout.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "615-pair-of-travelling-boots.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA pair of empty worn brown travelling boots with folded cuffs, standing close together as one cutout.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "3d9fcfd7dc1f5cb68a675597eea2bb71a486680496274ef771bbc421f6799591"
+  },
+  {
+    "id": 616,
+    "slug": "rolled-bedroll",
+    "category": "Light and travel",
+    "scene": "One tightly rolled muted green wool bedroll with two brown leather straps, compact diagonal.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "616-rolled-bedroll.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne tightly rolled muted green wool bedroll with two brown leather straps, compact diagonal.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "c5550ac683df16dcd7b260859430465f6821b043cda1427a9ad04f5b72b6956f"
+  },
+  {
+    "id": 617,
+    "slug": "coil-of-hemp-rope",
+    "category": "Light and travel",
+    "scene": "A clean coil of pale tan hemp rope with one short end visible, clear inner holes and no supporting background.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "617-coil-of-hemp-rope.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA clean coil of pale tan hemp rope with one short end visible, clear inner holes and no supporting background.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f9cbbd16167d85e8743212e501b5fbc4b292fc49480c779c7df2d1c7ac84c231"
+  },
+  {
+    "id": 618,
+    "slug": "iron-keys-on-a-ring",
+    "category": "Light and travel",
+    "scene": "Three different heavy dark iron keys on one old circular ring, tilted slightly with clear gaps between them.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "618-iron-keys-on-a-ring.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nThree different heavy dark iron keys on one old circular ring, tilted slightly with clear gaps between them.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ba3194b440e53617ae2a7fc8bc2acf5c3cac803cdc0aedc09e0f092e6a597658"
+  },
+  {
+    "id": 619,
+    "slug": "small-miners-pick",
+    "category": "Tools and exploration",
+    "scene": "A medieval miner’s small pick with a wooden shaft and one broad iron head, diagonal with the whole tool visible.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "619-small-miners-pick.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA medieval miner’s small pick with a wooden shaft and one broad iron head, diagonal with the whole tool visible.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "3dd871e24a0342a1b095983239d4c3db4240c33ac146e597f37cf4fe6f41ebd7"
+  },
+  {
+    "id": 620,
+    "slug": "masons-square",
+    "category": "Tools and exploration",
+    "scene": "An L-shaped timber and brass mason’s square with incised non-letter marks, plain and worn.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "620-masons-square.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn L-shaped timber and brass mason’s square with incised non-letter marks, plain and worn.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "af6e194b9d44d78a4073960a3eb137c92ba77fb67f4fc6d42367038d94d06528"
+  },
+  {
+    "id": 621,
+    "slug": "old-folding-compass",
+    "category": "Tools and exploration",
+    "scene": "An open handmade brass navigation compass in a round dark wood case, simple unlettered face with a visible pointed hand.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "621-old-folding-compass.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nAn open handmade brass navigation compass in a round dark wood case, simple unlettered face with a visible pointed hand.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ca080715713e4c27c83c6ac718bf99b88ad01d63553bbeb9fb40d1259f544b8d"
+  },
+  {
+    "id": 622,
+    "slug": "brass-astrolabe",
+    "category": "Tools and exploration",
+    "scene": "A small round brass astrolabe with a pierced geometric frame and hanging loop, no legible text or numbering.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "622-brass-astrolabe.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small round brass astrolabe with a pierced geometric frame and hanging loop, no legible text or numbering.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "3e93d2378c49a410d85abc6df1812e6b802117c9ba4ec69c597a03b0baf4fafb"
+  },
+  {
+    "id": 623,
+    "slug": "quill-in-an-inkpot",
+    "category": "Tools and exploration",
+    "scene": "A pale quill resting in a small black pottery inkpot, isolated together with no spilled ink or surface at the base.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "623-quill-in-an-inkpot.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA pale quill resting in a small black pottery inkpot, isolated together with no spilled ink or surface at the base.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "d2d53b015b03cd27dbc8fb0c819bd8400d8732e352140d43344046368c95834c"
+  },
+  {
+    "id": 624,
+    "slug": "wax-seal-stamp",
+    "category": "Tools and exploration",
+    "scene": "A medieval dark timber seal stamp on its side with a simple embossed blank circle at the brass end.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "624-wax-seal-stamp.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA medieval dark timber seal stamp on its side with a simple embossed blank circle at the brass end.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0b9c5aa72b693a9826e6d2fab72db93cd46776a80d230cdf8b523836db254be8"
+  },
+  {
+    "id": 625,
+    "slug": "tied-parchment-scroll",
+    "category": "Tools and exploration",
+    "scene": "A closed rolled parchment scroll with split ivory tips and a deep scarlet woven tie, mediaeval hand-bound look.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "625-tied-parchment-scroll.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA closed rolled parchment scroll with split ivory tips and a deep scarlet woven tie, mediaeval hand-bound look.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "270895998e24bc73a7a0b140fa84e6d7a118f5b12362cbfaee33b1759d05f3aa"
+  },
+  {
+    "id": 626,
+    "slug": "brass-dividers",
+    "category": "Tools and exploration",
+    "scene": "A simple pair of thin brass dividers slightly open, steel tips, aged patina, no surrounding maps or markings.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "626-brass-dividers.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA simple pair of thin brass dividers slightly open, steel tips, aged patina, no surrounding maps or markings.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "bc6cb9d6531783b26b50cda5b55939b0cd98437b2747402ad49c9db5ed77a800"
+  },
+  {
+    "id": 627,
+    "slug": "chipped-ceramic-flask",
+    "category": "Provisions and remedies",
+    "scene": "One flat green-grey ceramic travel flask with shallow chips around a plain cork and brown carrying loop.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "627-chipped-ceramic-flask.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne flat green-grey ceramic travel flask with shallow chips around a plain cork and brown carrying loop.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "777438e6644365c2bc7d972ca312a62e1d3776e5bb6c5a20fd0ca024b51ad319"
+  },
+  {
+    "id": 628,
+    "slug": "amber-potion-vial",
+    "category": "Provisions and remedies",
+    "scene": "One clear bulbous vial holding amber potion, black wax seal over a cork, clean hard-edged glints.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "628-amber-potion-vial.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne clear bulbous vial holding amber potion, black wax seal over a cork, clean hard-edged glints.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1124d6ff598dc56287a2743e37f38ea20ff1f2659a113c27ac87ce4b45b1bdd0"
+  },
+  {
+    "id": 629,
+    "slug": "herb-pouch",
+    "category": "Provisions and remedies",
+    "scene": "A stitched light leather pouch cinched with a green cord, three dry stems tucked under it as part of the single cutout.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "629-herb-pouch.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA stitched light leather pouch cinched with a green cord, three dry stems tucked under it as part of the single cutout.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "c66c9896051d49654fc8e947867762f25cd93cfc25f1d206fd63a2e19c8b3f5c"
+  },
+  {
+    "id": 630,
+    "slug": "lavender-sprig",
+    "category": "Provisions and remedies",
+    "scene": "One small violet lavender sprig with a thin grey-green stem and crisp clusters of pale blossoms.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "630-lavender-sprig.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne small violet lavender sprig with a thin grey-green stem and crisp clusters of pale blossoms.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "11e6e84f6c7750746ac43365db534de583a0d4a40e5f4f88d2f5b26e720ce21b"
+  },
+  {
+    "id": 631,
+    "slug": "three-red-mushrooms",
+    "category": "Provisions and remedies",
+    "scene": "A tiny cluster of three red-capped storybook woodland mushrooms, joined at their roots, no soil or grass.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "631-three-red-mushrooms.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA tiny cluster of three red-capped storybook woodland mushrooms, joined at their roots, no soil or grass.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "84cd6162daa60ac45dcfb4c0b335806e2bd59a40989e4e2b130a6e6e11f70366"
+  },
+  {
+    "id": 632,
+    "slug": "round-crusty-loaf",
+    "category": "Provisions and remedies",
+    "scene": "One dark round loaf with a golden flour-dusted split crust, three-quarter view, no plate or crumbs around it.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "632-round-crusty-loaf.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne dark round loaf with a golden flour-dusted split crust, three-quarter view, no plate or crumbs around it.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "48deb48091f5fe7d9fad33b1ee2e7ac1a07bac78389ad1df0cf4efba3d12d251"
+  },
+  {
+    "id": 633,
+    "slug": "plain-wooden-tankard",
+    "category": "Provisions and remedies",
+    "scene": "One plain dark oak tankard with worn iron bands and a broad wooden handle, empty.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "633-plain-wooden-tankard.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne plain dark oak tankard with worn iron bands and a broad wooden handle, empty.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f9a9a62c10ef83127f9d7a167d491523bc5b82da4fdf4ed5c5db782334e726b0"
+  },
+  {
+    "id": 634,
+    "slug": "red-apple-with-leaf",
+    "category": "Provisions and remedies",
+    "scene": "One ripe crimson apple with a short curved stem and one green leaf, simple warm and cool shadows.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "634-red-apple-with-leaf.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne ripe crimson apple with a short curved stem and one green leaf, simple warm and cool shadows.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "5ae0cc23c778fac3e4d0f7877d5ce2c81c854e1fecc6221bf043f2461d8464ea"
+  },
+  {
+    "id": 635,
+    "slug": "black-crow",
+    "category": "Small creatures and nature",
+    "scene": "A single black crow seen in still three-quarter profile, complete beak, folded glossy wings and visible unoccupied feet, no perch and no wings outstretched.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "635-black-crow.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single black crow seen in still three-quarter profile, complete beak, folded glossy wings and visible unoccupied feet, no perch and no wings outstretched.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "4bd40ac761d1764566dca615e5d19c86b823c823ec60a32db5c82e2a7bb7b885"
+  },
+  {
+    "id": 636,
+    "slug": "barn-owl",
+    "category": "Small creatures and nature",
+    "scene": "A single small barn owl in front three-quarter standing pose, soft ivory face and brown folded wings, entire body and feet, no branch.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "636-barn-owl.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single small barn owl in front three-quarter standing pose, soft ivory face and brown folded wings, entire body and feet, no branch.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "18ba65f90df1cef11a63fdf45240e4d07350ab6fcfe027c5f95bdee9d71c176a"
+  },
+  {
+    "id": 637,
+    "slug": "field-mouse",
+    "category": "Small creatures and nature",
+    "scene": "A single small brown field mouse in calm side profile with a pale belly, folded paws and one simple curling tail.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "637-field-mouse.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single small brown field mouse in calm side profile with a pale belly, folded paws and one simple curling tail.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "cefd9f3fae42165561b5db70ab7edeb92b49bca1564c17c56c9d12e38aefd563"
+  },
+  {
+    "id": 638,
+    "slug": "curling-hedgehog",
+    "category": "Small creatures and nature",
+    "scene": "A small calm hedgehog seen side-on in a low crouch, face and dark interlocking spines readable.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "638-curling-hedgehog.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small calm hedgehog seen side-on in a low crouch, face and dark interlocking spines readable.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2e9fbca6923cd108119b5657a8a4d8b8e81afafa79655a1ed7a66fff74a6ba93"
+  },
+  {
+    "id": 639,
+    "slug": "night-moth",
+    "category": "Small creatures and nature",
+    "scene": "A single pale grey night moth perched with wings open, fine dark lines on four broad wings and a distinct tiny body.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "639-night-moth.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single pale grey night moth perched with wings open, fine dark lines on four broad wings and a distinct tiny body.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f805cbe03c52ac312cc072fc570fa88c651b673c8f2d71febd8288a295b6de8b"
+  },
+  {
+    "id": 640,
+    "slug": "green-rose-chafer",
+    "category": "Small creatures and nature",
+    "scene": "One dark jade beetle seen from above, angular green sheen, six small black legs and two short antennae.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "640-green-rose-chafer.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne dark jade beetle seen from above, angular green sheen, six small black legs and two short antennae.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "93b65c25175dd1cb9c515491f27e82574c07a2bfad68211420f1deb1c5cc419b"
+  },
+  {
+    "id": 641,
+    "slug": "coiled-viper",
+    "category": "Small creatures and nature",
+    "scene": "A small tan viper at rest in a loose spiral, dark zigzag along its back, little head turned aside, no attack or exposed fangs.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "641-coiled-viper.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA small tan viper at rest in a loose spiral, dark zigzag along its back, little head turned aside, no attack or exposed fangs.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "bbdea87d1405943a40aa6997f147410e9feb29195d39adb659bbe12a0060470e"
+  },
+  {
+    "id": 642,
+    "slug": "amber-land-snail",
+    "category": "Small creatures and nature",
+    "scene": "A single pale brown snail in still profile with a large amber shell, small eye stalks and flat foot clearly drawn.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "642-amber-land-snail.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nA single pale brown snail in still profile with a large amber shell, small eye stalks and flat foot clearly drawn.\nKeep the outer 15% of the square fully clear on every side. The alpha channel is integral to the deliverable. No stray marks at the outer canvas edges.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fb72e07820f1566bb3d701cc7a1cdded1da9e742224430e7a85bba0661d4e224"
+  },
+  {
+    "id": 643,
+    "slug": "tied-coin-purse",
+    "category": "Treasure and fixtures",
+    "scene": "One russet drawstring purse with a dark patched seam, slightly full of coins, no loose pieces or markings.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "643-tied-coin-purse.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne russet drawstring purse with a dark patched seam, slightly full of coins, no loose pieces or markings.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "41c647fe6634cdf2fa494c1494273c3f5538c57bb89e46c6d7fd612d1c7a1ade"
+  },
+  {
+    "id": 644,
+    "slug": "silver-signet-ring",
+    "category": "Treasure and fixtures",
+    "scene": "One broad silver signet ring with a dark indigo stone and an unlettered bevelled mark, three-quarter angle.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "644-silver-signet-ring.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne broad silver signet ring with a dark indigo stone and an unlettered bevelled mark, three-quarter angle.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2c695d55ae03d7ad0a91e7de92196591e6099b7bbffcfe5b777bb42e9dced43c"
+  },
+  {
+    "id": 645,
+    "slug": "faceted-green-gem",
+    "category": "Treasure and fixtures",
+    "scene": "One faceted deep-green gemstone tilted on a corner, three large bright planes with hard ink boundaries.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "645-faceted-green-gem.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne faceted deep-green gemstone tilted on a corner, three large bright planes with hard ink boundaries.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "06c8920ca7b1234591b5200a2ba410dd554dad345489d23cd8fbaa2c614c4082"
+  },
+  {
+    "id": 646,
+    "slug": "low-brass-crown",
+    "category": "Treasure and fixtures",
+    "scene": "One small plain hammered brass circlet with five blunt points and restrained ruby studs, empty inside.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "646-low-brass-crown.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne small plain hammered brass circlet with five blunt points and restrained ruby studs, empty inside.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fe472c6ae15db87b22853ab85877c782da6b35d5516f1078fac3cf4611a2b19c"
+  },
+  {
+    "id": 647,
+    "slug": "old-iron-padlock",
+    "category": "Treasure and fixtures",
+    "scene": "One square medieval iron padlock with a worn rounded shackle and no key, shown in three-quarter front.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "647-old-iron-padlock.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne square medieval iron padlock with a worn rounded shackle and no key, shown in three-quarter front.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "e60aec3aaa56b94c9bf570354c76a94a408cbc74b7d0e7017c552aeead761f36"
+  },
+  {
+    "id": 648,
+    "slug": "ironbound-coffer",
+    "category": "Treasure and fixtures",
+    "scene": "One small closed thick wooden coffer bound by black iron strips and a plain copper latch.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "648-ironbound-coffer.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne small closed thick wooden coffer bound by black iron strips and a plain copper latch.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "c5b0970b8361f41d14b428f93257981b8d872d8d06dcb6b006e43e4c2fa24b26"
+  },
+  {
+    "id": 649,
+    "slug": "folded-river-pennant",
+    "category": "Treasure and fixtures",
+    "scene": "One short pennant tied to a plain wooden pole, muted ruby and indigo stripes, no emblem, letters or finial damage.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "649-folded-river-pennant.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne short pennant tied to a plain wooden pole, muted ruby and indigo stripes, no emblem, letters or finial damage.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "3b060eb360f24f213fc739e08337eac9d8b7ee2ebecf4086a8765236fe23e6df"
+  },
+  {
+    "id": 650,
+    "slug": "small-brazen-goblet",
+    "category": "Treasure and fixtures",
+    "scene": "One engraved copper-brass goblet with a bent foot and simple repeated geometric band, upright in a clean silhouette.",
+    "format": "spot",
+    "subject": "filler",
+    "file": "650-small-brazen-goblet.png",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "One original Fantasy Crux 2.0 book illustration. Reference 1 supplies the Vivid Inked Adventure Comic style only. Hand-inked Western fantasy adventure comic, variable-width brush contours, crisp overlaps, vivid opaque local colors, sharply defined chromatic shadow masses, sparse dry-brush and selective detail. Compose a distinct new image. No lettering, watermark, decorative border or photographic treatment.\nA single isolated spot image on a square canvas. Use a genuine PNG alpha channel fully transparent from the silhouette to the outer edges. Draw only the specified subject, centered, complete and surrounded by safe transparent padding. No baked solid white or checkerboard background, floor, unrequested pedestal, exterior shadow, scenery, aura or unrelated props. Clean silhouette, readable at 45 mm wide, concentrated small-scale ink and colour detail.\nOne engraved copper-brass goblet with a bent foot and simple repeated geometric band, upright in a clean silhouette.",
+    "status": "complete",
+    "generation": {
+      "tool": "image_gen",
+      "operation": "generate",
+      "transparent_background": true
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "219d8a2c2b02244e4959f803497b313b77c9dde75cf1284bd874e236ea43c766"
+  }
+]
