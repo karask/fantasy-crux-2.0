@@ -1,6 +1,6 @@
 # Available Fantasy Crux illustrations
 
-The collection contains 858 Vivid Inked Adventure Comic image assets.
+The collection contains 958 Vivid Inked Adventure Comic image assets.
 
 | Scenes | Content | Image index | Prompts |
 |---|---|---|---|
@@ -11,6 +11,7 @@ The collection contains 858 Vivid Inked Adventure Comic image assets.
 | 551–650 | [Large battles and transparent spots](551-650-battles-and-fillers/originals) | [Index](551-650-battles-and-fillers/index.csv) | [Prompts](551-650-battles-and-fillers/prompts.json) |
 | 651–750 | [Location kits, rules panels, handouts, and chapter art](651-750-book-art/README.md) | [Index](651-750-book-art/index.csv) | [Prompts](651-750-book-art/prompts.json) |
 | 751–858 | [Crownless Realms gazetteer scenery](751-858-gazetteer-scenery/README.md) | [Index](751-858-gazetteer-scenery/index.csv) | [Prompts](751-858-gazetteer-scenery/prompts.json) |
+| 859–958 | [Adventure NPC portraits](859-958-npc-portraits/README.md) | [Index](859-958-npc-portraits/index.csv) | [Prompts](859-958-npc-portraits/prompts.json) |
 
 The [new character profiles](161-300-new-scenery-and-cast/characters.md) link to scenes 201–210, which provide the visual references for the cast.
 
