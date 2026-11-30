@@ -1,6 +1,6 @@
 # Available Fantasy Crux illustrations
 
-The collection contains 650 original Vivid Inked Adventure Comic scenes.
+The collection contains 858 Vivid Inked Adventure Comic image assets.
 
 | Scenes | Content | Image index | Prompts |
 |---|---|---|---|
@@ -9,6 +9,8 @@ The collection contains 650 original Vivid Inked Adventure Comic scenes.
 | 301–400 | [Scenery](301-400-scenery/originals) | [Index](301-400-scenery/index.csv) | [Prompts](301-400-scenery/prompts.json) |
 | 401–550 | [Static portraits of fifteen archetype characters](401-550-class-portraits/originals) | [Index](401-550-class-portraits/index.csv) | [Prompts](401-550-class-portraits/prompts.json) |
 | 551–650 | [Large battles and transparent spots](551-650-battles-and-fillers/originals) | [Index](551-650-battles-and-fillers/index.csv) | [Prompts](551-650-battles-and-fillers/prompts.json) |
+| 651–750 | [Location kits, rules panels, handouts, and chapter art](651-750-book-art/README.md) | [Index](651-750-book-art/index.csv) | [Prompts](651-750-book-art/prompts.json) |
+| 751–858 | [Crownless Realms gazetteer scenery](751-858-gazetteer-scenery/README.md) | [Index](751-858-gazetteer-scenery/index.csv) | [Prompts](751-858-gazetteer-scenery/prompts.json) |
 
 The [new character profiles](161-300-new-scenery-and-cast/characters.md) link to scenes 201–210, which provide the visual references for the cast.
 
