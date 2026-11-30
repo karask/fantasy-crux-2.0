@@ -1,0 +1,2331 @@
+[
+  {
+    "id": 651,
+    "slug": "thornwick-pithead-at-the-alarm",
+    "format": "page",
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 print illustration in Vivid Inked Adventure Comic. Use Image 1 only for rendering language. Expressive variable-weight brush contours, flat vivid local colors, hard-edged shadow masses, sparse dry-brush, crisp silhouettes, convincing medieval fantasy materials. Selective detail, no airbrushing, painterly blending, photo effects, text, captions or watermark. Portrait A4 opener with a safe crop. Eye-height from the wagon entering Thornwick at cold dusk: wheel and roped pit timber low in foreground, people from the village running uphill to a squat masonry-and-timber engine house; its mine bell swings against the sky, steam sheds from the winding machinery, muddy drainage bursts from a lower tunnel. Sparse amber lamps against teal dusk, practical late-medieval industry. The alarm has just begun, no monster visible. Establish the relative positions of road, pithead bell and drain. Keep central figures and bell within the middle 75 percent. No smoke hiding the silhouettes.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "category": "location",
+    "file": "651-thornwick-pithead-at-the-alarm.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "cccac6e2afde8d42c626d83f6bda3862b6df95ae22102553889a62eab69b1c7c"
+  },
+  {
+    "id": 652,
+    "slug": "thornwick-cage-in-the-upper-drift",
+    "format": "panel",
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 print illustration in Vivid Inked Adventure Comic. Use Image 1 only for rendering language. Expressive variable-weight brush contours, flat vivid local colors, hard-edged shadow masses, sparse dry-brush, crisp silhouettes, convincing medieval fantasy materials. Selective detail, no airbrushing, painterly blending, photo effects, text, captions or watermark. Wide single narrative panel, oblique view inside a tight vertical mining shaft. A rectangular iron mine cage hangs from taut cable six metres above the timber-framed upper-drift station; it is snagged on one clearly projecting cracked guide timber. A fixed ladder runs alongside the cage all the way to the amber-lit landing. Wet teal rock catches hints of warm light. The cage, offending beam, and ladder must read immediately. One small adult rescuer in the cage looks down at the lamp, mostly silhouette. No giant opening, no monster, no modern machinery or carabiners.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "category": "location",
+    "file": "652-thornwick-cage-in-the-upper-drift.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1328f6b397855d5361cae3baca9dc5fe08be600ee0ee8ec5a9c357c40741c18f"
+  },
+  {
+    "id": 653,
+    "slug": "thornwick-deep",
+    "category": "location",
+    "format": "map",
+    "scene": "Longitudinal mine cross-section retaining published player-safe depths and routes.",
+    "refs": [
+      "maps/653-thornwick-deep-player.svg",
+      "maps/653-thornwick-deep-gm.svg",
+      "adventures/twelve-below/map/player-map.svg",
+      "adventures/twelve-below/map/gm-map.svg"
+    ],
+    "map_sources": {
+      "player": "maps/653-thornwick-deep-player.svg",
+      "gm": "maps/653-thornwick-deep-gm.svg"
+    },
+    "prompt": null,
+    "file": "653-thornwick-deep.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "f51e7e44ae2fb0c17030bde487d912ab44169b8e285b02d067faaf6b05cbe82e",
+      "25a910d1704703215e3a31d2ee0931181d2129efbf2dda7be0a6497ae14c6c00",
+      "f51e7e44ae2fb0c17030bde487d912ab44169b8e285b02d067faaf6b05cbe82e",
+      "25a910d1704703215e3a31d2ee0931181d2129efbf2dda7be0a6497ae14c6c00"
+    ],
+    "original_sha256": "bb761c9ca90e4440b76e14b27e184b03a978427802649725c5c5fbc90cc66dc8"
+  },
+  {
+    "id": 654,
+    "slug": "thornwick-claw-marks-in-the-cage",
+    "format": "spot",
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 print illustration in Vivid Inked Adventure Comic. Use Image 1 only for rendering language. Expressive variable-weight brush contours, flat vivid local colors, hard-edged shadow masses, sparse dry-brush, crisp silhouettes, convincing medieval fantasy materials. Selective detail, no airbrushing, painterly blending, photo effects, text, captions or watermark. One tight nearly square evidence spot for a book margin. Four unusually deep recent claw gouges across the inside of a hand-forged mine cage's iron gate. Two bars are bent outward, and a few long wet slate-grey animal hairs snag in the upper hinge on the right. A thumb-sized amber lamp reflection catches the bright exposed iron in the nicks. Rust ochre and teal grey. No blood, no creature, no human hand, no lettering. This should read instantly as a physical clue at 75 mm.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "category": "location",
+    "file": "654-thornwick-claw-marks-in-the-cage.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "5a3a056172afb23dca9e4886423c552949ae9a042ba1816bf810c992c8f52806"
+  },
+  {
+    "id": 655,
+    "slug": "bridge-toll-at-first-light",
+    "format": "page",
+    "scene": "A stone toll bridge over a gray river at first light. Low angle from the near bank; three arches, small square toll lodge upstream at the north end, two carts held at a swing beam, a raised side stair down to the inspection chamber. Busy enough to read as a crossing, clear landmark shapes and subdued winter gold. Generic reusable location, no heraldry.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nA4 portrait framing around 1:1.4 with all essential details safely inward.\nA stone toll bridge over a gray river at first light. Low angle from the near bank; three arches, small square toll lodge upstream at the north end, two carts held at a swing beam, a raised side stair down to the inspection chamber. Busy enough to read as a crossing, clear landmark shapes and subdued winter gold. Generic reusable location, no heraldry.",
+    "file": "655-bridge-toll-at-first-light.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0b035da0d2614bad115a9f6a308174d4b87a628e746f1403756fa16997f28f12"
+  },
+  {
+    "id": 656,
+    "slug": "bridge-the-inspection-vault",
+    "format": "panel",
+    "scene": "Inside the same three-arch toll bridge, a low inspection vault off the upper side stair. Wet masonry, bracket lamp, an unmarked bronze maintenance door beyond a stone inspection pier. View from the threshold shows how the stairs meet the vault and the low arch over the river. Lime grey, rust, muted blue.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nInside the same three-arch toll bridge, a low inspection vault off the upper side stair. Wet masonry, bracket lamp, an unmarked bronze maintenance door beyond a stone inspection pier. View from the threshold shows how the stairs meet the vault and the low arch over the river. Lime grey, rust, muted blue.",
+    "file": "656-bridge-the-inspection-vault.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "8fa9b0f582acae31c8ea17cee110e3f039b9fe693647b343d06cbdb159b57d86"
+  },
+  {
+    "id": 657,
+    "slug": "stone-toll-bridge",
+    "category": "location",
+    "format": "map",
+    "scene": "Overhead route plan connecting both approaches, toll lodge, deck, side stair and inspection vault.",
+    "refs": [
+      "maps/657-stone-toll-bridge-player.svg",
+      "maps/657-stone-toll-bridge-gm.svg"
+    ],
+    "map_sources": {
+      "player": "maps/657-stone-toll-bridge-player.svg",
+      "gm": "maps/657-stone-toll-bridge-gm.svg"
+    },
+    "prompt": null,
+    "file": "657-stone-toll-bridge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "5ec9e0380e0dc61b9bebfdb2424c235625a9fd0c8c0c414bc088eee34f685da4",
+      "9c720e25bada004cd80e55d8b397cc71580fdcc6c869d28b21ba7897a10d00e4"
+    ],
+    "original_sha256": "4b7ff748e33fa5db78babc2ec9a67191df98fc75549d0a19638014fe4ca9eeed"
+  },
+  {
+    "id": 658,
+    "slug": "bridge-the-toll-keepers-gauge",
+    "format": "spot",
+    "scene": "Tight evidence close-up. A hand-sized forged bronze gauge fixed to the river-facing stone pier of a toll bridge, with two old pegs and a fresh waterline above both of them. Mineral stains, rippled reflections. Simple geometrical notches with no writing or numbers. Blank quieter stone borders.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nTight evidence close-up. A hand-sized forged bronze gauge fixed to the river-facing stone pier of a toll bridge, with two old pegs and a fresh waterline above both of them. Mineral stains, rippled reflections. Simple geometrical notches with no writing or numbers. Blank quieter stone borders.",
+    "file": "658-bridge-the-toll-keepers-gauge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "715fd5c3a8a4f3806dd499a7fb7a2ea35ec3b9924dbf0c472a68d6760d85727e"
+  },
+  {
+    "id": 659,
+    "slug": "inn-the-lantern-and-the-wagon",
+    "format": "page",
+    "scene": "Roadside inn at a busy evening crossroads: two-storey jettied timber main house left, gate and covered stable yard on right, covered side kitchen door. Lantern amber on wet muddy road, warm windows, travellers walking in rather than posing, cart turning gently into yard. No hanging texts or legible sign.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nA4 portrait framing around 1:1.4 with all essential details safely inward.\nRoadside inn at a busy evening crossroads: two-storey jettied timber main house left, gate and covered stable yard on right, covered side kitchen door. Lantern amber on wet muddy road, warm windows, travellers walking in rather than posing, cart turning gently into yard. No hanging texts or legible sign.",
+    "file": "659-inn-the-lantern-and-the-wagon.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1bd43b2f7cf57bef576bd6e753701ba23deffcfc41f5bd75c050d6755ba8f728"
+  },
+  {
+    "id": 660,
+    "slug": "inn-the-crowded-common-room",
+    "format": "panel",
+    "scene": "Wide view from the entrance of the same jettied roadside inn: hearth on the left, central tables with an argument beginning, fluid circulation toward service door and stairs at far right. An innkeeper has noticed the rising voices. Distinct faces among seven medieval adults, no costumes beside the functional clothes.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nWide view from the entrance of the same jettied roadside inn: hearth on the left, central tables with an argument beginning, fluid circulation toward service door and stairs at far right. An innkeeper has noticed the rising voices. Distinct faces among seven medieval adults, no costumes beside the functional clothes.",
+    "file": "660-inn-the-crowded-common-room.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "406ad3fd5298f951a410c0d3846c9f2efccd03cfc15dfdaca29fd903f3fe20dc"
+  },
+  {
+    "id": 661,
+    "slug": "roadside-inn",
+    "category": "location",
+    "format": "map",
+    "scene": "Floor and yard plan joining the common room, kitchen, internal stairs, stables and crossroads entrance.",
+    "refs": [
+      "maps/661-roadside-inn-player.svg",
+      "maps/661-roadside-inn-gm.svg"
+    ],
+    "map_sources": {
+      "player": "maps/661-roadside-inn-player.svg",
+      "gm": "maps/661-roadside-inn-gm.svg"
+    },
+    "prompt": null,
+    "file": "661-roadside-inn.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "38ebfa5b4db080890c85a25fad4c1a656b0d6bdb59957efa9814fa0f63fdf09d",
+      "5d9da766e055ed8442f0ac92b7df37335c74651791eea60968e2e2d58320bca9"
+    ],
+    "original_sha256": "e5f8ae0791bfd17b607c65d99ea7f34f5a98517a71362dd1b3888855825aef10"
+  },
+  {
+    "id": 662,
+    "slug": "inn-a-key-left-in-wax",
+    "format": "spot",
+    "scene": "A hardened patch of red candle wax on a pale rough inn table, clearly carrying the negative impression of the bit of an iron room key. Intimate lowered angle, crumb of black candle soot, warm light, no literal key in the frame, no text. Evidence visibly readable at 75 mm.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nA hardened patch of red candle wax on a pale rough inn table, clearly carrying the negative impression of the bit of an iron room key. Intimate lowered angle, crumb of black candle soot, warm light, no literal key in the frame, no text. Evidence visibly readable at 75 mm.",
+    "file": "662-inn-a-key-left-in-wax.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "55dceb138b4932bee279a37343d3d11d84d9b17cc41c7673c790e717f120e637"
+  },
+  {
+    "id": 663,
+    "slug": "gulls-rest-breakwater-at-surge",
+    "format": "page",
+    "scene": "Gull's Rest on a dark northern coast as a surge approaches. See the broad ramp from quay to upper market, the fortified breakwater and massive tidal gates, a lantern mast readable from all quarters, low ward streets and a moored rescue workboat. Cold lead-blue sky, orange lamp accents. Tidal water, compelling geography.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nA4 portrait framing around 1:1.4 with all essential details safely inward.\nGull's Rest on a dark northern coast as a surge approaches. See the broad ramp from quay to upper market, the fortified breakwater and massive tidal gates, a lantern mast readable from all quarters, low ward streets and a moored rescue workboat. Cold lead-blue sky, orange lamp accents. Tidal water, compelling geography.",
+    "file": "663-gulls-rest-breakwater-at-surge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "709aa3bbe3b182b8974336d07e0a8cda0bbde7483674870e309ddd6aaf40daaa"
+  },
+  {
+    "id": 664,
+    "slug": "gulls-rest-the-tidal-machinery",
+    "format": "panel",
+    "scene": "Interior of the breakwater, view from the dry inspection stair into an air-filled tide gate machinery gallery. Huge paired gate drums, handrails, wet flagstone walkway and a glimpse of the water beyond. A distant small repair crew for scale, practical timber and aged bronze, no modern electric equipment. Quietly perilous.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nInterior of the breakwater, view from the dry inspection stair into an air-filled tide gate machinery gallery. Huge paired gate drums, handrails, wet flagstone walkway and a glimpse of the water beyond. A distant small repair crew for scale, practical timber and aged bronze, no modern electric equipment. Quietly perilous.",
+    "file": "664-gulls-rest-the-tidal-machinery.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "a0b817e630f81d4227ac7a1ff362e94e7b95c09968b56b8cdb9100656f69f157"
+  },
+  {
+    "id": 665,
+    "slug": "gulls-rest",
+    "category": "location",
+    "format": "map",
+    "scene": "Terrain plan of the quay, low ward, refuge school, upper market, treaty hall and western spillway.",
+    "refs": [
+      "maps/665-gulls-rest-player.svg",
+      "maps/665-gulls-rest-gm.svg"
+    ],
+    "map_sources": {
+      "player": "maps/665-gulls-rest-player.svg",
+      "gm": "maps/665-gulls-rest-gm.svg"
+    },
+    "prompt": null,
+    "file": "665-gulls-rest.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "7207597997b76b56c72a140a27776fea2976a4b112e4787231f692af1cc21484",
+      "fb70b3a6509812eebd9cf46b7a7255668a92ffb385fed37cf3beb3eb85113950"
+    ],
+    "original_sha256": "a0a549e579dcf0d15879744a5d8b45f5eb92bb57b12f166a7ae380eab1427307"
+  },
+  {
+    "id": 666,
+    "slug": "gulls-rest-rising-gauge",
+    "format": "spot",
+    "scene": "A plain harbor gauge, a dark bronze bracket with incised comparison notches on pale masonry, water just about to climb past the last unpainted notch. Tight diagonal view and foam direction indicate rising harbor water. No figures, words or digits.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nA plain harbor gauge, a dark bronze bracket with incised comparison notches on pale masonry, water just about to climb past the last unpainted notch. Tight diagonal view and foam direction indicate rising harbor water. No figures, words or digits.",
+    "file": "666-gulls-rest-rising-gauge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "5b5b2d8d184288adb2689cdb096cb47a280404154c32ebcab35104de36cd9864"
+  },
+  {
+    "id": 667,
+    "slug": "monastery-over-the-gorge",
+    "format": "page",
+    "scene": "Storm-break over a small cliffside monastery, with stone stair approaching from low left, narrow herb terrace on the precipice, walled entrance, open-sided cloister and a simple bell tower outlined on a wind-carved ridge. Morning cloud below the parapet. Warm grey stone, juniper green, lapis distance.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nA4 portrait framing around 1:1.4 with all essential details safely inward.\nStorm-break over a small cliffside monastery, with stone stair approaching from low left, narrow herb terrace on the precipice, walled entrance, open-sided cloister and a simple bell tower outlined on a wind-carved ridge. Morning cloud below the parapet. Warm grey stone, juniper green, lapis distance.",
+    "file": "667-monastery-over-the-gorge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "5537f793dbd8169f238dfbb770cbd85474b2a54116bd2546b2c9b2003d3c70be"
+  },
+  {
+    "id": 668,
+    "slug": "monastery-the-windward-cloister",
+    "format": "panel",
+    "scene": "In the same cliff monastery, wide walkable cloister around a central rain cistern, sheltered door to scriptorium on the right, plain chapel door left, windy valley visible between arches. One stacked stool and a wool wrap blown from a rail indicate recent activity. Gold reflected edge light and green-grey stone.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nIn the same cliff monastery, wide walkable cloister around a central rain cistern, sheltered door to scriptorium on the right, plain chapel door left, windy valley visible between arches. One stacked stool and a wool wrap blown from a rail indicate recent activity. Gold reflected edge light and green-grey stone.",
+    "file": "668-monastery-the-windward-cloister.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "466096aa1a29769017fc7be7547b4bdefa58540a003fce66b80d67bbece9c409"
+  },
+  {
+    "id": 669,
+    "slug": "cliffside-monastery",
+    "category": "location",
+    "format": "map",
+    "scene": "Cliff approach, outer gate, cloister cistern, chapel, scriptorium and bell tower.",
+    "refs": [
+      "maps/669-cliffside-monastery-player.svg",
+      "maps/669-cliffside-monastery-gm.svg"
+    ],
+    "map_sources": {
+      "player": "maps/669-cliffside-monastery-player.svg",
+      "gm": "maps/669-cliffside-monastery-gm.svg"
+    },
+    "prompt": null,
+    "file": "669-cliffside-monastery.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "6ec4f20c24dd872d6e8ec7d6cb8dab4004ae2152459b02d92702d57789b9972e",
+      "e90ca227e84c9f52b0eb9bd27465fe4add02775d8608acfc18c5d8ced04f067a"
+    ],
+    "original_sha256": "2fc58734932c2c41eb42d89818e10c53034e8a33ea8cd54b83f91a1e1b941cd6"
+  },
+  {
+    "id": 670,
+    "slug": "monastery-the-bell-rope-splice",
+    "format": "spot",
+    "scene": "A frayed bell rope with a suspicious clean modern repair using a different ochre fiber, between weathered rope strands in an old monastery tower. Close upward view past plain nail heads and morning glints, diagnostic texture and silhouette at small scale, no writing.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nA frayed bell rope with a suspicious clean modern repair using a different ochre fiber, between weathered rope strands in an old monastery tower. Close upward view past plain nail heads and morning glints, diagnostic texture and silhouette at small scale, no writing.",
+    "file": "670-monastery-the-bell-rope-splice.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "cccf21637ab807ba5c77d0e67053f30d2e338e8e84c69c7c0db520eb1d400d64"
+  },
+  {
+    "id": 671,
+    "slug": "shrine-below-the-shepherds-track",
+    "format": "page",
+    "scene": "View from a grazed limestone slope along a shepherd track to a half-buried ancient shrine with a single narrow lintel exposed by a slump, two worn standing stones nearby, a folded dry stone wall above. A small rope and bucket by an old well off the main track. Oblique golden light, deep green shaded earth.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nA4 portrait framing around 1:1.4 with all essential details safely inward.\nView from a grazed limestone slope along a shepherd track to a half-buried ancient shrine with a single narrow lintel exposed by a slump, two worn standing stones nearby, a folded dry stone wall above. A small rope and bucket by an old well off the main track. Oblique golden light, deep green shaded earth.",
+    "file": "671-shrine-below-the-shepherds-track.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "fa327d01ea06a5657a9f9bfebb71eec4d8719a4de24c87aabc166ea63ad8da31"
+  },
+  {
+    "id": 672,
+    "slug": "shrine-the-lower-votive-room",
+    "format": "panel",
+    "scene": "Below the slope inside that buried shrine, a readable three-quarter corridor view: collapsed entry steps in foreground, a narrow raised votive dais, shelving niches on right and a low recessed side passage left. Soft lamp light on cream limestone, cool clay sediment, pooled rainwater, a faint dry passage along one wall.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nBelow the slope inside that buried shrine, a readable three-quarter corridor view: collapsed entry steps in foreground, a narrow raised votive dais, shelving niches on right and a low recessed side passage left. Soft lamp light on cream limestone, cool clay sediment, pooled rainwater, a faint dry passage along one wall.",
+    "file": "672-shrine-the-lower-votive-room.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b04f8975dba3e30d03caef89904b8f1fb7838da537bb9c12791b5d8c075745d3"
+  },
+  {
+    "id": 673,
+    "slug": "buried-shrine",
+    "category": "location",
+    "format": "map",
+    "scene": "Overhead approach map with a subsurface inset for the entry steps, votive room and dais.",
+    "refs": [
+      "maps/673-buried-shrine-player.svg",
+      "maps/673-buried-shrine-gm.svg"
+    ],
+    "map_sources": {
+      "player": "maps/673-buried-shrine-player.svg",
+      "gm": "maps/673-buried-shrine-gm.svg"
+    },
+    "prompt": null,
+    "file": "673-buried-shrine.png",
+    "status": "complete",
+    "generation": {
+      "tool": "editable SVG rendered with librsvg"
+    },
+    "reference_sha256": [
+      "9a940ec7bcd7af4ad590a2cb5c1b92ad525452f29d090bf8302ba5658310cc9e",
+      "6495c06f97ead6365e7c83c05007a3333792588e973d6ac52d4af33b4b50e2ab"
+    ],
+    "original_sha256": "2cf4e5a46b9d0c28f204af7a27f922f07ee175eae52d99e9c2b13eb29da98832"
+  },
+  {
+    "id": 674,
+    "slug": "shrine-the-restored-votive",
+    "format": "spot",
+    "scene": "A hand-sized pale limestone votive tablet, broken cleanly in two long ago and recently refitted in a stone slot. Abstract carved concentric arcs, streak of fresh yellow clay along the seam. Three-quarter close-up with simple compact contours, no writing, no hands.",
+    "category": "location",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nA hand-sized pale limestone votive tablet, broken cleanly in two long ago and recently refitted in a stone slot. Abstract carved concentric arcs, streak of fresh yellow clay along the seam. Three-quarter close-up with simple compact contours, no writing, no hands.",
+    "file": "674-shrine-the-restored-votive.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "370057634cbfe253929480b7d9a25ea192245b8a95fb261815bb26f9c8862308"
+  },
+  {
+    "id": 675,
+    "slug": "cover-clear-shot",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "seris-vale"
+    ],
+    "scene": "At a deserted courtyard with a straight short wall and a square corner pier, both figures are in the open: elf archer on left has a clear view all the way to human target on right. Bow drawn only halfway, no arrow in flight.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nAt a deserted courtyard with a straight short wall and a square corner pier, both figures are in the open: elf archer on left has a clear view all the way to human target on right. Bow drawn only halfway, no arrow in flight.",
+    "file": "675-cover-clear-shot.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1"
+    ],
+    "original_sha256": "4aab59ba77bc3317838affe44b1728f8c8c08f8798bab460ae8d4195fb58e8b6"
+  },
+  {
+    "id": 676,
+    "slug": "cover-partial",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "seris-vale"
+    ],
+    "scene": "The same human target stands behind the low waist-high wall, with head, torso and elbows fully exposed while legs are concealed. Same elf archer in the same place. Clear geometric relationship from bow to target without drawn rays.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nThe same human target stands behind the low waist-high wall, with head, torso and elbows fully exposed while legs are concealed. Same elf archer in the same place. Clear geometric relationship from bow to target without drawn rays.",
+    "file": "676-cover-partial.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1"
+    ],
+    "original_sha256": "ee0cfd2efbbd7a62f08a05cdd51315999fcd9593b19a1209f23a1f530322e9e6"
+  },
+  {
+    "id": 677,
+    "slug": "cover-substantial",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "seris-vale"
+    ],
+    "scene": "The same human target steps against the tall square pier, which hides most of her, only one shoulder and part of the head extending past its edge. Same elf archer in same place, no arrow flight.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nThe same human target steps against the tall square pier, which hides most of her, only one shoulder and part of the head extending past its edge. Same elf archer in same place, no arrow flight.",
+    "file": "677-cover-substantial.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1"
+    ],
+    "original_sha256": "b5d515dc7edfe4de2edca7562f6d8ad361b5b3806bafe1b06321f85d38c1aa55"
+  },
+  {
+    "id": 678,
+    "slug": "cover-complete",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "seris-vale"
+    ],
+    "scene": "Show the same archer and target in the village, but viewed from a high overhead observer’s angle. Put a clearly solid square masonry pier centered in the frame. The elf archer with lowered bow is fully visible on the lower left. Human woman target is fully visible on the opposite upper right side of the very same solid pier, in the pier's shadow, directly aligned behind it relative to archer. Show both actual figures to the reader, and the physical solid obstruction between them rather than hiding either behind the panel camera’s viewpoint. No cutaway, no transparent wall, no arrow in flight.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png",
+      "available-images/651-750-book-art/originals/677-cover-substantial.png"
+    ],
+    "prompt": "Use case: illustration-story. Fantasy Crux rules teaching panel, landscape 1.6:1. Use Image 1 only for Vivid Inked Adventure Comic rendering: clear black brush contours, flat vivid color masses, crisp forms, sparse dry-brush texture. No text, arrows, labels or watermark. Use the next two references only for the people’s faces, wardrobe and body proportions. Final reference is the adjacent panel’s yard geometry and costumes, keep the scene and create a different instant.\nShow the same archer and target in the village, but viewed from a high overhead observer’s angle. Put a clearly solid square masonry pier centered in the frame. The elf archer with lowered bow is fully visible on the lower left. Human woman target is fully visible on the opposite upper right side of the very same solid pier, in the pier's shadow, directly aligned behind it relative to archer. Show both actual figures to the reader, and the physical solid obstruction between them rather than hiding either behind the panel camera’s viewpoint. No cutaway, no transparent wall, no arrow in flight.",
+    "file": "678-cover-complete.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1",
+      "b5d515dc7edfe4de2edca7562f6d8ad361b5b3806bafe1b06321f85d38c1aa55"
+    ],
+    "original_sha256": "ddca4df490c7617faccc6ca940e75fdbb1f5d9a0b3868cccdd1a663cddd029f0"
+  },
+  {
+    "id": 679,
+    "slug": "grapple-attempt",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "orren-pike"
+    ],
+    "scene": "The human woman Mara Holt is on viewer left. Her near hand reaches toward the grey-green orc man's near upper arm at an angle, fingers spread, with a visible gap before touching it. Orren Pike on viewer right notices and draws his elbow in reflex, wrist relaxed. No contact yet. Match the empty village training yard and wardrobe of the later panel. Full upright figures with deliberate footing. Mara makes the only forward reach. No weapons or punching.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/orren-pike-portrait.png",
+      "available-images/651-750-book-art/originals/680-grapple-the-reaction.png"
+    ],
+    "prompt": "Use case: illustration-story. Fantasy Crux rules teaching panel, landscape 1.6:1. Use Image 1 only for Vivid Inked Adventure Comic rendering: clear black brush contours, flat vivid color masses, crisp forms, sparse dry-brush texture. No text, arrows, labels or watermark. Use the next two references only for the people’s faces, wardrobe and body proportions. Final reference is the adjacent panel’s yard geometry and costumes, keep the scene and create a different instant.\nThe human woman Mara Holt is on viewer left. Her near hand reaches toward the grey-green orc man's near upper arm at an angle, fingers spread, with a visible gap before touching it. Orren Pike on viewer right notices and draws his elbow in reflex, wrist relaxed. No contact yet. Match the empty village training yard and wardrobe of the later panel. Full upright figures with deliberate footing. Mara makes the only forward reach. No weapons or punching.",
+    "file": "679-grapple-attempt.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "4797c61511fe1893f5160707a39da2255f22f9b511c9d04d390eae81288dc130",
+      "081f3ca5696c05473eddb5b5c2975c66046f979084da75f26a853b27f376c86a"
+    ],
+    "original_sha256": "b3df931e966ca00a69aebec046fea3cfdcee5fc3f55f21a13186ce6d64e4f506"
+  },
+  {
+    "id": 680,
+    "slug": "grapple-the-reaction",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "orren-pike"
+    ],
+    "scene": "Same training yard and pair, Mara on left extending her arm. Orren tries a one-handed unarmed Parry, bringing his open forearm up to intercept but starting a fraction late. Show only this instant with two readable forearms and neither falling.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/orren-pike-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSame training yard and pair, Mara on left extending her arm. Orren tries a one-handed unarmed Parry, bringing his open forearm up to intercept but starting a fraction late. Show only this instant with two readable forearms and neither falling.",
+    "file": "680-grapple-the-reaction.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "4797c61511fe1893f5160707a39da2255f22f9b511c9d04d390eae81288dc130"
+    ],
+    "original_sha256": "081f3ca5696c05473eddb5b5c2975c66046f979084da75f26a853b27f376c86a"
+  },
+  {
+    "id": 681,
+    "slug": "grapple-established-hold",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "orren-pike"
+    ],
+    "scene": "Readable waist-up three-quarter demonstration of an established unarmed hold. Human woman Mara Holt on viewer left uses one hand firmly clasped over the grey-green orc man’s near upper sleeve and bicep from the outside, with her fingers visibly wrapped around the fabric and creasing it. Orren Pike stays upright on viewer right and looks down at the hand holding him. Keep their other hands visibly free, elbows separated, no comic impact or pain. Match the neighboring yard and costumes. Grapple contact deliberately clear in the center foreground.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/orren-pike-portrait.png",
+      "available-images/651-750-book-art/originals/680-grapple-the-reaction.png"
+    ],
+    "prompt": "Use case: illustration-story. Fantasy Crux rules teaching panel, landscape 1.6:1. Use Image 1 only for Vivid Inked Adventure Comic rendering: clear black brush contours, flat vivid color masses, crisp forms, sparse dry-brush texture. No text, arrows, labels or watermark. Use the next two references only for the people’s faces, wardrobe and body proportions. Final reference is the adjacent panel’s yard geometry and costumes, keep the scene and create a different instant.\nReadable waist-up three-quarter demonstration of an established unarmed hold. Human woman Mara Holt on viewer left uses one hand firmly clasped over the grey-green orc man’s near upper sleeve and bicep from the outside, with her fingers visibly wrapped around the fabric and creasing it. Orren Pike stays upright on viewer right and looks down at the hand holding him. Keep their other hands visibly free, elbows separated, no comic impact or pain. Match the neighboring yard and costumes. Grapple contact deliberately clear in the center foreground.",
+    "file": "681-grapple-established-hold.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "4797c61511fe1893f5160707a39da2255f22f9b511c9d04d390eae81288dc130",
+      "081f3ca5696c05473eddb5b5c2975c66046f979084da75f26a853b27f376c86a"
+    ],
+    "original_sha256": "2aadcb2af4b872667a852427db8d283222381d83fa46f0c209615fbd3d91902f"
+  },
+  {
+    "id": 682,
+    "slug": "grapple-the-escape",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "mara-holt",
+      "orren-pike"
+    ],
+    "scene": "Same pair, same angle, Orren uses his free forearm as leverage and rotates to get out of Mara's grip. At this instant their hands have just parted and they remain adjacent, both standing, with no throw, distance or acrobatics.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/mara-holt-portrait.png",
+      "pregenerated-characters/pdf/assets/orren-pike-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSame pair, same angle, Orren uses his free forearm as leverage and rotates to get out of Mara's grip. At this instant their hands have just parted and they remain adjacent, both standing, with no throw, distance or acrobatics.",
+    "file": "682-grapple-the-escape.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f330cbe5046824c444c5fef36d104efb58a1fbfb0eaf081e85746623bd7a528e",
+      "4797c61511fe1893f5160707a39da2255f22f9b511c9d04d390eae81288dc130"
+    ],
+    "original_sha256": "61db1b98bfaa8253117264f9262b7a2fde65f753264af355f0b1c3bdaf84a650"
+  },
+  {
+    "id": 683,
+    "slug": "aid-cover-for-the-healer",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "tamsin-reed",
+      "dori-ashlar"
+    ],
+    "scene": "At a mossy farmyard half-wall, Dori the dwarf is sitting down, supported under one arm by Tamsin. He is conscious but hurt, disarmed, with muted dust and a non-graphic banded sleeve. The pair have just come clear of danger; low upright semi-oblique camera. Medicine comes next.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/tamsin-reed-portrait.png",
+      "pregenerated-characters/pdf/assets/dori-ashlar-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nAt a mossy farmyard half-wall, Dori the dwarf is sitting down, supported under one arm by Tamsin. He is conscious but hurt, disarmed, with muted dust and a non-graphic banded sleeve. The pair have just come clear of danger; low upright semi-oblique camera. Medicine comes next.",
+    "file": "683-aid-cover-for-the-healer.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "5121b82ebaf6af3c3b97c1364150a33e7bc8f6d2892ba99b663c3e9b1abba29f",
+      "fa99ce0c2c9c8bddc4f309e4dc0131374ec6365c6a5e4885fc755a5d82343002"
+    ],
+    "original_sha256": "1cbf7012d9285f80a49108eed9bb18e24516365975d0be2a914a96647d868819"
+  },
+  {
+    "id": 684,
+    "slug": "aid-staunching-the-wound",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "tamsin-reed",
+      "dori-ashlar"
+    ],
+    "scene": "Same farmyard, hue and angle. Tamsin kneels to help seated Dori, unrolling clean folded dressing from an open Healing Kit and applying it over the covered upper-arm injury. Practical contact, no exposed wound, no glowing spell, no instant recovery.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/tamsin-reed-portrait.png",
+      "pregenerated-characters/pdf/assets/dori-ashlar-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSame farmyard, hue and angle. Tamsin kneels to help seated Dori, unrolling clean folded dressing from an open Healing Kit and applying it over the covered upper-arm injury. Practical contact, no exposed wound, no glowing spell, no instant recovery.",
+    "file": "684-aid-staunching-the-wound.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "5121b82ebaf6af3c3b97c1364150a33e7bc8f6d2892ba99b663c3e9b1abba29f",
+      "fa99ce0c2c9c8bddc4f309e4dc0131374ec6365c6a5e4885fc755a5d82343002"
+    ],
+    "original_sha256": "f4a10a2d91974d41567938822e3fcd03660d36e9a5329701a8284fa275b8a156"
+  },
+  {
+    "id": 685,
+    "slug": "aid-the-litter",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "tamsin-reed",
+      "dori-ashlar"
+    ],
+    "scene": "Same farmyard, hue and angle. Dori now stabilized lies awake and still on a simple cloth stretcher; Tamsin and one anonymous adult helper lift it in coordination. Bandaid pattern stays consistent. Route to shelter visible through half-wall gap, no embellished wound.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/tamsin-reed-portrait.png",
+      "pregenerated-characters/pdf/assets/dori-ashlar-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSame farmyard, hue and angle. Dori now stabilized lies awake and still on a simple cloth stretcher; Tamsin and one anonymous adult helper lift it in coordination. Bandaid pattern stays consistent. Route to shelter visible through half-wall gap, no embellished wound.",
+    "file": "685-aid-the-litter.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "5121b82ebaf6af3c3b97c1364150a33e7bc8f6d2892ba99b663c3e9b1abba29f",
+      "fa99ce0c2c9c8bddc4f309e4dc0131374ec6365c6a5e4885fc755a5d82343002"
+    ],
+    "original_sha256": "5a8ce11fa4ebed6dad5c68e8e1dfe8a4ae3a7ba3f92b86fef383f65fbe90f427"
+  },
+  {
+    "id": 686,
+    "slug": "aid-at-the-infirmary",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "tamsin-reed",
+      "dori-ashlar"
+    ],
+    "scene": "Later in a sheltered infirmary, Tamsin explains what happened while an adult surgeon checks Dori on a cot by a window. Bandage at the same upper arm. Clear clinical cooperation without depicting surgery or a wound. Palette matches bright amber, moss and warm limestone.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/tamsin-reed-portrait.png",
+      "pregenerated-characters/pdf/assets/dori-ashlar-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nLater in a sheltered infirmary, Tamsin explains what happened while an adult surgeon checks Dori on a cot by a window. Bandage at the same upper arm. Clear clinical cooperation without depicting surgery or a wound. Palette matches bright amber, moss and warm limestone.",
+    "file": "686-aid-at-the-infirmary.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "5121b82ebaf6af3c3b97c1364150a33e7bc8f6d2892ba99b663c3e9b1abba29f",
+      "fa99ce0c2c9c8bddc4f309e4dc0131374ec6365c6a5e4885fc755a5d82343002"
+    ],
+    "original_sha256": "f69ebde58393a4faaac026a7482153a976b1e3cb9173ddf2186de5d92e687b5a"
+  },
+  {
+    "id": 687,
+    "slug": "fatigue-setting-out",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "seris-vale",
+      "pebb-dallow"
+    ],
+    "scene": "Wide eye-level side view pointing uphill along a grey ridge trail. Seris the taller elf and Pebb the short goblin set out briskly with full packs, neat upright silhouette, arms relaxed. Weather is cool and misty; muted jade hills and cream daylight.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png",
+      "pregenerated-characters/pdf/assets/pebb-dallow-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nWide eye-level side view pointing uphill along a grey ridge trail. Seris the taller elf and Pebb the short goblin set out briskly with full packs, neat upright silhouette, arms relaxed. Weather is cool and misty; muted jade hills and cream daylight.",
+    "file": "687-fatigue-setting-out.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1",
+      "876ddd3e808d04ada23ceb451a035c069087bb99d8e33879e83dc4feec656067"
+    ],
+    "original_sha256": "7876dc646e12ac6080e6c604e5946483a1ff6d62dfbc323ad0911b2312fdd042"
+  },
+  {
+    "id": 688,
+    "slug": "fatigue-first-hard-climb",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "seris-vale",
+      "pebb-dallow"
+    ],
+    "scene": "Side view in the same mist and muted jade, continuing up the same ridge trail. After a prolonged hard climb Pebb bends forward and braces on his knees, Seris pauses with her pack still on. Both breathing hard, Pebb visibly slower, first failed Fatigue test occurring off-image.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png",
+      "pregenerated-characters/pdf/assets/pebb-dallow-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSide view in the same mist and muted jade, continuing up the same ridge trail. After a prolonged hard climb Pebb bends forward and braces on his knees, Seris pauses with her pack still on. Both breathing hard, Pebb visibly slower, first failed Fatigue test occurring off-image.",
+    "file": "688-fatigue-first-hard-climb.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1",
+      "876ddd3e808d04ada23ceb451a035c069087bb99d8e33879e83dc4feec656067"
+    ],
+    "original_sha256": "5029365701bf89460b83746f505faa74074dc10ebbfbb4356e8db950676113c3"
+  },
+  {
+    "id": 689,
+    "slug": "fatigue-exhausted-on-the-ridge",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "seris-vale",
+      "pebb-dallow"
+    ],
+    "scene": "Side view on same ridge, same backpacks, with familiar path switchback; a further hard crossing has left Pebb exhausted and slumped against a boulder, awake. Seris stands beside him and helps remove his pack. Show ordinary exertion and slower movement; no collapse, illness or injury.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png",
+      "pregenerated-characters/pdf/assets/pebb-dallow-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSide view on same ridge, same backpacks, with familiar path switchback; a further hard crossing has left Pebb exhausted and slumped against a boulder, awake. Seris stands beside him and helps remove his pack. Show ordinary exertion and slower movement; no collapse, illness or injury.",
+    "file": "689-fatigue-exhausted-on-the-ridge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1",
+      "876ddd3e808d04ada23ceb451a035c069087bb99d8e33879e83dc4feec656067"
+    ],
+    "original_sha256": "df3ba7cb2b3e9c435f410f3851a8222b583155a22b8895781a5d7d40c9c0ee09"
+  },
+  {
+    "id": 690,
+    "slug": "fatigue-complete-rest",
+    "format": "panel",
+    "category": "rules-sequence",
+    "cast": [
+      "seris-vale",
+      "pebb-dallow"
+    ],
+    "scene": "Same muted jade ridge at low light. Seris and Pebb stop for a substantial rest under a plain cloth lean-to. Packs set aside, Pebb lies still beneath blanket, Seris seated quiet and looking into fog. No active labor, no immediate magical recovery.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/seris-vale-portrait.png",
+      "pregenerated-characters/pdf/assets/pebb-dallow-portrait.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nAfter Image 1, the face and costume references depict the same named people throughout the sequence, preserve identities including proven ancestry and silhouette. Single 1.6:1 wide landscape panel, editorial book demonstration. Clear simple gestures, no extra characters unless specified, no mechanical text or arrows.\nSame muted jade ridge at low light. Seris and Pebb stop for a substantial rest under a plain cloth lean-to. Packs set aside, Pebb lies still beneath blanket, Seris seated quiet and looking into fog. No active labor, no immediate magical recovery.",
+    "file": "690-fatigue-complete-rest.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c7e8e2134d5d683bad990fe05b8bc03403e7eac77beba705b4edef87de926eb1",
+      "876ddd3e808d04ada23ceb451a035c069087bb99d8e33879e83dc4feec656067"
+    ],
+    "original_sha256": "e9a878fba2fbf976d65ed4dd24dd94efab5b26522267acdf362712df28621fe4"
+  },
+  {
+    "id": 691,
+    "slug": "shaping-the-tell",
+    "category": "rules-sequence",
+    "format": "panel",
+    "cast": [
+      "nerin-quill",
+      "ilyra-shaper"
+    ],
+    "scene": "Nerin traces two intersecting lines in the air with one free hand while saying a measured count. Straight stone edges briefly double, and the opposing Shaper looks toward the Tell with arms still relaxed. Nothing has launched.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/nerin-quill-portrait.png",
+      "art/library/cast/ilyra-shaper/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: varying brush contours, flat vivid natural colors, hard shadow masses, crisp silhouettes and restrained dry-brush. No letters, captions or watermark.\nWide landscape editorial rules panel around 1.6:1, fixed three-quarter side-on camera at standing chest height. An empty square training yard, waist-high chalk-grey courtyard wall in the back, one ochre pier in center background. Dark-skinned male Shaper Nerin Quill (Image 2) always on viewer left; adult opposing Shaper using Image 3 as the identity reference always on viewer right. Show full forearms and clear silhouette separation, keep matching wardrobe and angle throughout. Practice and tells must be clear. Copper double edges indicate Nerin's projected force, cool cyan slightly doubled contours indicate the other Shaper's Counter. No flames, magic letters, shield, arrows or text.\nNerin traces two intersecting lines in the air with one free hand while saying a measured count. Straight stone edges briefly double, and the opposing Shaper looks toward the Tell with arms still relaxed. Nothing has launched.",
+    "file": "691-shaping-the-tell.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f478a25d5c7cb7269a8984e761102288610a834a5a6208ea752357f1e7a0d272",
+      "a61ab5645630fdd5df8595702fef48970f1e86d04b1d4403ca6cecc2eb37ff61"
+    ],
+    "original_sha256": "6a13d7d2afab57572d9577aa45cb2b82f89597260f4a1e8a65e9acc4e682d1ad"
+  },
+  {
+    "id": 692,
+    "slug": "shaping-counter-chosen",
+    "category": "rules-sequence",
+    "format": "panel",
+    "cast": [
+      "nerin-quill",
+      "ilyra-shaper"
+    ],
+    "scene": "Same yard. Nerin completes his upward-handed projected-force cast on left with the Tell visible; opponent on right answers with a deliberate one-handed Counter Reaction and cool cyan edges. Both stand upright in place.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/nerin-quill-portrait.png",
+      "art/library/cast/ilyra-shaper/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: varying brush contours, flat vivid natural colors, hard shadow masses, crisp silhouettes and restrained dry-brush. No letters, captions or watermark.\nWide landscape editorial rules panel around 1.6:1, fixed three-quarter side-on camera at standing chest height. An empty square training yard, waist-high chalk-grey courtyard wall in the back, one ochre pier in center background. Dark-skinned male Shaper Nerin Quill (Image 2) always on viewer left; adult opposing Shaper using Image 3 as the identity reference always on viewer right. Show full forearms and clear silhouette separation, keep matching wardrobe and angle throughout. Practice and tells must be clear. Copper double edges indicate Nerin's projected force, cool cyan slightly doubled contours indicate the other Shaper's Counter. No flames, magic letters, shield, arrows or text.\nSame yard. Nerin completes his upward-handed projected-force cast on left with the Tell visible; opponent on right answers with a deliberate one-handed Counter Reaction and cool cyan edges. Both stand upright in place.",
+    "file": "692-shaping-counter-chosen.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f478a25d5c7cb7269a8984e761102288610a834a5a6208ea752357f1e7a0d272",
+      "a61ab5645630fdd5df8595702fef48970f1e86d04b1d4403ca6cecc2eb37ff61"
+    ],
+    "original_sha256": "fb7a15893a64a8b8c809c9a0c268eee2154e99ae6d35c851a238fc27690497e7"
+  },
+  {
+    "id": 693,
+    "slug": "shaping-counter-contest",
+    "category": "rules-sequence",
+    "format": "panel",
+    "cast": [
+      "nerin-quill",
+      "ilyra-shaper"
+    ],
+    "scene": "Same yard. A single copper outline of projected force crumples coherently under the opposing Shaper's small cool cyan Counter tell, stopping it well before reaching the opponent. They stay in their established places, no damage and no other defence.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/nerin-quill-portrait.png",
+      "art/library/cast/ilyra-shaper/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: varying brush contours, flat vivid natural colors, hard shadow masses, crisp silhouettes and restrained dry-brush. No letters, captions or watermark.\nWide landscape editorial rules panel around 1.6:1, fixed three-quarter side-on camera at standing chest height. An empty square training yard, waist-high chalk-grey courtyard wall in the back, one ochre pier in center background. Dark-skinned male Shaper Nerin Quill (Image 2) always on viewer left; adult opposing Shaper using Image 3 as the identity reference always on viewer right. Show full forearms and clear silhouette separation, keep matching wardrobe and angle throughout. Practice and tells must be clear. Copper double edges indicate Nerin's projected force, cool cyan slightly doubled contours indicate the other Shaper's Counter. No flames, magic letters, shield, arrows or text.\nSame yard. A single copper outline of projected force crumples coherently under the opposing Shaper's small cool cyan Counter tell, stopping it well before reaching the opponent. They stay in their established places, no damage and no other defence.",
+    "file": "693-shaping-counter-contest.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f478a25d5c7cb7269a8984e761102288610a834a5a6208ea752357f1e7a0d272",
+      "a61ab5645630fdd5df8595702fef48970f1e86d04b1d4403ca6cecc2eb37ff61"
+    ],
+    "original_sha256": "98fc77eb6ea959cb7ba59a8bec52fc0a90abd9b994e415892a5af48187b25e50"
+  },
+  {
+    "id": 694,
+    "slug": "shaping-the-counter-prevails",
+    "category": "rules-sequence",
+    "format": "panel",
+    "cast": [
+      "nerin-quill",
+      "ilyra-shaper"
+    ],
+    "scene": "Same yard. The contest resolves in the Counter user's favor. Force has dispersed. Nerin lowers empty hands on viewer left, the opponent is unharmed to the right and drops the Counter gesture. Two barely visible cyan contour traces fade, no secondary defense.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "pregenerated-characters/pdf/assets/nerin-quill-portrait.png",
+      "art/library/cast/ilyra-shaper/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: varying brush contours, flat vivid natural colors, hard shadow masses, crisp silhouettes and restrained dry-brush. No letters, captions or watermark.\nWide landscape editorial rules panel around 1.6:1, fixed three-quarter side-on camera at standing chest height. An empty square training yard, waist-high chalk-grey courtyard wall in the back, one ochre pier in center background. Dark-skinned male Shaper Nerin Quill (Image 2) always on viewer left; adult opposing Shaper using Image 3 as the identity reference always on viewer right. Show full forearms and clear silhouette separation, keep matching wardrobe and angle throughout. Practice and tells must be clear. Copper double edges indicate Nerin's projected force, cool cyan slightly doubled contours indicate the other Shaper's Counter. No flames, magic letters, shield, arrows or text.\nSame yard. The contest resolves in the Counter user's favor. Force has dispersed. Nerin lowers empty hands on viewer left, the opponent is unharmed to the right and drops the Counter gesture. Two barely visible cyan contour traces fade, no secondary defense.",
+    "file": "694-shaping-the-counter-prevails.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "f478a25d5c7cb7269a8984e761102288610a834a5a6208ea752357f1e7a0d272",
+      "a61ab5645630fdd5df8595702fef48970f1e86d04b1d4403ca6cecc2eb37ff61"
+    ],
+    "original_sha256": "637b69d3383a7768c9cbed6d54b96a48e29d4464a573030328ab82931208e096"
+  },
+  {
+    "id": 695,
+    "slug": "portrait-ferrykeeper",
+    "format": "spot",
+    "scene": "Head and shoulders of a weathered orc woman ferrykeeper in her sixties, silver braid, mended teal wool, rope callus and a whittled tally toggle. A bright dry sky and no clutter behind her. Practical, approachable expression, worldwise briskness. Clean square portrait.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a weathered orc woman ferrykeeper in her sixties, silver braid, mended teal wool, rope callus and a whittled tally toggle. A bright dry sky and no clutter behind her. Practical, approachable expression, worldwise briskness. Clean square portrait.",
+    "file": "695-portrait-ferrykeeper.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "cb68ca9d8e56b01fe15c56b37934f47a2f21c835deda82e9a337fa48a11e57e8"
+  },
+  {
+    "id": 696,
+    "slug": "portrait-village-elder",
+    "format": "spot",
+    "scene": "Head and shoulders of a Black human village elder, high wide cheekbones, cropped grey hair, a woven vermilion scarf and ash walking stick stub. Calm evaluating expression, open stone courtyard in subdued shapes. Clean square portrait.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a Black human village elder, high wide cheekbones, cropped grey hair, a woven vermilion scarf and ash walking stick stub. Calm evaluating expression, open stone courtyard in subdued shapes. Clean square portrait.",
+    "file": "696-portrait-village-elder.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "275eeb0ceb74aa82d68e9a7aa59f9bfaf8f82e68b9b24f04b374a4a72d903e8d"
+  },
+  {
+    "id": 697,
+    "slug": "portrait-apprentice",
+    "format": "spot",
+    "scene": "Head and shoulders of a young adult dwarf woman mason's apprentice, dark curly fringe, fine dust on ochre linen cuffs, palmed brass plumb bob, eager measuring gaze. Background two neutral chalk-colored shapes only.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a young adult dwarf woman mason's apprentice, dark curly fringe, fine dust on ochre linen cuffs, palmed brass plumb bob, eager measuring gaze. Background two neutral chalk-colored shapes only.",
+    "file": "697-portrait-apprentice.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "224d12b4d6a993a119d6eddc0741709dc6faea64fc30fbe82cdf00caf9c4b5a4"
+  },
+  {
+    "id": 698,
+    "slug": "portrait-roadside-healer",
+    "format": "spot",
+    "scene": "Head and shoulders of a middle-aged lizardfolk healer, dignified sage-green fine scales and a narrow crest, lilac wrap, portable herb satchel strap, one worn finger splint visible. Open expression under daylight, simple neutral slate backdrop.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a middle-aged lizardfolk healer, dignified sage-green fine scales and a narrow crest, lilac wrap, portable herb satchel strap, one worn finger splint visible. Open expression under daylight, simple neutral slate backdrop.",
+    "file": "698-portrait-roadside-healer.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "8168a9ac5bd1018479b6a13898eaae1d4489baba1e9df375588b02ef52c5c5bb"
+  },
+  {
+    "id": 699,
+    "slug": "portrait-innkeeper",
+    "format": "spot",
+    "scene": "Head and shoulders of a stout human man innkeeper, dark skin, bald crown, russet sideburns, simple off-white apron and slate shirt. A raised eyebrow as he weighs what someone just told him. Square composition, two tavern colors, no mugs or letters competing.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a stout human man innkeeper, dark skin, bald crown, russet sideburns, simple off-white apron and slate shirt. A raised eyebrow as he weighs what someone just told him. Square composition, two tavern colors, no mugs or letters competing.",
+    "file": "699-portrait-innkeeper.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "47685e97730714ec6d7c29c39fefd77c16ab7b9a5337900dd8de4b9e7fd1b70e"
+  },
+  {
+    "id": 700,
+    "slug": "portrait-watch-clerk",
+    "format": "spot",
+    "scene": "Head and shoulders of an adult goblin woman watch clerk with olive skin, hair bound in a tidy textile cap, spruce wool, one worn notice pouch strap and a goose quill behind her ear. Level gaze, no extra symbols, pale stone backdrop.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of an adult goblin woman watch clerk with olive skin, hair bound in a tidy textile cap, spruce wool, one worn notice pouch strap and a goose quill behind her ear. Level gaze, no extra symbols, pale stone backdrop.",
+    "file": "700-portrait-watch-clerk.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "14bdbe742ffef456ad8424b9c438d387a3c2f94dc966c75f8a1ec63c21684e17"
+  },
+  {
+    "id": 701,
+    "slug": "portrait-caravan-teamster",
+    "format": "spot",
+    "scene": "Head and shoulders of a middle-aged elf teamster with warm brown skin, heavy sun-weathered cloak and a small leather eye patch, unshowy pulled-back hair, hand resting on a collar sling. Small wind-swept hay shapes behind.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of a middle-aged elf teamster with warm brown skin, heavy sun-weathered cloak and a small leather eye patch, unshowy pulled-back hair, hand resting on a collar sling. Small wind-swept hay shapes behind.",
+    "file": "701-portrait-caravan-teamster.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ce7994c42a62ead86ef425e37d68c068ac720b21339562f176d0cf7625481b7c"
+  },
+  {
+    "id": 702,
+    "slug": "portrait-grave-tender",
+    "format": "spot",
+    "scene": "Head and shoulders of an older dwarf man cemetery keeper with bronze-brown skin, grey beard braided only at the tip, ink-blue mourning coat, a sprig of rosemary near the collar. Single colored plane of overcast cemetery wall, thoughtful unhurried gaze.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nClose square composition, clean shapes legible at 75 mm.\nHead and shoulders of an older dwarf man cemetery keeper with bronze-brown skin, grey beard braided only at the tip, ink-blue mourning coat, a sprig of rosemary near the collar. Single colored plane of overcast cemetery wall, thoughtful unhurried gaze.",
+    "file": "702-portrait-grave-tender.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "170a7953aa78bdbc0f5383c33b7df588afdbe4b9f56af0dcba4de8eab4ff78c2"
+  },
+  {
+    "id": 703,
+    "slug": "briefing-before-the-rescue",
+    "format": "panel",
+    "scene": "A lizardfolk healer points to a chalk outline of a stair on a slate, three mixed-ancestry adults listening around an oak table with coiled rope and a rolled litter. One person is already collecting a lamp. The healer is a middle-aged dignified sage-green adult with a narrow crest and lilac wrap. No readable words.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nA lizardfolk healer points to a chalk outline of a stair on a slate, three mixed-ancestry adults listening around an oak table with coiled rope and a rolled litter. One person is already collecting a lamp. The healer is a middle-aged dignified sage-green adult with a narrow crest and lilac wrap. No readable words.",
+    "file": "703-briefing-before-the-rescue.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "77a58d2a0eb73460bb8c9f8c314b84a266ce6a11587220b672e3ef93ccabf05f"
+  },
+  {
+    "id": 704,
+    "slug": "bargaining-at-the-ferry",
+    "format": "panel",
+    "scene": "A weathered orc woman ferrykeeper in her sixties, silver braid and teal wool, weighs coins in the palm while a traveller gently makes an offer with empty open hand. Small horse and flat cable ferry unfocused in the background. Expressions readable, an ordinary human-scale negotiation.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nA weathered orc woman ferrykeeper in her sixties, silver braid and teal wool, weighs coins in the palm while a traveller gently makes an offer with empty open hand. Small horse and flat cable ferry unfocused in the background. Expressions readable, an ordinary human-scale negotiation.",
+    "file": "704-bargaining-at-the-ferry.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f3c1c51ccfd2064a9741d1dc053c7d9aa08c8d2db31d77bf993221cdbcee5b60"
+  },
+  {
+    "id": 705,
+    "slug": "testimony-under-an-open-roof",
+    "format": "panel",
+    "scene": "Small public village hearing beneath an open timber roof. An elder with dark brown skin, cropped grey hair and a vermilion scarf listens to two witnesses, one seated and one standing, with three townspeople quietly listening. No dais or judge wig. Cool side light and sympathetic contrasting gestures.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nSmall public village hearing beneath an open timber roof. An elder with dark brown skin, cropped grey hair and a vermilion scarf listens to two witnesses, one seated and one standing, with three townspeople quietly listening. No dais or judge wig. Cool side light and sympathetic contrasting gestures.",
+    "file": "705-testimony-under-an-open-roof.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "03c8d1bb62a2b8298814ce88890bd9839b5acc1d20f8ff531e3196b1064d68a1"
+  },
+  {
+    "id": 706,
+    "slug": "clerk-at-the-service-gate",
+    "format": "panel",
+    "scene": "An olive-skinned adult goblin clerk in spruce wool and tidy cloth cap checks a folded permit at a timber service gate while a worried courier gestures uphill. A guard has a hand on the lifting bar but the gate is still blocked. Grey daylight and unreadable paper.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nAn olive-skinned adult goblin clerk in spruce wool and tidy cloth cap checks a folded permit at a timber service gate while a worried courier gestures uphill. A guard has a hand on the lifting bar but the gate is still blocked. Grey daylight and unreadable paper.",
+    "file": "706-clerk-at-the-service-gate.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "d17a29c86c3ec916697f3ae40d8641b666e45d9ed1309a040041d9cb02c10419"
+  },
+  {
+    "id": 707,
+    "slug": "repairing-the-harness-together",
+    "format": "panel",
+    "scene": "An older teamster with warm brown skin and a leather eye patch teaches a younger wagoner to thread a harness staple by hand in a clear stable courtyard. Patient interaction; both hands, restrained horse and the leather fitting visible. Warm earth and emerald door.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nAn older teamster with warm brown skin and a leather eye patch teaches a younger wagoner to thread a harness staple by hand in a clear stable courtyard. Patient interaction; both hands, restrained horse and the leather fitting visible. Warm earth and emerald door.",
+    "file": "707-repairing-the-harness-together.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0b3854081713f7a09c94d5be7950e44ec752cdb18e351e6e3c14f24fb3838427"
+  },
+  {
+    "id": 708,
+    "slug": "paying-respects-without-words",
+    "format": "panel",
+    "scene": "An older dwarf grave tender with bronze-brown skin, a short grey beard braid and an ink-blue coat helps a traveler put a rosemary sprig at a modest marker, open gravel path and trees. Hands and lowered heads carry the scene. Daylight, ordinary solemnity, no lettering.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nAn older dwarf grave tender with bronze-brown skin, a short grey beard braid and an ink-blue coat helps a traveler put a rosemary sprig at a modest marker, open gravel path and trees. Hands and lowered heads carry the scene. Daylight, ordinary solemnity, no lettering.",
+    "file": "708-paying-respects-without-words.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ffdc512dcdbfe0c8615efcc7b24ff3851a1847ace8eb1d37eba61e407c869dd6"
+  },
+  {
+    "id": 709,
+    "slug": "the-host-keeps-the-peace",
+    "format": "panel",
+    "scene": "A stout dark-skinned innkeeper with bald crown, russet sideburns, off-white apron and slate shirt calmly angles between two tired guests at the same table and offers a pitcher of water. Show the release of tension in expressions. Clear readable faces, warm hearth off frame.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nA stout dark-skinned innkeeper with bald crown, russet sideburns, off-white apron and slate shirt calmly angles between two tired guests at the same table and offers a pitcher of water. Show the release of tension in expressions. Clear readable faces, warm hearth off frame.",
+    "file": "709-the-host-keeps-the-peace.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b983fe155527c003713d5cba042a0d5b7e2dd03a1205022b6c59f2e0424d61cc"
+  },
+  {
+    "id": 710,
+    "slug": "the-apprentices-first-inspection",
+    "format": "panel",
+    "scene": "A young adult dwarf woman in dusty ochre linen with curly dark fringe jointly inspects stonework with an elder colleague, tests a vertical wall with a plumb line while a cottager looks on. Clear body language and architectural proportions. Blue noon light and clay red doors.",
+    "category": "supporting-cast",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: variable brush contours, flat vivid natural colors, hard-edged shadow masses, crisp silhouettes and selective dry-brush. Grounded fantasy materials. No text, lettering, captions, logos, border or watermark.\nWide landscape panel around 1.6:1, retain essentials within central 80%.\nA young adult dwarf woman in dusty ochre linen with curly dark fringe jointly inspects stonework with an elder colleague, tests a vertical wall with a plumb line while a cottager looks on. Clear body language and architectural proportions. Blue noon light and clay red doors.",
+    "file": "710-the-apprentices-first-inspection.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "f2fc665b9df2f02029f71d174641c76c641d068d2d26c4387c667d3878e36779"
+  },
+  {
+    "id": 711,
+    "slug": "troll-ravine-den",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "troll",
+    "scene": "Across a stream an enormous long-armed troll stoops to pass beneath a low basalt outcrop. View from across the unfordable pool, dark green rocky ravine, amber scale landmarks of a rolled timber and wild reeds. Natural and reclusive, no fight.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/troll.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nAcross a stream an enormous long-armed troll stoops to pass beneath a low basalt outcrop. View from across the unfordable pool, dark green rocky ravine, amber scale landmarks of a rolled timber and wild reeds. Natural and reclusive, no fight.",
+    "file": "711-troll-ravine-den.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "2d5517f779346ba5ee32c58332e79de5bd989aeaf46c5823c5954fbff16ce75f"
+    ],
+    "original_sha256": "7d40322633e97f6bb996b2180ef0b1219d8e6070d917ce02fea6f853da3ca240"
+  },
+  {
+    "id": 712,
+    "slug": "troll-track-in-silt",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "troll",
+    "scene": "Evidence only: a huge five-toed bare track punched into dark wet silt, collapsed banks and a snapped board beside it for size. Heavy uneven pressure at the heel, angled cool light. No visible figure or hand.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: a huge five-toed bare track punched into dark wet silt, collapsed banks and a snapped board beside it for size. Heavy uneven pressure at the heel, angled cool light. No visible figure or hand.",
+    "file": "712-troll-track-in-silt.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "17477cbfd375757060e56c04856c8c5e9fa153fb25de257527dfb6243bfaa932"
+  },
+  {
+    "id": 713,
+    "slug": "basilisk-in-the-ruined-stillroom",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "basilisk",
+    "scene": "A small many-colored alchemical basilisk slips between broken amphorae and a collapsed stillroom bench. Seen from behind an edge of masonry at floor height; it looks sideways away from viewer. Strong shape, vividly colored but physically small. No beams from its eyes.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/basilisk.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nA small many-colored alchemical basilisk slips between broken amphorae and a collapsed stillroom bench. Seen from behind an edge of masonry at floor height; it looks sideways away from viewer. Strong shape, vividly colored but physically small. No beams from its eyes.",
+    "file": "713-basilisk-in-the-ruined-stillroom.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c7859a4bdeb29b74cdad76bea53de92fc4c7b85d587fff46620717584846e287"
+    ],
+    "original_sha256": "00c0a83affe4442aa525dfdc1f8c379db80c17b9339fa995df206082b70fc931"
+  },
+  {
+    "id": 714,
+    "slug": "basilisk-still-life",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "basilisk",
+    "scene": "Evidence only from a fantasy basilisk’s haunt. A small uninjured lifeless rat lies on old dry stone beside a corroded metal blade, whose edge has two highly distinctive dissolved notches. Farther back a tall warm opening leads into a reptile nesting court. The animal is visibly normal fur, never stone. Close square plate readable at 75 mm, bright blade rim and warm mortar, physical clues in priority. No blood, face, monster, numbers, words or glyphs.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Original Fantasy Crux 2.0 illustration. Use the first reference only for the Vivid Inked Adventure Comic rendering: varying brush contours, flat vivid natural colors, hard shadow masses, crisp silhouettes and restrained dry-brush. No letters, captions or watermark.\nEvidence only from a fantasy basilisk’s haunt. A small uninjured lifeless rat lies on old dry stone beside a corroded metal blade, whose edge has two highly distinctive dissolved notches. Farther back a tall warm opening leads into a reptile nesting court. The animal is visibly normal fur, never stone. Close square plate readable at 75 mm, bright blade rim and warm mortar, physical clues in priority. No blood, face, monster, numbers, words or glyphs.",
+    "file": "714-basilisk-still-life.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1a8524196502b788c45d709f039f5579a21818cb752815e7407df83e6dffff50"
+  },
+  {
+    "id": 715,
+    "slug": "wyvern-under-the-crags",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "wyvern",
+    "scene": "A lean two-legged wyvern with exactly two wings and an obvious venom-tipped tail returning to a wind-beaten mountain shelf. View from below with ample space around tail and legs, no extra limbs. Clouds below a dark blue slate ridge, tawny natural palette.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/wyvern.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nA lean two-legged wyvern with exactly two wings and an obvious venom-tipped tail returning to a wind-beaten mountain shelf. View from below with ample space around tail and legs, no extra limbs. Clouds below a dark blue slate ridge, tawny natural palette.",
+    "file": "715-wyvern-under-the-crags.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "58100c53fd674f1dfdf802ff04d71477ff35c410ab5ba09903ce9ba5c3f21b7b"
+    ],
+    "original_sha256": "d6405e0e4cf00613da2dde01290b66bfd070b19a5f142d800362271929fef15b"
+  },
+  {
+    "id": 716,
+    "slug": "wyvern-nest-on-the-shelf",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "wyvern",
+    "scene": "Clue only: a huge nest of pale snapped branches on an overhanging mountain shelf, a frayed patch where a large scaled tail has regularly dragged in grit, small cliff swallow for scale. Tight oblique detail, grey stone and gust shadows.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nClue only: a huge nest of pale snapped branches on an overhanging mountain shelf, a frayed patch where a large scaled tail has regularly dragged in grit, small cliff swallow for scale. Tight oblique detail, grey stone and gust shadows.",
+    "file": "716-wyvern-nest-on-the-shelf.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2a7c2ee08dfb0558f3fed6b71518d6167b5fd7dff6a9609cfcf9dc5a6dee3713"
+  },
+  {
+    "id": 717,
+    "slug": "spider-in-the-quarry-ramp",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "giant-spider",
+    "scene": "Canonical horse-sized giant spider hanging in its web across a disused quarry ramp from a very low camera. Distinguish eight dark legs and single abdomen. Emerald moss, buff sandstone. A rusty abandoned cart suggests scale. No prey or victims.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/giant-spider.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nCanonical horse-sized giant spider hanging in its web across a disused quarry ramp from a very low camera. Distinguish eight dark legs and single abdomen. Emerald moss, buff sandstone. A rusty abandoned cart suggests scale. No prey or victims.",
+    "file": "717-spider-in-the-quarry-ramp.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "2a8b827b46472d974d198461bd4fbe38ff9dfeccf32724560e2515d262c6c27e"
+    ],
+    "original_sha256": "d1fc6031673a54a8520f778f7b4c19bd8435b55b4f0d72b22488fc99ef205195"
+  },
+  {
+    "id": 718,
+    "slug": "spider-silk-above-head-height",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "giant-spider",
+    "scene": "Evidence only: parallel bands of heavy wet silk laced between an iron bracket and quarry wall above an abandoned lamp, each strand thick and taut. Close diagonal, silhouette-readable, no spider or victim.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: parallel bands of heavy wet silk laced between an iron bracket and quarry wall above an abandoned lamp, each strand thick and taut. Close diagonal, silhouette-readable, no spider or victim.",
+    "file": "718-spider-silk-above-head-height.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ad063b4914f45baa5f5167c0e13e06415397275cd252abf4f9dbdea6c62c5fb0"
+  },
+  {
+    "id": 719,
+    "slug": "crocodile-under-the-reeds",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "crocodile",
+    "scene": "A heavily armored crocodile almost invisible at the boundary of an ochre riverbank and deep green water. Low waterline view across a bright background reed bank, only eyes, armor ridges and tail curve break the surface, no leap or attack.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/crocodile.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nA heavily armored crocodile almost invisible at the boundary of an ochre riverbank and deep green water. Low waterline view across a bright background reed bank, only eyes, armor ridges and tail curve break the surface, no leap or attack.",
+    "file": "719-crocodile-under-the-reeds.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "7c43ae15bbb4a81ec4fc40e8e6eb89f569ff94f0b7a4601b72bae86299f10949"
+    ],
+    "original_sha256": "f22c9d0fe01c1a5812031cbd265182c9cb3b6aee425c4002951142bb6b23aab8"
+  },
+  {
+    "id": 720,
+    "slug": "crocodile-slide",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "crocodile",
+    "scene": "Evidence only: a broad polished muddy slide in a reed bank with one deep splayed crocodile foot impression just off it, reeds folded toward the water. Top-down close-up with sun sparkle on the mud and two main color families.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: a broad polished muddy slide in a reed bank with one deep splayed crocodile foot impression just off it, reeds folded toward the water. Top-down close-up with sun sparkle on the mud and two main color families.",
+    "file": "720-crocodile-slide.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b6bdab1ba5742ec14f0240e6c46689708112e63e3e351e6a7b48ca0298ac5f40"
+  },
+  {
+    "id": 721,
+    "slug": "gargoyle-in-the-parapet-line",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "gargoyle",
+    "scene": "A living grey winged gargoyle among carved gargoyle spouts on a great chapel roof, claws curling around one capstone, posture just a touch different from two stone visages. Cold rain and copper roof accents, viewed from a higher slate roof. No daylight awakening effect.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/gargoyle.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nA living grey winged gargoyle among carved gargoyle spouts on a great chapel roof, claws curling around one capstone, posture just a touch different from two stone visages. Cold rain and copper roof accents, viewed from a higher slate roof. No daylight awakening effect.",
+    "file": "721-gargoyle-in-the-parapet-line.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "962f4c3a063bddb42c4733d18cdad7cd1bea02ff6226ae841c680f14c7033a3f"
+    ],
+    "original_sha256": "bf2d591719cb23f6702b1f7439e402682dda9f452fd6d721db8003e5cc943314"
+  },
+  {
+    "id": 722,
+    "slug": "gargoyle-the-clean-capstone",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "gargoyle",
+    "scene": "Evidence only: distinct clean three-toed marks on a mossed chapel roof capstone interrupted by fresh crumbs of masonry; the rest of the ledge has a continuous carpet of pale lichen. Tight diagonal view, no actual creature, no architectural labels.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: distinct clean three-toed marks on a mossed chapel roof capstone interrupted by fresh crumbs of masonry; the rest of the ledge has a continuous carpet of pale lichen. Tight diagonal view, no actual creature, no architectural labels.",
+    "file": "722-gargoyle-the-clean-capstone.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2323e46a88aa0d4a895845bd2d391cc293a7a3a7cd79338df5a5dfd1e3fb6e9d"
+  },
+  {
+    "id": 723,
+    "slug": "harpy-on-the-wrack-cliff",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "harpy",
+    "scene": "A canonical scavenging winged harpy at a rocky wrack-coast shelf, looking out over kelp and surf. Perched in profile along a bare rock edge. Scattered shells and bits of driftwood at the ledge. Believable wings, no charm aura or song graphics.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/harpy.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nA canonical scavenging winged harpy at a rocky wrack-coast shelf, looking out over kelp and surf. Perched in profile along a bare rock edge. Scattered shells and bits of driftwood at the ledge. Believable wings, no charm aura or song graphics.",
+    "file": "723-harpy-on-the-wrack-cliff.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "c941c1289f28eb416a0a639764b206719b4a3f6033ef7f9c2b394c7a59aa1477"
+    ],
+    "original_sha256": "39ca05473c170a8d10babb7236d2760138d1009082836e3ff8bedd42f5db9732"
+  },
+  {
+    "id": 724,
+    "slug": "harpy-nesting-litter",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "harpy",
+    "scene": "Evidence only: a salty cliff alcove with torn rope fibers, loose coarse gray wing feathers and cracked shells densely wadded into a low rough nest. Pale lime salt line and lapis sea as a small accent, no visible creature.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: a salty cliff alcove with torn rope fibers, loose coarse gray wing feathers and cracked shells densely wadded into a low rough nest. Pale lime salt line and lapis sea as a small accent, no visible creature.",
+    "file": "724-harpy-nesting-litter.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "a7306b695386b68bf5dce701901bf9edf1a50e14248aaf7c58f83e836bd6f580"
+  },
+  {
+    "id": 725,
+    "slug": "dryad-at-the-heart-tree",
+    "format": "panel",
+    "category": "bestiary-field",
+    "creature": "dryad",
+    "scene": "Inside a woodland grove a bark-skinned dryad with believable human-like anatomy rests a hand on the single old tree at its center while guided ivy opens a passage into the grove. Calm cooperative spirit, dark jade with amber patches.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png",
+      "art/library/subjects/creatures/styles/inked-adventure-comic-vivid/dryad.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nWide landscape field illustration around 1.6:1. Image 2 establishes canonical creature anatomy, palette and proportions.\nInside a woodland grove a bark-skinned dryad with believable human-like anatomy rests a hand on the single old tree at its center while guided ivy opens a passage into the grove. Calm cooperative spirit, dark jade with amber patches.",
+    "file": "725-dryad-at-the-heart-tree.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a",
+      "86bff0bed603f2b02faa870276aa919317bb90dbf95d301504d3d5fd1765495a"
+    ],
+    "original_sha256": "b4fc1ec4217578f47dd9d12436c9f9e3e0191b0a09b327e47ae18bd56f694430"
+  },
+  {
+    "id": 726,
+    "slug": "dryad-a-grove-that-listens",
+    "format": "spot",
+    "category": "bestiary-field",
+    "creature": "dryad",
+    "scene": "Evidence only: fresh soft ivy threads have pulled sideways together, deliberately opening a small path to a visible heart-tree root. Tangled roots elsewhere and dry leaves under the gap. Tight crop, no glyphs or creature.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nCompact square clue plate legible at 75 mm. Show no creature in frame.\nEvidence only: fresh soft ivy threads have pulled sideways together, deliberately opening a small path to a visible heart-tree root. Tangled roots elsewhere and dry leaves under the gap. Tight crop, no glyphs or creature.",
+    "file": "726-dryad-a-grove-that-listens.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "92d419d7707d3fbb888a54dcb5ec199d94b53d8a5d67e6f084827d799bfbffbf"
+  },
+  {
+    "id": 727,
+    "slug": "prop-council-seals",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Three distinct small medieval wax seal impressions in an even triangular arrangement on pale warm unmarked paper: ear of grain, simple arch and seven-point star, each carved as an emblem. Reserve clear spacing around seals for future cutting and placing.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nThree distinct small medieval wax seal impressions in an even triangular arrangement on pale warm unmarked paper: ear of grain, simple arch and seven-point star, each carved as an emblem. Reserve clear spacing around seals for future cutting and placing.",
+    "file": "727-prop-council-seals.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "feeb85e975ea9710296cc2ac0e1d0124e63846f08592f1ee2a594ca70b3cf331"
+  },
+  {
+    "id": 728,
+    "slug": "prop-watch-ledger",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Rectangular two-page watch ledger seen straight overhead, generous broad lightly ruled blank horizontal writing lines, minimal pale binding shadow, brass corner tips and parchment ivory. Central areas highly legible for typesetting and an extra clean top strip.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nRectangular two-page watch ledger seen straight overhead, generous broad lightly ruled blank horizontal writing lines, minimal pale binding shadow, brass corner tips and parchment ivory. Central areas highly legible for typesetting and an extra clean top strip.",
+    "file": "728-prop-watch-ledger.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "5afa1604ccae5d509d462f644a08aca64a21d74acf39a33a94d8cfcd4713d392"
+  },
+  {
+    "id": 729,
+    "slug": "prop-merchants-invoice",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Single oblong merchant slip on ivory paper, faint fine hand-ruled accounting rows, modest top margin for a header, small lower right ink spot. Flat front-facing with ample calm blank area for later text. No letter-like marks.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nSingle oblong merchant slip on ivory paper, faint fine hand-ruled accounting rows, modest top margin for a header, small lower right ink spot. Flat front-facing with ample calm blank area for later text. No letter-like marks.",
+    "file": "729-prop-merchants-invoice.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "304be8ab98322c67030cb21d1e8f5907c44576da5788241186330ded7984407d"
+  },
+  {
+    "id": 730,
+    "slug": "prop-north-gate-pass",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Small horizontal reusable gate pass made of stiff pale tan paper, punch hole at left, small indistinct red wax oval in right bottom. Large level empty tan center, spare edges and unobtrusive wrinkle only. No words or numbers.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nSmall horizontal reusable gate pass made of stiff pale tan paper, punch hole at left, small indistinct red wax oval in right bottom. Large level empty tan center, spare edges and unobtrusive wrinkle only. No words or numbers.",
+    "file": "730-prop-north-gate-pass.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "49414af104695e538a6f13b85e3ace3f8660583876bd0dd029b61856b2efdf87"
+  },
+  {
+    "id": 731,
+    "slug": "prop-brass-warning-plate",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Tarnished rectangular bronze warning plaque with four simple dark rivets and broad smooth softly lit warm brass center, straight-on. Shallow texture at its edges only, central marking area totally plain for later lettering.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nTarnished rectangular bronze warning plaque with four simple dark rivets and broad smooth softly lit warm brass center, straight-on. Shallow texture at its edges only, central marking area totally plain for later lettering.",
+    "file": "731-prop-brass-warning-plate.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "8834a428c5b1f83fac36be864ce6c6f2255e30d663adf4015570f6073d686ba8"
+  },
+  {
+    "id": 732,
+    "slug": "prop-margin-route-sketch",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Player-facing ink thumbnail route sketch with a little bridge, two wide roads, a ruined wayfarer's shelter, bend of a river and a crossing path into low wooded hills. Keep empty annotation pockets beside three locations. No false lettering or arrows.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nPlayer-facing ink thumbnail route sketch with a little bridge, two wide roads, a ruined wayfarer's shelter, bend of a river and a crossing path into low wooded hills. Keep empty annotation pockets beside three locations. No false lettering or arrows.",
+    "file": "732-prop-margin-route-sketch.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0627b0966858a6139363469ac75d61827b82357bafaf6a9790a78abbd5826433"
+  },
+  {
+    "id": 733,
+    "slug": "prop-disputed-dispatches",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Two overlapping light tan gate dispatch papers, upper corners clearly shown, each with distinct wax mark. Broad simple blank fields on both for later typesetting, no existing words. Overhead, left paper above and right paper low enough that their interiors remain clear.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nTwo overlapping light tan gate dispatch papers, upper corners clearly shown, each with distinct wax mark. Broad simple blank fields on both for later typesetting, no existing words. Overhead, left paper above and right paper low enough that their interiors remain clear.",
+    "file": "733-prop-disputed-dispatches.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "023743e663c7f10c6652ee6c7df07f976de5a06bc047472d0742864a5275378d"
+  },
+  {
+    "id": 734,
+    "slug": "prop-rescue-commission",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Single formal ivory rescue commission with an attached red wax pendant embossed with a simple arch, two near-invisible binding fold marks, blank central ink area and top quarter. Overhead, practical civic document, no illegible scratches in the field.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nSingle formal ivory rescue commission with an attached red wax pendant embossed with a simple arch, two near-invisible binding fold marks, blank central ink area and top quarter. Overhead, practical civic document, no illegible scratches in the field.",
+    "file": "734-prop-rescue-commission.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "7769d4c0b523ffad370981db5c98c91cce25fd1c728623ee550479879f01a28b"
+  },
+  {
+    "id": 735,
+    "slug": "prop-seal-ribbon",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Segmented broad crimson cloth ribbon laid open over warm pale paper, four large unmarked round cream wax settings and one faded empty imprint. Keep every setting visible with no lettering or numbers. Even low shadow, easy to cut out by hand.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nSegmented broad crimson cloth ribbon laid open over warm pale paper, four large unmarked round cream wax settings and one faded empty imprint. Keep every setting visible with no lettering or numbers. Even low shadow, easy to cut out by hand.",
+    "file": "735-prop-seal-ribbon.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0a46f34e18858ccb40d80d80b178128250c3b107f6761bfc373373af4c9062fb"
+  },
+  {
+    "id": 736,
+    "slug": "prop-narrow-evidence-docket",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "One narrow pale docket from a warehouse desk, rag paper with two columns lightly hand-ruled and a dark thumb mark at the lower margin. Clean open regions for dates and contents to be set later, no text, no modern graph lines.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nOne narrow pale docket from a warehouse desk, rag paper with two columns lightly hand-ruled and a dark thumb mark at the lower margin. Clean open regions for dates and contents to be set later, no text, no modern graph lines.",
+    "file": "736-prop-narrow-evidence-docket.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "cfb252bb509b7a27893de0255490d2af47d171e28e673a5226a4da5ffe159259"
+  },
+  {
+    "id": 737,
+    "slug": "prop-noticeboard-poster",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Single A5-sized pale grain paper pinned against a quiet clean walnut plank at top two corners. Almost whole sheet blank. Lower right torn and folded, never crosses writing area. Straight-on, no lettering, no overlaid tools.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nSingle A5-sized pale grain paper pinned against a quiet clean walnut plank at top two corners. Almost whole sheet blank. Lower right torn and folded, never crosses writing area. Straight-on, no lettering, no overlaid tools.",
+    "file": "737-prop-noticeboard-poster.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "4628ef0d210d4a99562e54d13e234e3cb72882944aa9bfb562e86cb27206577c"
+  },
+  {
+    "id": 738,
+    "slug": "prop-discharge-token",
+    "format": "handout",
+    "category": "player-handout",
+    "scene": "Circular pressed copper token with a worn abstract pair of open shutters at its center and a short blank inscription band around its rim. One side shown clearly, simple warm light, plain neutral warm background. No letters or glyph-like clutter.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: stylized-concept. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nOne medieval printable prop as a book handout base, on light neutral background when wanted. A4 portrait-friendly margins, author overlays all editable text later. No fake writing, marks resembling letters, or invented words. Edges and blank type areas intentional.\nCircular pressed copper token with a worn abstract pair of open shutters at its center and a short blank inscription band around its rim. One side shown clearly, simple warm light, plain neutral warm background. No letters or glyph-like clutter.",
+    "file": "738-prop-discharge-token.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "0bb31df413094250f3fe1f90e18d6c3a57510ca719b4362bed3d0859fa122551"
+  },
+  {
+    "id": 739,
+    "slug": "opener-the-company-sets-out",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Quiet upper third of a warm clear dawn sky for callout text. Below it a traveling company crossing rolling pasture toward a smoky roofed pass gate, wagon on left low frame, foot companions tight cluster. A4 portrait, weight down low; give the center line of sky a bright even value.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nQuiet upper third of a warm clear dawn sky for callout text. Below it a traveling company crossing rolling pasture toward a smoky roofed pass gate, wagon on left low frame, foot companions tight cluster. A4 portrait, weight down low; give the center line of sky a bright even value.",
+    "file": "739-opener-the-company-sets-out.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "2edbae822dfb38a1d9bb533e072a33fff3e0fda467abb0d956c2b333e1a8e560"
+  },
+  {
+    "id": 740,
+    "slug": "opener-a-healer-at-work",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Reserve upper third as plain pale plaster with minimal texture. Below, a road healer applying a sling in a sunlit infirmary, one helper drawing fresh water, strong readable small gestures and baskets against the lower edges. Jade cloth, warm cream room, outside light entering low.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nReserve upper third as plain pale plaster with minimal texture. Below, a road healer applying a sling in a sunlit infirmary, one helper drawing fresh water, strong readable small gestures and baskets against the lower edges. Jade cloth, warm cream room, outside light entering low.",
+    "file": "740-opener-a-healer-at-work.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "8b628acfe9241f64851fde81e6f7713dac533224e935675c92a46d28d287d122"
+  },
+  {
+    "id": 741,
+    "slug": "opener-last-lights-in-the-night-market",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "A broad dark indigo band of unbroken clear twilight sky above muted distant roof line in upper third. Below, two quiet sellers closing the emptying lantern market, blue-green shadows with copper lamp patches. Balanced composition, no other foreground clutter.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nA broad dark indigo band of unbroken clear twilight sky above muted distant roof line in upper third. Below, two quiet sellers closing the emptying lantern market, blue-green shadows with copper lamp patches. Balanced composition, no other foreground clutter.",
+    "file": "741-opener-last-lights-in-the-night-market.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b8fb5a215b92ded25ba6ba5985a2ac1c68645c6d5820e5cbc18e1aa87c0d60fd"
+  },
+  {
+    "id": 742,
+    "slug": "opener-relief-at-the-floodwater",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Straight calm pale overcast sky across upper third. Low frame, neighbors in a punt unloading clean blankets and dry sacks onto a raised stone landing, mud marks on buildings, soft russet and maize yellow below. Concerned care without battle.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nStraight calm pale overcast sky across upper third. Low frame, neighbors in a punt unloading clean blankets and dry sacks onto a raised stone landing, mud marks on buildings, soft russet and maize yellow below. Concerned care without battle.",
+    "file": "742-opener-relief-at-the-floodwater.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "6e413439fa99b3520e82ee13de8d777150dbc9255f47070952982d6336d441b5"
+  },
+  {
+    "id": 743,
+    "slug": "opener-a-map-at-the-end-of-the-road",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Upper third empty mellow warm-cream plaster or unlettered inner tent cloth, no intrusive beams. Lower frame, two travelers tracing a route with a finger across a large unlabeled sketch map set over a wheel, twilight landscape through tent opening at a lower corner.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nUpper third empty mellow warm-cream plaster or unlettered inner tent cloth, no intrusive beams. Lower frame, two travelers tracing a route with a finger across a large unlabeled sketch map set over a wheel, twilight landscape through tent opening at a lower corner.",
+    "file": "743-opener-a-map-at-the-end-of-the-road.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "07ebc74ff0e90ad17997c8f10921287d1d0b09264f0bd4b141da85389c162639"
+  },
+  {
+    "id": 744,
+    "slug": "opener-the-stewards-morning",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Top third even pale gray early autumn fog. A small town's caretaker opens a watergate at river level below, with rope, capstan and long reflections. One worker studying the incoming current. Simplified pale red roofs low in the distance.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nTop third even pale gray early autumn fog. A small town's caretaker opens a watergate at river level below, with rope, capstan and long reflections. One worker studying the incoming current. Simplified pale red roofs low in the distance.",
+    "file": "744-opener-the-stewards-morning.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "1af326014663e57aa9bc506bcf65c1591dd2ccfe4c7c4ad08b963d07c5159bce"
+  },
+  {
+    "id": 745,
+    "slug": "opener-ward-on-the-threshold",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Top third dark continuous indigo door-shadow for cream heading. Beneath it an adult village Shaper kneels to tie a temporary thread ward to an old doorway while two residents wait behind in warm light. Small teal and amber silhouette accents, no printed marks.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nTop third dark continuous indigo door-shadow for cream heading. Beneath it an adult village Shaper kneels to tie a temporary thread ward to an old doorway while two residents wait behind in warm light. Small teal and amber silhouette accents, no printed marks.",
+    "file": "745-opener-ward-on-the-threshold.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "081dbf33bf61e8c542352ab34c341e752c842d44201c6b37b485342ae9fd2e26"
+  },
+  {
+    "id": 746,
+    "slug": "opener-charter-on-the-table",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "High third quiet cream wall. At bottom a crowded charter table with council members around it, three hands poised for a pact, candles and plain documents, shadow shapes grouped away from the upper third. Gentle bronze and green contrast.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nHigh third quiet cream wall. At bottom a crowded charter table with council members around it, three hands poised for a pact, candles and plain documents, shadow shapes grouped away from the upper third. Gentle bronze and green contrast.",
+    "file": "746-opener-charter-on-the-table.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "9716514d3af2555d53e774dde8ec48787bdb6119d076370ce0a8ad41e99e7a1e"
+  },
+  {
+    "id": 747,
+    "slug": "opener-the-path-under-hemlocks",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Top third mostly even pale fog behind dark foliage kept at the far edges. Bottom a pair of trackers follows a small winter trail into a teal hemlock forest, boots and tracks visible with a slope and a fallen trunk. Distinct small silhouettes.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nTop third mostly even pale fog behind dark foliage kept at the far edges. Bottom a pair of trackers follows a small winter trail into a teal hemlock forest, boots and tracks visible with a slope and a fallen trunk. Distinct small silhouettes.",
+    "file": "747-opener-the-path-under-hemlocks.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "ff2d72737bd9ac99afb6c1b41fe60536bcdf77dc94e154b3e68f2bb566a61560"
+  },
+  {
+    "id": 748,
+    "slug": "opener-returning-to-the-forge",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Upper third dark clay blue interior wall for light titles, lightly textured and without shelves. At bottom two craftspeople open a heavy blue foundry door as clean morning light catches reclaimed parts waiting for repair. Bright earth color accents.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nUpper third dark clay blue interior wall for light titles, lightly textured and without shelves. At bottom two craftspeople open a heavy blue foundry door as clean morning light catches reclaimed parts waiting for repair. Bright earth color accents.",
+    "file": "748-opener-returning-to-the-forge.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "b7747fed53d7637c5c164711b76841c1b8af55744b54287f8170cc616c9c17be"
+  },
+  {
+    "id": 749,
+    "slug": "opener-wharf-before-the-crossing",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Broad pale sky almost unbroken in top third, soft pink horizon below its edge. Bottom scene is a tiny early ferry drawing up to a shingle landing where pack animals and travelers wait. Soft cobalt waters and crisp silhouettes, no painted signs.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nBroad pale sky almost unbroken in top third, soft pink horizon below its edge. Bottom scene is a tiny early ferry drawing up to a shingle landing where pack animals and travelers wait. Soft cobalt waters and crisp silhouettes, no painted signs.",
+    "file": "749-opener-wharf-before-the-crossing.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "72adc2db85e1aeb1cc3679a158ffc90e568b3cbaa60ca2c98128f9bb67c7e34a"
+  },
+  {
+    "id": 750,
+    "slug": "opener-dusk-at-the-boundary",
+    "format": "opener",
+    "category": "chapter-opener",
+    "scene": "Top third quiet spruce-indigo shadow area fading by hard shapes toward a plain twilight sky. Below, witnesses set a cloth and small oil lamp by a boundary stone in country rain. Dark teal and muted coral, no inscriptions or visible magic.",
+    "refs": [
+      "art/library/styles/inked-adventure-comic-vivid/anchor.png"
+    ],
+    "prompt": "Use case: illustration-story. Use the first reference only for the established Vivid Inked Adventure Comic rendering: variable brush weight, flat vivid natural colors, hard-edged shadow masses, sparse dry-brush and crisp plausible silhouettes. Original Fantasy Crux 2.0 book illustration with grounded fantasy materials. No lettering, captions, logo, frame or watermark.\nA4 portrait full-page chapter opener, around 1:1.4. Respect the blank low-detail upper third for book type. Keep faces and all salient visual information in the middle/lower part. Compose for a possible wide crop across the action band. Keep all essential details away from canvas edges.\nTop third quiet spruce-indigo shadow area fading by hard shapes toward a plain twilight sky. Below, witnesses set a cloth and small oil lamp by a boundary stone in country rain. Dark teal and muted coral, no inscriptions or visible magic.",
+    "file": "750-opener-dusk-at-the-boundary.png",
+    "status": "complete",
+    "generation": {
+      "tool": "built-in ImageGen",
+      "transparent_background": false
+    },
+    "reference_sha256": [
+      "10480e72ee8a9468d1fef3a6a7bdc8d53fc2272415d0cb5fdc3e7730d1de770a"
+    ],
+    "original_sha256": "42273989d688d4b0c05f8926bd890a238e1c356cf5bf1a31c36b2574b5adc3cf"
+  }
+]
