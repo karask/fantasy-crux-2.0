@@ -144,3 +144,26 @@ def plate(n, out, w_pt, h_pt, focus=0.5, fade_pt=70, sides="t", seed=3, px_per_p
     if "r" in sides: d = np.minimum(d, w - 1 - x)
     a = smooth(0.02 * f, f, d + noise)
     return _save(im, a, out)
+
+
+def corner(n, out, side="right", p=3.0, seed=5, maxw=1400, aspect=None):
+    """Corner piece: crisp where it bleeds off the outer edge and the foot, fading towards the
+    text along a rounded (superelliptic) edge, so the text wraps it in a curve."""
+    im = _load(n, None, maxw)
+    if aspect and im.height > im.width * aspect:      # crop to the frame, keeping the lower part
+        ch = int(im.width * aspect)
+        im = im.crop((0, im.height - ch - (im.height - ch) // 3, im.width, im.height - (im.height - ch) // 3))
+    w, h = im.size
+    y, x = np.mgrid[0:h, 0:w].astype(np.float32)
+    u = (w - 1 - x) / w if side == "right" else x / w       # 0 at the outer edge
+    v = (h - 1 - y) / h                                     # 0 at the foot
+    r = (u ** p + v ** p) ** (1 / p)
+    a = smooth(1.0, 0.70, r + 0.07 * fractal(h, w, 3, 2, seed))
+    return _save(im, a, out)
+
+
+def flat(out, w, h, rgba):
+    """Flat probe picture (layout probes only)."""
+    p = os.path.join(OUT, out + ".png")
+    Image.new("RGBA", (w, h), rgba).save(p)
+    return p

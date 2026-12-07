@@ -161,21 +161,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 2,
-     "img": "oval-ch3-9",
-     "lib": {
-      "n": 9,
-      "kind": "vignette",
-      "shape": "oval",
-      "fade": 0.2
-     },
-     "x": "center",
-     "w": 250,
-     "y": 330,
-     "threshold": 30,
-     "offset": 7
     }
    ],
    "title": {
@@ -413,21 +398,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 3,
-     "img": "oval-ch7-25",
-     "lib": {
-      "n": 25,
-      "kind": "vignette",
-      "shape": "oval",
-      "fade": 0.2
-     },
-     "x": "center",
-     "w": 250,
-     "y": 300,
-     "threshold": 30,
-     "offset": 7
     }
    ],
    "title": {
@@ -513,21 +483,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 6,
-     "img": "oval-ch8-47",
-     "lib": {
-      "n": 47,
-      "kind": "vignette",
-      "shape": "oval",
-      "fade": 0.2
-     },
-     "x": "center",
-     "w": 270,
-     "y": 320,
-     "threshold": 30,
-     "offset": 7
     }
    ],
    "title": {

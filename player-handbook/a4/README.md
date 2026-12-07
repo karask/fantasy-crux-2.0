@@ -1,24 +1,24 @@
 # Player's Handbook, A4 edition
 
-The Fantasy Crux 2.0 Player's Handbook as a 40-page A4 book in two columns, laid out
+The Fantasy Crux 2.0 Player's Handbook as a 36-page A4 book in two columns, laid out
 with DesignCraft in the same style as the adventure booklet. **Status: v03 draft for review.**
 
-- [Reading PDF](output/pdf/players-handbook-a4-v03.pdf) (images compressed, about 18 MB).
-  The print master (PDF/X-4, about 190 MB) is rebuilt with `build.py --pdf` and is not committed.
+- [Reading PDF](output/pdf/players-handbook-a4-v03.pdf) (images compressed, about 9 MB).
+  The print master (PDF/X-4, about 120 MB) is rebuilt with `build.py --pdf` and is not committed.
 
 | Pages | Chapter                                                               |
 | ----: | --------------------------------------------------------------------- |
 |   1–2 | Cover, welcome, contents                                              |
-|   3–5 | One: How to Play (tests, grades, Bonus and Penalty dice, Hero Points) |
-|   6–9 | Two: Create a Character (ten steps and a worked example)              |
-| 10–14 | Three: Combat                                                         |
-| 15–16 | Four: Wounds and Healing                                              |
-| 17–19 | Five: Adventuring                                                     |
-| 20–23 | Six: Equipment (weapons, armour, gear, animals, food and lodging)     |
-| 24–28 | Seven: Improvement and Talents                                        |
-| 29–38 | Eight: Shaping Magic                                                  |
-|    39 | Open Game License                                                     |
-|    40 | Back page art                                                         |
+|   3–4 | One: How to Play (tests, grades, Bonus and Penalty dice, Hero Points) |
+|   5–8 | Two: Create a Character (ten steps and a worked example)              |
+|  9–13 | Three: Combat                                                         |
+| 14–15 | Four: Wounds and Healing                                              |
+| 16–18 | Five: Adventuring                                                     |
+| 19–21 | Six: Equipment (weapons, armour, gear, animals, food and lodging)     |
+| 22–25 | Seven: Improvement and Talents                                        |
+| 26–34 | Eight: Shaping Magic                                                  |
+|    35 | Open Game License                                                     |
+|    36 | Back page art                                                         |
 
 ## How it differs from the retired A5 handbook
 
@@ -40,18 +40,25 @@ with DesignCraft in the same style as the adventure booklet. **Status: v03 draft
 
 ## Art placement (v03)
 
-Illustrations come from the library in `available-images/` (see the art catalogue), prepared by
-`build/art.py`:
+One illustration per page. Openers keep their banner, the last page of a chapter gets its
+bottom plate, and every other page gets one piece from `available-images/` (prepared by
+`build/art.py`), so pages never carry a stack of images.
 
-- **In-text art** sits in the column flow next to the rule it shows, so it moves with its text:
-  `{{art:name}}` in a chapter file, with the image number, kind and size under `art` in `book.json`.
-  `vignette` fades on all sides; `cutout` keys the black studio background out of an object spot
-  so the object stands on the paper.
-- **Centre pieces**: an oval vignette straddling the gutter in the middle of a text page, with
-  both columns wrapping round it (`images` entries with `"x": "center"` and a `lib` spec).
+- `{{art:name}}` in a chapter file marks where an illustration belongs; `art` in `book.json`
+  gives its library number and kind (`vignette` scene or `cutout` object). The marker itself
+  prints nothing.
+- `build.py` first lays the chapter out as a probe (tables and diagrams in flat green, each
+  marker as a coloured dot), sees which page each marker lands on, and gives each middle page
+  one illustration: its own marker first, else the nearest unused one, alternating scenes and
+  objects. Pages carrying a full-width panel get none.
+- Each piece is placed page by page and checked again after the text reflows, so it never sits
+  on a table or diagram. Treatments: a **corner piece** that bleeds off the foot and outer edge
+  of the outer column and fades towards the text along a rounded edge; a **centre oval** across
+  the gutter with both columns wrapping round it; or a **cut-out object** at the outer column
+  edge with the text wrapping its outline. The placements are written to `build/work/floats_*.json`.
 - **Bottom plates**: the last page of each chapter ends with balanced columns, and `build.py`
-  measures where the text stops and fills the rest with a plate (`plate` in `book.json`) that bleeds
-  off the foot and both sides and fades only where it meets the text.
+  fills the rest with a plate that bleeds off the foot and both sides and fades only where it
+  meets the text.
 - Chapter banners and the cover are unchanged. The licence has no art so it fits one page.
 
 ## Sources
