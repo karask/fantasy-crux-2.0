@@ -11,6 +11,7 @@ and build/img/ from prep_art.py plus ../diagrams/*.png from diagrams.py + render
 import glob, json, math, os, re, shutil, subprocess, sys
 import numpy as np
 from PIL import Image
+import art
 
 W = os.path.dirname(os.path.abspath(__file__))
 A4 = os.path.dirname(W)
@@ -50,7 +51,7 @@ def contents_table():
     st_p = os.path.join(WORK, "state.json")
     st = json.load(open(st_p)) if os.path.exists(st_p) else {}
     rows = ["| Chapter | Page |", "| --- | --- |"]
-    for ch in book["chapters"][1:]:
+    for ch in [c for c in book["chapters"][1:] if c["key"] != "back"]:
         t = ch.get("title", {})
         name = (t.get("kicker", "") + ": " + t["text"]) if t.get("kicker", "").startswith("Chapter") else t.get("text", ch["key"])
         rows.append(f"| {name} | {st.get(ch['key'], {}).get('start', '–')} |")
@@ -85,9 +86,17 @@ def table_widths(ast, force_wide=False):
     return tabs
 
 
-def md_to_docx(md_path, key):
+def md_to_docx(md_path, key, arts_spec):
     """Markdown -> docx for DesignCraft, plus table column widths and marker lists."""
     src = open(md_path).read()
+    # {{art:name}} -> the marker plus its caption (book.json "art"), laid out by gen.py
+    def art_mark(m):
+        spec = arts_spec.get(m.group(1))
+        if spec is None:
+            raise SystemExit(f"{key}: no book.json art entry for {m.group(1)}")
+        cap = spec.get("caption")
+        return m.group(0) + ("\n\n::: {custom-style=\"Art Caption\"}\n" + cap + "\n:::" if cap else "")
+    src = re.sub(r"^\{\{art:([a-z0-9-]+)\}\}$", art_mark, src, flags=re.M)
     # Talent and Shaping metadata lines ("*3 IP · … · Passive*") get their own style.
     src = re.sub(r"^\*([^*\n]+ · [^*\n]+)\*$", lambda m: '::: {custom-style="Talent Meta"}\n' + m.group(1) + "\n:::", src, flags=re.M)
     if "{{contents}}" in src:
@@ -111,13 +120,99 @@ def md_to_docx(md_path, key):
     tabs = table_widths(ast)
     json.dump(tabs, open(docx + ".tables.json", "w"))
     figs = re.findall(r"^\{\{fig:([a-z0-9-]+)\}\}$", src, flags=re.M)
-    return docx, figs, src.count("{{wide}}"), panels
+    arts = re.findall(r"^\{\{art:([a-z0-9-]+)\}\}$", src, flags=re.M)
+    return docx, figs, src.count("{{wide}}"), panels, arts
+
+
+def prep_art(name, spec, out=None):
+    """Make build/img/art-NAME.png from the library (cached on the spec)."""
+    import hashlib
+    out = out or ("art-" + name)
+    sig = hashlib.md5(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:10]
+    stamp = os.path.join(art.OUT, out + ".sig")
+    if os.path.exists(os.path.join(art.OUT, out + ".png")) and os.path.exists(stamp) and open(stamp).read() == sig:
+        return
+    kind = spec.get("kind", "vignette")
+    if kind == "full":      # full-bleed page art: no fade, every edge bleeds off the trim
+        im = Image.open(art.lib(spec["n"])).convert("RGB")
+        im.save(os.path.join(art.OUT, out + ".png"), optimize=True)
+    elif kind == "cutout":
+        art.cutout(spec["n"], out, close=spec.get("close", 9))
+    else:
+        art.vignette(spec["n"], out, crop=spec.get("crop"), shape=spec.get("shape", "rect"), width=spec.get("fade", 0.16),
+                     seed=spec["n"])
+    open(stamp, "w").write(sig)
+
+
+PW, PH, BLEED = 595.2755905511812, 841.8897637795275, 8.5
+
+
+def page_origin(start, n):
+    """Same as gen.py: 1-based local page -> (spread index, x offset in the spread)."""
+    i = n - 1
+    side = "left" if (start + i) % 2 == 0 else "right"
+    if start % 2 == 1:
+        return (0, 0.0) if i == 0 else ((i + 1) // 2, 0.0 if side == "left" else PW)
+    return i // 2, (0.0 if side == "left" else PW)
+
+
+def text_bottom(dc_file, page):
+    """Lowest inked line on a page (points), from a 1 pt = 1 px render."""
+    tmp = os.path.join(WORK, "probe")
+    shutil.rmtree(tmp, ignore_errors=True)
+    subprocess.run([D, "run", "--in", dc_file, "--scale", "1", "--all-pages", tmp + "/"], capture_output=True)
+    f = sorted(glob.glob(tmp + "/*.png"))[page - 1]
+    a = np.asarray(Image.open(f).convert("L"), np.float32)
+    band = a[50:int(PH) - 62, 36:int(PW) - 36]
+    rows = np.where((band < 125).sum(axis=1) > 2)[0]
+    shutil.rmtree(tmp, ignore_errors=True)
+    return 50 + (rows.max() if len(rows) else 0)
+
+
+def add_plate(ch, out, start, page):
+    """Fill the space under a chapter's last lines with a plate that bleeds off the foot and both sides."""
+    sp = ch["plate"]
+    y = text_bottom(out, page) + sp.get("gap", 4)
+    h = PH + BLEED - y
+    if h < sp.get("min", 110):
+        print(f"  {ch['key']}: no room for a plate ({h:.0f} pt)")
+        return
+    w = PW + 2 * BLEED
+    name = "plate-" + ch["key"]
+    p = art.plate(sp["n"], name, w, h, focus=sp.get("focus", 0.5), fade_pt=sp.get("fade", min(90, h * 0.35)), seed=sp["n"])
+    s, x0 = page_origin(start, page)
+    folio = str(start + page - 1)
+    side_right = (start + page - 1) % 2 == 1
+    fx = x0 + (PW - 42 - 40 if side_right else 42 - 6)
+    cmds = [
+        'frame.create {"spread": %d, "rect": [%f, %f, %f, %f], "content": "graphic"}' % (s, x0 - BLEED, y, x0 + PW + BLEED, PH + BLEED),
+        'file.place {"path": "%s", "frame": "$0.id", "embed": true}' % p,
+        'object.fit {"mode": "fillProportionally", "ids": ["$0.id"]}',
+        # folio on top of the plate, in light ink
+        'frame.create {"spread": %d, "rect": [%f, %f, %f, %f], "content": "text", "text": "%s"}' % (s, fx, PH - 40, fx + 46, PH - 26, folio),
+        'text.select {"story": "$3.story", "anchor": 0, "focus": %d}' % len(folio),
+        'style.paragraph.apply {"name": "Folio"}',
+        'type.char {"attrs": {"fill": "Vellum"}}',
+        'object.textFrameOptions {"ids": ["$3.id"], "ignoreWrap": true, "inset": 0}',
+        'document.inspect {}',
+    ]
+    r = subprocess.run([D, "script", "-", "--in", out, "--save", out], input="\n".join(cmds) + "\n", capture_output=True, text=True).stdout
+    d = last_json(r)
+    if d.get("error"):
+        print("PLATE FAIL", ch["key"], d.get("failedIndex"), d["error"][:300])
+        sys.exit(1)
+    print(f"  {ch['key']}: plate {sp['n']} {h:.0f} pt high on page {start + page - 1}")
 
 
 def build_chapter(ch, start):
     key = ch["key"]
-    docx, figs, nwide, panels = md_to_docx(os.path.join(A4, "content", ch["md"]), key)
-    cfg = dict(ch, startPage=start, out="work/ch_" + key, docx=docx, figures=figs, wideCount=nwide, panelDocx=panels)
+    docx, figs, nwide, panels, arts = md_to_docx(os.path.join(A4, "content", ch["md"]), key, ch.get("art", {}))
+    for a in arts:
+        prep_art(a, ch["art"][a])
+    for it in ch.get("images", []):
+        if it.get("lib"):
+            prep_art(it["img"], it["lib"], out=it["img"])
+    cfg = dict(ch, startPage=start, out="work/ch_" + key, docx=docx, figures=figs, wideCount=nwide, panelDocx=panels, artMarks=arts)
     p = os.path.join(WORK, "cfg_" + key + ".json")
     json.dump(cfg, open(p, "w"))
     subprocess.run(["python3", os.path.join(W, "gen.py"), p], check=True, stdout=subprocess.DEVNULL)
@@ -144,6 +239,14 @@ def build_chapter(ch, start):
             break
         shutil.move(trial, out)
         ins, keep = ti, keep - 1
+    if ch.get("balance", True):
+        # balance the two columns of the frame where the chapter ends, so the last page ends level
+        main = max(ins["stories"], key=lambda s: s["length"])
+        r = subprocess.run([D, "script", "-", "--in", out, "--save", out], capture_output=True, text=True,
+                           input='object.textFrameOptions {"ids": [%d], "balanceColumns": true}\ndocument.inspect {}\n' % main["frames"][-1]).stdout
+        ins = last_json(r)["results"][-1]
+    if ch.get("plate"):
+        add_plate(ch, out, start, keep)
     over = [s["id"] for s in ins["stories"] if s.get("overset") and s["length"] > 5]
     print(f"{key}: pages {start}-{start + keep - 1} ({keep}){' OVERSET ' + str(over) if over else ''}")
     return keep

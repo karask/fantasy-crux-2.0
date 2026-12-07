@@ -2,6 +2,8 @@
 
 There are no fixed spell lists. A Shaper builds each effect from a **cell**: a **Technique** (what you do) joined to a **Form** (what you affect). Unmake·Fire harms with fire; Ward·Fire protects against it; Scry·Mind reads thoughts. Six Techniques and ten Forms make sixty possible cells, and you learn each one separately.
 
+{{art:tell}}
+
 To cast, you describe what you want, price it in **Magnitude (M)**, roll your **Shaping** skill, and pay **Power Points** equal to the Magnitude.
 
 ## Becoming a Shaper
@@ -41,6 +43,8 @@ At creation, reserve the 20 IP before you allocate skill points (Chapter Two). W
 | Paths | Routes, thresholds, distance, destinations and spatial links. Never time travel. |
 | Fate | Chance not yet decided, omens, vows and declared contingencies. Never a settled event or a forced choice. |
 
+{{art:openbook}}
+
 | Technique | What it does, and its limits |
 | --- | --- |
 | Conjure | Create a substance, object, barrier, phenomenon, route or being. Nothing it makes strikes on arrival. |
@@ -69,6 +73,8 @@ Then price it. Each part has a rating from 0 to 5, and Magnitude is their sum:
 ### Intensity: how strong
 
 Rate each **outcome** (one thing the Shaping does) at the lowest Intensity that covers it.
+
+{{art:forcebolt}}
 
 | I | Degree | Typical outcome |
 | --- | --- | --- |
@@ -183,6 +189,8 @@ Use the attempt's highest outcome Intensity. Backlash follows the Form you attem
 
 Every defence is an **opposed test** against the caster's Shaping roll. The caster must succeed **and** win. (The critical-hit demotion of Chapter Three does not apply.)
 
+{{art:contest}}
+
 | The magic… | Defence |
 | --- | --- |
 | Flies at you (one target) | Dodge −1P, or a shield's Active Guard −1P (a Reaction) |
@@ -240,6 +248,8 @@ Pick the lowest Intensity that buys the result. The cell explains *how*; it neve
 
 A Ward gives **one** benefit: AP against one class of harm; **+1B (I2) or +2B (I4)** to one defence; or **denial**, priced as restraint, where each crossing opposes the right defence against your stored roll.
 
+{{art:pier}}
+
 | Class of harm | Covers |
 | --- | --- |
 | Physical | Blows, missiles, falls and crushing. |
@@ -263,6 +273,8 @@ Ward AP never adds to worn armour against one source: use the higher. A **barrie
 | Faster movement | **I1** +3 m; **I2** ×1.5; **I3** ×2; **I4** ×3. |
 | Senses | **I1** Low-Light Sight; **I2** Night Vision; **I3** Blind Sight; **I4** a broad sense. |
 | Breathing | **I1** hold breath 10 minutes; **I2** breathe one medium; **I3** no need to breathe. |
+
+{{art:orb}}
 
 You use your own Movement Action for a granted movement and choose where to go; it needs Duration but no concentration. A speed outcome boosts one named movement mode; work it out first, then apply Fatigue, darkness or load. If flight ends in mid-air, you fall. A movement mode is permission, not success: Athletics may still be needed in violent currents, on unstable surfaces or in tight gaps. Passing through matter grants no protection or sight inside it, and if you cannot get out in the same Movement Action you return to where you went in.
 
@@ -302,6 +314,8 @@ Name exactly what the condition does: "paralysed" gives no free damage or helple
 
 **Hiding and illusions.** I2 gives −1P to notice through one sense; I3 hides from one sense completely; I4 from every sense the cell governs. Conjure·Mind shows something absent; Alter·Mind changes or hides what is there. Reach counts **minds**, each resisting with Persistence; anyone not targeted, including later arrivals, sees normally, and Mindless creatures are never fooled. A fixed illusion needs no concentration; steering it does. Illusions never harm. A suspicious witness can spend a Combat Action on Perception against the stored roll: success shows it is false, but neither ends it nor reveals what it hides, and after a failure they need new evidence to try again. Physical cells can reach the same result where they allow it (Bend·Fire bends light, Bend·Air/Storm sound, Alter·Flesh appearance), using their real targets and defences. Fog and smoke give ordinary obscurity.
 
+{{art:stones}}
+
 **Paths.** Bend·Paths I2 moves a willing subject, or an unwilling one up to 3 m; I3 relocates an unwilling one anywhere within Range (I4 if that removes it from the fight). An unwilling subject resists with Resilience. Conjure·Paths I3+ opens a **stationary, one-way portal**; making it move or work both ways is another outcome. Crossing takes a Movement Action, and sight, attacks and objects cross too: Range is measured to the entrance plus from the exit to the target, and cover at either opening counts. Reach limits each traveller's size and the total number that can cross; the portal closes when that allowance is used. Range must reach both the subject or entrance and the destination. Arrival must be empty, stable, big enough and safe, or nobody moves. Paths gives **no free falling, collision, restraint, suffocation or damage.** A visible moving opening, or an area, is avoided with Dodge at −1P.
 
 **Fate.** Fate works only on chance not yet decided. Declare it in full: *"When [observable event] happens before [expiry], [named subject] gets [exact paid effect] on [named test, narrow endeavour or consequence]."* I1 gives an omen or coincidence with no numbers; I2 gives +1B/−1P and I4 +2B/−2P. An event later than the casting needs Trigger and fires once. Hostile Fate is resisted with Persistence; vows never compel obedience, and Scry·Fate shows possibilities, not certainty. Fate deals no HP damage and grants no rerolls, automatic success, extra Actions, chosen die results, wider critical ranges, changed damage rolls or changes to the past.
@@ -309,6 +323,8 @@ Name exactly what the condition does: "paralysed" gives no free damage or helple
 ### Summons
 
 **Conjure** creates a temporary being from its Form; **calling** brings an existing being that belongs to a Form, or one linked to you. You can have only **one** combat-capable summon, conjured or called, or one actively controlled subject, at a time. Reach cannot get round this.
+
+{{art:spiritwind}}
 
 **Standing orders.** When you cast, give one short order ("guard me", "attack the ogre", "hold this door"). The summon acts on its own turn, right after yours, with its own Combat Action, Movement Action and base Reaction, including Opportunity Attacks when it is told to guard or attack. A Mindless summon follows the order literally; one with a mind uses judgement. Changing the order costs your **Movement Action**, once a round, within 15 m and line of effect. Out of range, or while you are unconscious, it keeps its last order. It needs Duration but no concentration, so hurting you does not end it. It ends at 0 HP, at the end of its Duration, when you dismiss it, or by Dispel.
 
@@ -354,6 +370,8 @@ An unwilling being resists with **Persistence or 20 × its Threat Intensity %**,
 
 The total M of all your **ongoing** Shapings cannot exceed your **INT**. Instant effects count nothing once resolved. You can dismiss your own magic on your turn, free.
 
+{{art:hourglass}}
+
 {{fig:active}}
 
 **Everything ongoing counts** its full M: Wards, barriers, summons, control, movement, senses, concealment, conditions, reserves, waiting Triggers and tied anchors. Only enchantments held in Enchantment Capacity are exempt. A Critical still counts full M, and a temporary change to INT does not change the limit.
@@ -376,6 +394,8 @@ Combat Action: cast with **M = the target's full M + Range** (Reach 0, whatever 
 
 You need a ritual for **M above Safe + 2, Intensity 5, Range 4+, Reach 3+ or Duration 3+**. A ritual never raises your maximum Intensity.
 
+{{art:ancestors}}
+
 **Prepare.** Spend **one hour per M** in a prepared place, with your full Practice and a fitting focus or offering. The ritual's limit is Safe M + 2 or twice Safe M, whichever is greater.
 
 **Test.** Up to Safe M: no penalty; 1–2 above: −1P; 3+ above: −2P. Then add the ritual's **+1B**, help and circumstances. Failing above Safe M is still overreach.
@@ -392,6 +412,8 @@ You need a ritual for **M above Safe + 2, Intensity 5, Range 4+, Reach 3+ or Dur
 *4 IP · Shaping 51% · Reaction*
 
 When you see a successful Shaping cast or arriving within 15 m, spend your **base Reaction** (and have PP at least its M). Oppose your Shaping against its roll; succeed and win to stop it. Pay its **full M** either way; a Fumble also causes Backlash at that M. Counter **replaces** your own defence: if it fails, you cannot also Dodge or resist. Only one Counter can answer a Shaping, and a Counter cannot itself be Countered.
+
+{{art:prevails}}
 
 ### Steady Casting
 *3 IP · Shaping 76% · Passive*
@@ -440,6 +462,8 @@ Gain **Enchantment Capacity** equal to your **POW** (Magical Items, below).
 ## Magical Items
 
 Anyone can use an enchanted item; no skill or cell is needed. It shows its maker's Tell, and a hostile effect uses the maker's stored roll.
+
+{{art:talisman}}
 
 | Kind | How it works |
 | --- | --- |

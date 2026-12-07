@@ -13,13 +13,6 @@
      "w": 612.3,
      "y": -8.5,
      "wrap": "none"
-    },
-    {
-     "page": 2,
-     "img": "shared-rules-codex",
-     "x": "outer",
-     "w": 400,
-     "bottom": true
     }
    ],
    "title": {
@@ -42,7 +35,13 @@
    },
    "storyPage": 2,
    "keepLast": true,
-   "maxPages": 2
+   "maxPages": 2,
+   "art": {},
+   "plate": {
+    "n": 703,
+    "focus": 0.45
+   },
+   "balance": false
   },
   {
    "key": "ch1",
@@ -72,6 +71,27 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "opposed": {
+     "n": 33,
+     "kind": "vignette",
+     "scale": 0.92
+    },
+    "helping": {
+     "n": 707,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "token": {
+     "n": 610,
+     "kind": "cutout",
+     "scale": 0.34
+    }
+   },
+   "plate": {
+    "n": 705,
+    "focus": 0.5
    }
   },
   {
@@ -85,16 +105,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 4,
-     "img": "medieval-village",
-     "w": 300,
-     "caption": "Ilan guards caravans: Close Combat 58%, Dodge 54%.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 240
     }
    ],
    "title": {
@@ -112,6 +122,32 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "concept": {
+     "n": 538,
+     "kind": "vignette",
+     "scale": 0.7
+    },
+    "ancestry": {
+     "n": 695,
+     "kind": "vignette",
+     "scale": 0.6
+    },
+    "spellbook": {
+     "n": 597,
+     "kind": "cutout",
+     "scale": 0.46
+    },
+    "rope": {
+     "n": 617,
+     "kind": "cutout",
+     "scale": 0.36,
+     "close": 3
+    }
+   },
+   "plate": {
+    "n": 41
    }
   },
   {
@@ -127,14 +163,19 @@
      "tuck": 0
     },
     {
-     "page": 5,
-     "img": "ranged-from-cover",
-     "w": 340,
-     "caption": "Behind a low wall: attackers shoot at −1P.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 240
+     "page": 2,
+     "img": "oval-ch3-9",
+     "lib": {
+      "n": 9,
+      "kind": "vignette",
+      "shape": "oval",
+      "fade": 0.2
+     },
+     "x": "center",
+     "w": 250,
+     "y": 330,
+     "threshold": 30,
+     "offset": 7
     }
    ],
    "title": {
@@ -152,6 +193,36 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "buckler": {
+     "n": 589,
+     "kind": "cutout",
+     "scale": 0.38
+    },
+    "grapple": {
+     "n": 680,
+     "kind": "vignette",
+     "scale": 0.74
+    },
+    "cover": {
+     "n": 676,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "crossbow": {
+     "n": 586,
+     "kind": "cutout",
+     "scale": 0.5
+    },
+    "rider": {
+     "n": 38,
+     "kind": "vignette",
+     "scale": 0.8
+    }
+   },
+   "plate": {
+    "n": 61
    }
   },
   {
@@ -165,16 +236,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 2,
-     "img": "shield-reaction",
-     "w": 440,
-     "caption": "Parry, then armour: only what gets through costs HP.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 260
     }
    ],
    "title": {
@@ -192,6 +253,21 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "staunch": {
+     "n": 684,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "herbs": {
+     "n": 629,
+     "kind": "cutout",
+     "scale": 0.36
+    }
+   },
+   "plate": {
+    "n": 685
    }
   },
   {
@@ -205,16 +281,6 @@
      "banner": true,
      "w": 0,
      "tuck": 0
-    },
-    {
-     "page": 3,
-     "img": "rope-rescue-fall",
-     "w": 440,
-     "caption": "Falling: 1D6 damage for every full 3 m.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 240
     }
    ],
    "title": {
@@ -232,6 +298,41 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "climb": {
+     "n": 20,
+     "kind": "vignette",
+     "scale": 0.74
+    },
+    "keys": {
+     "n": 618,
+     "kind": "cutout",
+     "scale": 0.38
+    },
+    "ferrypost": {
+     "n": 111,
+     "kind": "vignette",
+     "scale": 0.7
+    },
+    "fatigue": {
+     "n": 688,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "loaf": {
+     "n": 632,
+     "kind": "cutout",
+     "scale": 0.32
+    },
+    "lantern": {
+     "n": 612,
+     "kind": "cutout",
+     "scale": 0.36
+    }
+   },
+   "plate": {
+    "n": 64
    }
   },
   {
@@ -269,7 +370,37 @@
      "y": 58
     }
    },
-   "maxPages": 10
+   "maxPages": 10,
+   "art": {
+    "helm": {
+     "n": 590,
+     "kind": "cutout",
+     "scale": 0.4
+    },
+    "compass": {
+     "n": 621,
+     "kind": "cutout",
+     "scale": 0.36
+    },
+    "purse": {
+     "n": 643,
+     "kind": "cutout",
+     "scale": 0.32
+    },
+    "torch": {
+     "n": 613,
+     "kind": "cutout",
+     "scale": 0.42
+    },
+    "stable": {
+     "n": 168,
+     "kind": "vignette",
+     "scale": 0.8
+    }
+   },
+   "plate": {
+    "n": 132
+   }
   },
   {
    "key": "ch7",
@@ -284,14 +415,19 @@
      "tuck": 0
     },
     {
-     "page": 4,
-     "img": "battle-command",
-     "w": 340,
-     "caption": "Tactician: an army you command takes half the casualties.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 240
+     "page": 3,
+     "img": "oval-ch7-25",
+     "lib": {
+      "n": 25,
+      "kind": "vignette",
+      "shape": "oval",
+      "fade": 0.2
+     },
+     "x": "center",
+     "w": 250,
+     "y": 300,
+     "threshold": 30,
+     "offset": 7
     }
    ],
    "title": {
@@ -309,6 +445,61 @@
      595.3,
      412
     ]
+   },
+   "art": {
+    "falchion": {
+     "n": 575,
+     "kind": "cutout",
+     "scale": 0.44
+    },
+    "shield": {
+     "n": 587,
+     "kind": "cutout",
+     "scale": 0.54
+    },
+    "hold": {
+     "n": 681,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "longbow": {
+     "n": 585,
+     "kind": "cutout",
+     "scale": 0.54
+    },
+    "window": {
+     "n": 34,
+     "kind": "vignette",
+     "scale": 0.5
+    },
+    "padlock": {
+     "n": 647,
+     "kind": "cutout",
+     "scale": 0.28
+    },
+    "host": {
+     "n": 709,
+     "kind": "vignette",
+     "scale": 0.62
+    },
+    "smithy": {
+     "n": 107,
+     "kind": "vignette",
+     "scale": 0.6
+    },
+    "track": {
+     "n": 712,
+     "kind": "vignette",
+     "scale": 0.5
+    },
+    "vial": {
+     "n": 628,
+     "kind": "cutout",
+     "scale": 0.26
+    }
+   },
+   "plate": {
+    "n": 49
    }
   },
   {
@@ -324,14 +515,19 @@
      "tuck": 0
     },
     {
-     "page": 9,
-     "img": "enchanted-sword-identification",
-     "w": 420,
-     "caption": "Sense Magic shows that an item is magic, and its Form.",
-     "x": "outer",
-     "bottom": true,
-     "keep": true,
-     "capW": 240
+     "page": 6,
+     "img": "oval-ch8-47",
+     "lib": {
+      "n": 47,
+      "kind": "vignette",
+      "shape": "oval",
+      "fade": 0.2
+     },
+     "x": "center",
+     "w": 270,
+     "y": 320,
+     "threshold": 30,
+     "offset": 7
     }
    ],
    "title": {
@@ -350,41 +546,122 @@
      412
     ]
    },
-   "maxPages": 12
+   "maxPages": 12,
+   "art": {
+    "tell": {
+     "n": 691,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "openbook": {
+     "n": 598,
+     "kind": "cutout",
+     "scale": 0.56
+    },
+    "forcebolt": {
+     "n": 16,
+     "kind": "vignette",
+     "scale": 0.84
+    },
+    "contest": {
+     "n": 693,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "pier": {
+     "n": 40,
+     "kind": "vignette",
+     "scale": 0.8
+    },
+    "orb": {
+     "n": 599,
+     "kind": "cutout",
+     "scale": 0.34
+    },
+    "stones": {
+     "n": 600,
+     "kind": "cutout",
+     "scale": 0.34
+    },
+    "spiritwind": {
+     "n": 24,
+     "kind": "vignette",
+     "scale": 0.84
+    },
+    "hourglass": {
+     "n": 608,
+     "kind": "cutout",
+     "scale": 0.32
+    },
+    "ancestors": {
+     "n": 55,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "prevails": {
+     "n": 694,
+     "kind": "vignette",
+     "scale": 1.0
+    },
+    "talisman": {
+     "n": 602,
+     "kind": "cutout",
+     "scale": 0.34
+    }
+   },
+   "plate": {
+    "n": 58
+   }
   },
   {
    "key": "lic",
    "md": "99-licence.md",
    "runningHead": "Open Game License",
-   "images": [
-    {
-     "page": 1,
-     "img": "lic-T",
-     "banner": true,
-     "w": 0,
-     "tuck": 0
-    }
-   ],
-   "bodySize": 7.6,
-   "bodyLeading": 9.2,
+   "images": [],
+   "bodySize": 7.0,
+   "bodyLeading": 8.3,
    "title": {
     "kicker": "Fantasy Crux 2.0",
     "text": "Open Game License",
-    "size": 26,
+    "size": 20,
     "rect": [
      40,
-     322,
+     36,
      555,
-     400
+     92
     ],
     "spacer": [
      0,
      0,
      595.3,
-     412
+     100
     ]
    },
-   "maxPages": 4
+   "maxPages": 1,
+   "art": {}
+  },
+  {
+   "key": "back",
+   "md": "99-back.md",
+   "runningHead": "",
+   "maxPages": 1,
+   "keepLast": true,
+   "balance": false,
+   "images": [
+    {
+     "page": 1,
+     "img": "back-art",
+     "lib": {
+      "n": 153,
+      "kind": "full"
+     },
+     "fixed": true,
+     "x": -8.5,
+     "w": 612.3,
+     "y": -8.5,
+     "wrap": "none"
+    }
+   ]
   }
  ]
 }

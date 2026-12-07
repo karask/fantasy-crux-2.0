@@ -107,12 +107,5 @@ if __name__ == "__main__":
                "ch7": "rally-at-the-breach", "ch8": "fire-shaping", "lic": "copyright-scriptorium"}
     for k, v in banners.items():
         fade(v, k + "-T", "b", maxw=1536, width=0.30, seed=sum(map(ord, k)))
-    # floats beside the rules they illustrate
-    floats = ["shield-reaction", "grapple-reversal", "ranged-from-cover", "night-senses-stalking", "rope-rescue-fall",
-              "mechanisms-trapwork", "armour-field-sketch", "ambusher-from-rafters", "ward-against-flame",
-              "spirit-possession", "illusion-double", "ritual-company", "enchanted-sword-identification",
-              "battle-command", "shared-rules-codex", "medieval-village"]
-    for i, f in enumerate(floats):
-        fade(f, f + "-L", "rtb", seed=i + 1)
-        fade(f, f + "-R", "ltb", seed=i + 1)
+    # in-text art, centre pieces and bottom plates come from available-images/ via art.py (build.py)
     print("ok")

@@ -98,6 +98,9 @@ cmd("style.paragraph.create", {"name": "Folio", "para": {"align": "center", "hyp
 cmd("style.paragraph.create", {"name": "Caption", "para": {"align": "center", "hyphenate": False},
     "chars": {"fontFamily": "EB Garamond", "fontStyle": "Italic", "size": 8.8,
               "leading": {"kind": "points", "value": 10.6}, "fill": "Teal"}})
+cmd("style.paragraph.create", {"name": "Art Caption", "para": {"align": "center", "hyphenate": False, "firstLineIndent": 0,
+    "spaceBefore": 0, "spaceAfter": 7, "leftIndent": 10, "rightIndent": 10},
+    "chars": {"fontFamily": "EB Garamond", "fontStyle": "Italic", "size": 8.8, "leading": {"kind": "points", "value": 10.4}, "fill": "Teal"}})
 cmd("style.paragraph.create", {"name": "Legal", "basedOn": "First Paragraph",
     "para": {"spaceAfter": 3, "align": "left"}, "chars": {"size": 7.4, "leading": {"kind": "points", "value": 8.9}}})
 
@@ -156,7 +159,7 @@ for it in cfg.get("images", []):
         pos = "right" if side == "left" else "left"
     if it.get("banner"):
         name, pos, w = it["img"], "left", PW + 2 * BLEED
-    elif it.get("fixed"):
+    elif it.get("fixed") or it.get("lib"):
         name = it["img"]
     else:
         name = it["img"] + ("-L" if pos == "left" else "-R")
@@ -164,7 +167,11 @@ for it in cfg.get("images", []):
     im = Image.open(ipath)
     h = w * im.height / im.width
     ov = BLEED if it.get("banner") else it.get("bleedOut", 12)
-    x = -ov if pos == "left" else (PW - w + ov if pos == "right" else (PW - w) / 2 if pos == "center" else float(pos))
+    if pos == "center":   # centred on the text block, straddling the column gutter
+        ml_, mr_ = (M["inside"], M["outside"]) if side == "right" else (M["outside"], M["inside"])
+        x = ml_ + (PW - ml_ - mr_ - w) / 2
+    else:
+        x = -ov if pos == "left" else (PW - w + ov if pos == "right" else float(pos))
     y = -BLEED if it.get("banner") else it.get("y", PH + BLEED - h)
     if it.get("bottom"):
         # floats stop above the folio; full-page art (fixed) may still bleed off the foot
@@ -282,6 +289,26 @@ for name in cfg.get("figures", []):
     cmd("file.place", {"path": os.path.join(DIAG, name + ".png"), "frame": ref(g, "id"), "embed": True})
     cmd("object.fit", {"mode": "fillProportionally", "ids": [ref(g, "id")]})
     cmd("anchored.insert", {"ids": [ref(g, "id")], "story": ST, "pos": ref(f, "0.start"), "position": "aboveLine", "align": "center", "spaceBefore": 4, "spaceAfter": 6})
+
+# ---------------------------------------------------------------- in-text art: {{art:name}}
+# A vignette or cut-out object anchored in the column flow, so it always sits with its text.
+for name in cfg.get("artMarks", []):
+    spec = cfg["art"][name]
+    f = cmd("find.find", {"find": "{{art:%s}}" % name, "scope": "story", "story": ST})
+    cmd("text.select", {"story": ST, "anchor": ref(f, "0.start"), "focus": ref(f, "0.end")})
+    cmd("text.insert", {"text": ""})
+    cmd("text.select", {"story": ST, "anchor": ref(f, "0.start"), "focus": ref(f, "0.start")})
+    cmd("type.para", {"attrs": {"spaceBefore": 0, "spaceAfter": 0, "firstLineIndent": 0, "align": "center",
+                                "keepLinesTogether": True, "keepWithNext": 1 if spec.get("caption") else 0}})
+    ipath = os.path.join(IMG, "art-" + name + ".png")
+    im = Image.open(ipath)
+    fw = COLW * spec.get("scale", 1.0)
+    fh = fw * im.height / im.width
+    g = cmd("frame.create", {"spread": 0, "rect": [0, 0, fw, fh], "content": "graphic"})
+    cmd("file.place", {"path": ipath, "frame": ref(g, "id"), "embed": True})
+    cmd("object.fit", {"mode": "fillProportionally", "ids": [ref(g, "id")]})
+    cmd("anchored.insert", {"ids": [ref(g, "id")], "story": ST, "pos": ref(f, "0.start"), "position": "aboveLine",
+                            "align": spec.get("align", "center"), "spaceBefore": spec.get("before", 2), "spaceAfter": spec.get("after", 2)})
 
 # ---------------------------------------------------------------- end block
 e = cfg.get("end")
