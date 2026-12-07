@@ -18,6 +18,7 @@ M = dict(top=58, bottom=64, inside=54, outside=42)
 GUT = 16
 COLW = (PW - M["inside"] - M["outside"] - GUT) / 2
 cfg = json.load(open(sys.argv[1]))
+PROBE = cfg.get("probe", False)   # layout probe: tables/diagrams in flat green, art markers as coloured dots
 START = cfg.get("startPage", 1)
 NPAGES = max([cfg.get("maxPages", 10)] + [i["page"] for i in cfg.get("images", [])])
 
@@ -49,6 +50,8 @@ cmd("file.new", {"preset": "A4", "facingPages": True, "margins": M, "bleed": BLE
                  "startPage": START, "columns": 2, "gutter": GUT, "title": "Fantasy Crux Player's Handbook"})
 
 SW = {"Ink": "#2b2018", "Oxblood": "#7b2a1a", "Gold": "#a07a35", "Teal": "#2c4c55", "Mist": "#e4d6b6", "Vellum": "#f3ead6"}
+SW["TableHead"] = "#00c000" if PROBE else SW["Oxblood"]
+SW["TableStripe"] = "#00c000" if PROBE else SW["Mist"]
 for k, v in SW.items():
     r_, g_, b_ = (int(v[i:i + 2], 16) / 255 for i in (1, 3, 5))
     k_ = 1 - max(r_, g_, b_)
@@ -98,6 +101,9 @@ cmd("style.paragraph.create", {"name": "Folio", "para": {"align": "center", "hyp
 cmd("style.paragraph.create", {"name": "Caption", "para": {"align": "center", "hyphenate": False},
     "chars": {"fontFamily": "EB Garamond", "fontStyle": "Italic", "size": 8.8,
               "leading": {"kind": "points", "value": 10.6}, "fill": "Teal"}})
+cmd("style.paragraph.create", {"name": "Art Caption", "para": {"align": "center", "hyphenate": False, "firstLineIndent": 0,
+    "spaceBefore": 0, "spaceAfter": 7, "leftIndent": 10, "rightIndent": 10},
+    "chars": {"fontFamily": "EB Garamond", "fontStyle": "Italic", "size": 8.8, "leading": {"kind": "points", "value": 10.4}, "fill": "Teal"}})
 cmd("style.paragraph.create", {"name": "Legal", "basedOn": "First Paragraph",
     "para": {"spaceAfter": 3, "align": "left"}, "chars": {"size": 7.4, "leading": {"kind": "points", "value": 8.9}}})
 
@@ -156,7 +162,7 @@ for it in cfg.get("images", []):
         pos = "right" if side == "left" else "left"
     if it.get("banner"):
         name, pos, w = it["img"], "left", PW + 2 * BLEED
-    elif it.get("fixed"):
+    elif it.get("fixed") or it.get("lib"):
         name = it["img"]
     else:
         name = it["img"] + ("-L" if pos == "left" else "-R")
@@ -164,7 +170,11 @@ for it in cfg.get("images", []):
     im = Image.open(ipath)
     h = w * im.height / im.width
     ov = BLEED if it.get("banner") else it.get("bleedOut", 12)
-    x = -ov if pos == "left" else (PW - w + ov if pos == "right" else (PW - w) / 2 if pos == "center" else float(pos))
+    if pos == "center":   # centred on the text block, straddling the column gutter
+        ml_, mr_ = (M["inside"], M["outside"]) if side == "right" else (M["outside"], M["inside"])
+        x = ml_ + (PW - ml_ - mr_ - w) / 2
+    else:
+        x = -ov if pos == "left" else (PW - w + ov if pos == "right" else float(pos))
     y = -BLEED if it.get("banner") else it.get("y", PH + BLEED - h)
     if it.get("bottom"):
         # floats stop above the folio; full-page art (fixed) may still bleed off the foot
@@ -178,6 +188,8 @@ for it in cfg.get("images", []):
         wrap = {"mode": "jumpObject", "offset": it.get("offset", 4)}
     if it.get("wrap") == "none":
         wrap = None
+    if PROBE:
+        ipath = cfg["probeBlank"]
     place_image(s, rect, ipath, wrap=wrap)
     if it.get("caption"):
         cw = it.get("capW", 170)
@@ -236,9 +248,9 @@ def fmt_tables(ST, tables, pre=""):
         last = len(widths) - 1
         cmd("table.setCell", {"story": ST, "table": tid, "rows": [0, nr - 1], "cols": [0, last], "insets": [3, 4, 2.6, 4], "stroke": {"weight": 0, "edges": "all"}})
         cmd("table.setCell", {"story": ST, "table": tid, "rows": [0, nr - 1], "cols": [0, last], "stroke": {"weight": 0.5, "color": "Gold", "edges": ["innerHorizontal", "bottom"]}})
-        cmd("table.setCell", {"story": ST, "table": tid, "rows": [0, 0], "cols": [0, last], "fill": "Oxblood", "tint": 1.0, "vj": "center"})
+        cmd("table.setCell", {"story": ST, "table": tid, "rows": [0, 0], "cols": [0, last], "fill": "TableHead", "tint": 1.0, "vj": "center"})
         for r in range(2, nr, 2):
-            cmd("table.setCell", {"story": ST, "table": tid, "rows": [r, r], "cols": [0, last], "fill": "Mist", "tint": 0.55})
+            cmd("table.setCell", {"story": ST, "table": tid, "rows": [r, r], "cols": [0, last], "fill": "TableStripe", "tint": 1.0 if PROBE else 0.55})
         cmd("table.options", {"story": ST, "table": tid, "headerRows": 1, "repeatHeader": True, "spaceBefore": 5, "spaceAfter": 7})
         cmd("style.cell.create", {"name": f"{pre}TBody{tid}", "paragraphStyle": "Table Text"})
         cmd("style.cell.apply", {"name": f"{pre}TBody{tid}", "story": ST, "table": tid, "rows": [1, nr - 1], "cols": [0, last]})
@@ -279,9 +291,43 @@ for name in cfg.get("figures", []):
     im = Image.open(os.path.join(DIAG, name + ".png"))
     fw = COLW * cfg.get("figScale", {}).get(name, 1.0)
     g = cmd("frame.create", {"spread": 0, "rect": [0, 0, fw, fw * im.height / im.width], "content": "graphic"})
-    cmd("file.place", {"path": os.path.join(DIAG, name + ".png"), "frame": ref(g, "id"), "embed": True})
+    cmd("file.place", {"path": cfg["probeGreen"] if PROBE else os.path.join(DIAG, name + ".png"), "frame": ref(g, "id"), "embed": True})
     cmd("object.fit", {"mode": "fillProportionally", "ids": [ref(g, "id")]})
     cmd("anchored.insert", {"ids": [ref(g, "id")], "story": ST, "pos": ref(f, "0.start"), "position": "aboveLine", "align": "center", "spaceBefore": 4, "spaceAfter": 6})
+
+# ---------------------------------------------------------------- art markers: {{art:name}}
+# Markers only say where an illustration belongs in the text. The marker paragraph is removed;
+# in a probe build a tiny coloured dot is left inline so build.py can see which page it lands on.
+for k_, name in enumerate(cfg.get("artMarks", [])):
+    g = cmd("find.find", {"find": r"\{\{art:%s\}\}[\r\n\x{2029}]" % name, "grep": True, "scope": "story", "story": ST})
+    cmd("text.select", {"story": ST, "anchor": ref(g, "0.start"), "focus": ref(g, "0.end")})
+    cmd("text.insert", {"text": ""})
+    if PROBE:
+        dot = cmd("frame.create", {"spread": 0, "rect": [0, 0, 5, 5], "content": "graphic"})
+        cmd("file.place", {"path": cfg["probeDots"][k_], "frame": ref(dot, "id"), "embed": True})
+        cmd("object.fit", {"mode": "fillProportionally", "ids": [ref(dot, "id")]})
+        cmd("anchored.insert", {"ids": [ref(dot, "id")], "story": ST, "pos": ref(g, "0.start"), "position": "inline"})
+
+# ---------------------------------------------------------------- page art: one illustration per page
+# Chosen and positioned by build.py: corner pieces bleed off the foot and outer edge, ovals sit in
+# the page centre across the gutter, cut-out objects stand at the outer column edge. Text wraps the
+# alpha contour of each.
+for fl in cfg.get("floats", []):
+    fs_, fx0, _ = page_origin(fl["page"])
+    r = fl["rect"]
+    rect = [fx0 + r[0], r[1], fx0 + r[2], r[3]]
+    wrap = {"mode": "contour", "contour": "alphaChannel", "threshold": fl.get("threshold", 40), "offset": fl.get("offset", 7),
+            "side": fl.get("side", "bothSides")}
+    if fl.get("wrap") == "jump":
+        wrap = {"mode": "jumpObject", "offset": fl.get("offset", 4)}
+    place_image(fs_, rect, cfg["probeBlank"] if PROBE and fl.get("blank") else fl["path"], wrap=wrap)
+    if fl.get("folio"):
+        num = str(START + fl["page"] - 1)
+        side_right = (START + fl["page"] - 1) % 2 == 1
+        fx = fx0 + (PW - M["outside"] - 40 if side_right else M["outside"] - 6)
+        ff = text_frame(fs_, [fx, PH - 40, fx + 46, PH - 26], num, "Folio")
+        cmd("text.select", {"story": ref(ff, "story"), "anchor": 0, "focus": len(num)})
+        cmd("type.char", {"attrs": {"fill": "Vellum"}})
 
 # ---------------------------------------------------------------- end block
 e = cfg.get("end")

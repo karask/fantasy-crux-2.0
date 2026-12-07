@@ -4,6 +4,10 @@ This handbook is everything a player needs: how to roll, how to make and grow a 
 
 Read Chapter One first. Then make a character with Chapter Two, and dip into the rest as play needs it. Shaded boxes hold examples; diagrams repeat a rule shown beside them.
 
+```{=openxml}
+<w:p><w:r><w:br w:type="column"/></w:r></w:p>
+```
+
 ## Contents
 
 {{contents}}
