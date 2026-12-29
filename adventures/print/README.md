@@ -5,7 +5,6 @@ A4 PDFs of the one-shot adventures, typeset from their Markdown files. The Markd
 ```sh
 PYTHON=/path/to/python node adventures/print/render.mjs twelve-below
 PYTHON=/path/to/python node adventures/print/render.mjs the-last-errand
-PYTHON=/path/to/python node adventures/print/render.mjs lullaby-for-a-dragon
 ```
 
 Run from the repository root. `PYTHON` must have pypdf, pypdfium2 and Pillow. The PDFs are written to `output/pdf/<adventure>-gm.pdf`.

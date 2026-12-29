@@ -1,6 +1,6 @@
 # Fantasy Crux NPC portraits
 
-This set contains 100 of 100 planned Vivid Inked Adventure Comic portraits. The roster covers 83 named characters from the Crownless Realms gazetteer and written adventures, plus 17 reusable roles for future adventures. The finished artwork includes 93 player-facing portraits and 7 GM portraits.
+This set contains 92 Vivid Inked Adventure Comic portraits. The roster covers 75 named characters from the Crownless Realms gazetteer and written adventures, plus 17 reusable roles for future adventures. The finished artwork includes 86 player-facing portraits and 6 GM portraits.
 
 - [Player-facing cast and portraits](cast-player.md)
 - [Gamemaster cast and portraits, with spoilers](cast-gm.md)
