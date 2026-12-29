@@ -13,6 +13,8 @@ aliases:
   - magical shields
   - does armour stop magic
   - can a shield block a firebolt
+  - interrupt a caster
+  - hit while casting
 ---
 
 ## Cast {#magic-cast}
@@ -24,6 +26,14 @@ aliases:
 5. **Resolve.** Resolve any Counter and defence, pay PP, then apply the effect.
 
 Casting requires your Practice, your Tell, a valid target, and line of effect, unless Scry, Indirect, or ritual Range says otherwise. If your Practice is prevented, you cannot cast.
+
+### Hit while casting {#magic-hit-while-casting}
+
+If you take damage after you start casting but before you roll Shaping, test Persistence. On a success, cast as normal. On a failure the Shaping is lost: you spend the Combat Action and lose 1 PP, but suffer no Backlash. The test takes no modifier for the damage taken.
+
+- **Only damage counts.** A hit that is dodged, parried, or fully stopped by armour does not force the test.
+- **Timing.** Casting takes one Combat Action, so this normally needs an attacker who [Delays](/rules/combat/#rounds-and-actions--common-combat-actions) to interrupt the casting and wins the opposed test to act first. Damage taken earlier in the round does not count.
+- **Blocking the Practice is different.** If someone prevents a Practice you need, such as covering your mouth or pinning your hands, you cannot cast at all, with no Persistence test.
 
 ## Safe Magnitude and overreach {#magic-overreach}
 

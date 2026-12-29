@@ -49,7 +49,7 @@ Shaping caps at 100% and improves normally, at most once between adventures. Lea
 
 Every Shaper defines:
 
-- **Practice:** what you visibly do to cast, such as speech, gestures, a focus, prayer, or trance. It can be interrupted; if it is prevented, you cannot cast.
+- **Practice:** what you visibly do to cast, such as speech, gestures, a focus, prayer, or trance. It can be interrupted; if it is prevented, you cannot cast, and [damage while casting](/rules/magic/#casting-and-defence--magic-hit-while-casting) can make you lose the Shaping.
 - **Tell:** an unavoidable sign around you and any ranged target or area. It reveals magic, not its purpose.
 
 Anyone watching the Practice notices the Tell. It is also automatically noticeable within `10 × Magnitude` metres of you and the target, minimum 3 metres. Cosmetic style is free; concealing the Tell requires the [Veiled](/rules/talents/#veiled) Talent.

@@ -24,7 +24,7 @@ At creation, reserve the 20 IP before you allocate skill points (Chapter Two). W
 
 **Later.** A new cell with your specialty costs **2 IP**; any other cell costs **4 IP** and a significant ordeal or a master. Shaping itself improves like any skill.
 
-**Practice and Tell.** Decide how you cast (your **Practice**: words, gestures, a focus, prayer, trance) and how your magic shows (your **Tell**: a glow, a chill, whispering). Anyone can interrupt the Practice; if it is prevented, you cannot cast. The Tell appears around you and any ranged target. Anyone watching notices it, and so does anyone within **10 × M metres** (minimum 3 m). It reveals that magic happened, not what it does.
+**Practice and Tell.** Decide how you cast (your **Practice**: words, gestures, a focus, prayer, trance) and how your magic shows (your **Tell**: a glow, a chill, whispering). Anyone can interrupt the Practice; if it is prevented, you cannot cast (see **Hit while casting**, below). The Tell appears around you and any ranged target. Anyone watching notices it, and so does anyone within **10 × M metres** (minimum 3 m). It reveals that magic happened, not what it does.
 
 **INT and POW.** POW is your fuel (maximum PP). INT is how much magic you can keep running at once (Keeping Magic Active, below).
 
@@ -169,6 +169,8 @@ Casting takes **one Combat Action**; you keep your Movement Action and Reactions
 | Fumble | Nothing happens; lose **full M** and suffer **Backlash**. |
 
 A defence that stops the Shaping does not refund the cost. A Hero Point reroll comes before any PP loss or Backlash. If you reach 0 PP, the Shaping resolves first and then you fall unconscious.
+
+**Hit while casting.** If you take damage after you start casting but before you roll Shaping, test **Persistence**, unmodified. On a failure the Shaping is lost: the Combat Action is spent and you lose **1 PP**, with no Backlash. Only damage counts: a hit that is dodged, parried or fully stopped by armour does not. Since casting takes one Combat Action, this normally needs an attacker who **Delayed** and won the opposed test to act first (Chapter Three); damage earlier in the round does not count. If someone blocks a Practice you need, such as covering your mouth or pinning your hands, you cannot cast at all, with no test.
 
 **Backlash.** Failed overreach and Fumbles cause Backlash. Roll 1D4, or the GM chooses one that fits the Form and situation:
 
