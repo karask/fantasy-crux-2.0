@@ -101,6 +101,8 @@ A hit that stays critical ignores a negative DM and all other extra damage (such
 
 Holding **two ready one-handed items** gives you **one** extra option each round. An empty hand counts, because a punch is a weapon: sword and dagger, sword and shield, sword and free hand, or two bare fists all qualify. A two-handed weapon leaves no hand free.
 
+{{art:buckler}}
+
 - **Extra attack:** right after a standard Close or Unarmed Combat attack (hit or miss), make one free attack with the other hand at **−1P**. It costs no Action or Reaction; DM applies to both attacks.
 - **Extra Reaction:** keep the other item ready for one extra **Parry or Opportunity Attack at −1P**. It can be an Active Guard, but never a Dodge.
 
@@ -125,6 +127,8 @@ Using either option rules out the other until next round, and your base Reaction
 ## Grappling
 
 Grab an enemy to hold them rather than hurt them.
+
+{{art:grapple}}
 
 **Seize.** Spend a Combat Action against an adjacent target, committing one free grasping limb (or two). Roll **Unarmed Combat.** An aware target can spend one Reaction to oppose you with **Dodge or Parry**; if it does not, you need only succeed. If you win, you hold them; if not, your hands stay free.
 
@@ -160,6 +164,8 @@ Spend a Combat Action and test **Ranged Combat** against a target in range.
 
 Cover makes you harder to hit; it does not reduce damage.
 
+{{art:cover}}
+
 | Cover | Attacker's roll |
 | --- | --- |
 | Partial (a low wall) | −1P |
@@ -182,6 +188,8 @@ Missiles are Light, so a winning Active Guard with any shield blocks them comple
 
 - **Light crossbow:** reloading uses your Movement Action **and** your base Reaction.
 - **Heavy crossbow:** reloading uses the whole round: Combat Action, Movement Action and all Reactions.
+
+{{art:crossbow}}
 
 ### Shooting into a crowd
 
@@ -221,6 +229,8 @@ A prone defender therefore gives the attacker +1B and takes −1P on its own Rea
 ### Mounted combat
 
 A rider gains **+1B** on Close Combat attacks and Parries against an adjacent opponent on foot, who suffers **−1P** on Reactions against the rider. Neither applies if the opponent is as tall as the rider or uses a weapon at least two Sizes larger. Use the mount's Movement; a lance Charge uses the mount's DM. A rider's weapon skill cannot exceed their Riding. On a mount unused to battle, test Riding at the start of each round; on a failure it Sprints away at its first chance.
+
+{{art:rider}}
 
 ## Intimidate
 

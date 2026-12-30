@@ -24,6 +24,8 @@ A small shield can stay strapped to your arm while you use a 2H ranged weapon, b
 
 Subtract your armour's **AP** from every hit, after any Parry. Wearing two armours does not add their AP.
 
+{{art:helm}}
+
 | Armour | AP | ENC | Cost |
 | --- | --- | --- | --- |
 | Leather | 2 | 3 | 500 SP |
@@ -92,6 +94,8 @@ Armour ENC counts toward your load **and** comes off your Combat Order. Wearers 
 
 Prices assume a prosperous city market. Towns stock less, villages sell mostly local goods, and remote places may charge more or want barter. A dash under ENC means negligible.
 
+{{art:compass}}
+
 | Item | ENC | Cost |
 | --- | --- | --- |
 | Backpack | 1 | 5 SP |
@@ -131,6 +135,8 @@ Prices assume a prosperous city market. Towns stock less, villages sell mostly l
 
 Contents keep their ENC. A **backpack** holds 20 ENC, a **slingbag** 15, a **large sack** 10 and a **small sack** 5. A **quiver** holds 30 arrows or bolts, and a **waterskin** two days' water for one person. **Rope or a grappling hook** bears 50 ENC, 50 SIZ, or 50 of both together.
 
+{{art:purse}}
+
 ### Tools
 
 - **Block and tackle:** needs 10 m of rope. +1B to Mechanisms with large traps, and makes suitable engineering work possible.
@@ -150,6 +156,8 @@ Contents keep their ENC. A **backpack** holds 20 ENC, a **slingbag** 15, a **lar
 - **Torch:** burns 1 hour and lights a 3 m radius. Only a fumbled attack puts it out. As a weapon it is a club at −1P that deals **1D4 fire damage** instead of club damage.
 - **Lamp oil,** spilled and lit, keeps a small fire going for one minute.
 
+{{art:torch}}
+
 ## Animals and Transport
 
 | Animal, vehicle or service | Cost |
@@ -164,5 +172,7 @@ Contents keep their ENC. A **backpack** holds 20 ENC, a **slingbag** 15, a **lar
 | Saddle and bridle | 75 SP |
 | Cart / wagon / chariot | 75 / 300 / 600 SP |
 | Travel by ship / post-horse / wagon | 1 / 2 / 5 SP per km |
+
+{{art:stable}}
 
 **Food and lodging** per day, poor / average / superior: **lodging** 2 CP / 1 SP / 5 SP; **food and drink** 1 CP / 5 CP / 2 SP. **Trail rations** cost 5 CP a day. Training, pedigree, scarcity, danger and local custom can all change prices.

@@ -59,6 +59,8 @@ A modest advantage or obstacle is usually +1B or −1P. Most of this handbook's 
 
 When two characters compete, or one resists another, **both roll** their own skill with their own dice. Then compare:
 
+{{art:opposed}}
+
 1. **Better grade wins:** Critical > Success > Failure > Fumble.
 2. **Both succeed at the same grade:** the higher roll wins.
 3. **Both fail at the same grade:** the lower roll wins.
@@ -69,6 +71,8 @@ When two characters compete, or one resists another, **both roll** their own ski
 ### Helping
 
 Allies with a practical way to help, and normally **26% or more** in the skill, give the acting character **+1B in total**, however many help. Exceptionally effective help can give +2B.
+
+{{art:helping}}
 
 ## Your Character Sheet
 
@@ -90,6 +94,8 @@ These numbers appear on every sheet. Chapter Two shows how to work them out.
 ### Hero Points
 
 Every character starts with **2 Hero Points**; the GM awards more for heroic play and major achievements. Spend one when you declare its effect:
+
+{{art:token}}
 
 - **Reroll:** reroll a failed test (a Fumble counts) after seeing it but before its consequences. The new result stands. Any test can be rerolled only once, whatever the source.
 - **Downgrade a Major Wound** or **Avoid Death:** see Chapter Four.

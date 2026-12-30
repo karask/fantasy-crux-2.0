@@ -31,6 +31,8 @@ Shaping and the magical Talents are in Chapter Eight.
 
 These four apply to one **exact weapon type**, such as longsword. Buy them again for another type, never twice for the same one.
 
+{{art:falchion}}
+
 ### Favoured Weapon
 *3 IP · Close or Ranged Combat 51% · Passive*
 
@@ -75,6 +77,8 @@ Your extra off-hand attack or Reaction has no −1P. You still choose **one** of
 
 While aware and holding a ready medium or large shield, ranged attacks and individually targeted Projected Shapings against you take −1P. No Reaction needed. Use this or terrain cover, whichever is better, not both. No effect against areas or Direct magic.
 
+{{art:shield}}
+
 ### Missile Guard
 *2 IP · Close Combat 51% · Passive*
 
@@ -116,6 +120,8 @@ Attack with a ready shield. On a hit: no damage; push the target **2 m**, and it
 
 Your punches and kicks deal **1D4 + DM** and are **Medium**.
 
+{{art:hold}}
+
 ### Master Brawler
 *4 IP · Unarmed Combat 76% and Iron Fist · Passive*
 
@@ -138,6 +144,8 @@ Make one blunt attack. If not stopped, roll damage + DM, then apply partial Parr
 
 Taking a Reaction no longer spoils your Aim.
 
+{{art:longbow}}
+
 ### Point-Blank Shot
 *3 IP · Ranged Combat 51% · Passive*
 
@@ -159,6 +167,8 @@ Give up all Reactions this round to make **two** bow or sling attacks at −1P e
 *3 IP · Deception 51% · Passive*
 
 While moving at half Movement or less, Perception tests to notice you take −1P. It does not hide your companions or your light.
+
+{{art:window}}
 
 ### Killing Angle
 *4 IP · Deception 51% · Passive*
@@ -190,6 +200,8 @@ Pick a pocket or plant a small item in one Combat Action instead of a minute (De
 
 Open a lock or disable a trap as one Action instead of an extended attempt. Resistant devices still oppose you; a Fumble springs a trap.
 
+{{art:padlock}}
+
 ### Close-Quarters Knack
 *2 IP · DEX 13 and SIZ 9 or lower · Passive*
 
@@ -201,6 +213,8 @@ Remove one remaining Penalty die that cramped surroundings put on Athletics or M
 *2 IP · Influence 51% · Passive*
 
 Remove one remaining Penalty die when you persuade or bargain with someone willing to listen. Never for threats.
+
+{{art:host}}
 
 ### Commanding Presence
 *2 IP · Influence 51% · Passive*
@@ -228,6 +242,8 @@ An army you command takes **half** its normal battle casualties. When your beate
 *4 IP · Healing 51% · Passive*
 
 Your after-battle treatment restores **1D4 + 2 HP**. If it fails you may try once more on that patient before their next rest.
+
+{{art:smithy}}
 
 ### Field Surgeon
 *3 IP · Healing 76% · Passive*
@@ -266,6 +282,8 @@ Choose a terrain (forest, mountain, desert, swamp, steppe, coast…): remove one
 
 Remove one remaining Penalty die when finding or following a trail. It combines with Terrain Expertise.
 
+{{art:track}}
+
 ### Wayfinder
 *2 IP · Natural Lore 51% · Passive*
 
@@ -274,6 +292,8 @@ While you can see the sky or read the ground, a navigation Fumble becomes an ord
 ## Alchemy
 
 Each Talent brews **one dose a day** from **50 SP** of materials. A dose lasts a month; choose its effect when you brew it.
+
+{{art:vial}}
 
 ### Alchemist
 *4 IP · Lore (Alchemy) 51% · Passive*

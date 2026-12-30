@@ -17,6 +17,8 @@ There are no classes. You build exactly the person you imagine, step by step, an
 
 Write one sentence: **who you are, what you do well, and what drives you.** Compare ideas with the other players and the GM so everyone fits the campaign; a varied group solves more problems.
 
+{{art:concept}}
+
 > **Examples.** A foolhardy veteran seeking glory. An observant caravan scout paying off an old debt. A disgraced courtier surviving on wit.
 
 ## 2. Ancestry
@@ -31,6 +33,8 @@ Six ancestries are recommended for player characters. Ask the GM which fit the c
 | Orc | 10 | 8 | 8 | 10 | 6 | 6 | 8 |
 | Goblin | 6 | 7 | 12 | 4 | 9 | 8 | 10 |
 | Lizardfolk | 11 | 8 | 6 | 8 | 9 | 7 | 7 |
+
+{{art:ancestry}}
 
 ## 3. Characteristics
 
@@ -185,6 +189,8 @@ Each point adds 1% to a skill in that pool's category. You cannot move points be
 
 Magic needs the **Shaping Talent, which costs 20 IP**. To begin play as a Shaper, decide now and reserve those 20 IP **before** you allocate skill points; only then can you put up to 30 Knowledge points into Shaping.
 
+{{art:spellbook}}
+
 > **Example.** A human trades 20 Resistance, 20 Combat and 10 Practical points for 10 bonus IP. With the normal 10 IP that makes the 20 for Shaping. The pools left to spend are 30 / 30 / 50 / 65, and no IP remain.
 
 A nonhuman's innate package also comes out of the same IP. If you cannot afford both, start without magic and learn it later (Chapter Eight).
@@ -203,6 +209,8 @@ Choose one free package. Both contain **leather armour, one ranged weapon and a 
 
 - **one two-handed close-combat weapon,** or
 - **one shield and one one-handed close-combat weapon.**
+
+{{art:rope}}
 
 Everyone also gets a **backpack, 10 m of rope, two weeks of travelling provisions, flint and tinder, and a waterskin**, plus **4D6 × 10 silver pieces (SP)**. The GM may let you buy more before play. **100 CP (copper) = 10 SP = 1 GP (gold).**
 

@@ -2,6 +2,8 @@
 
 Losing HP is ordinary wear. A **Major Wound** is different: it happens when **one hit** deals damage **at least equal to your MWL** after Parry, armour and any magical reserve. Take the HP loss, and you gain both conditions:
 
+{{art:staunch}}
+
 - **Wounded:** −1P on every test.
 - **Bleeding:** lose 1 HP at the end of every round.
 
@@ -20,6 +22,8 @@ At **0 HP** you fall unconscious and are **Dying**. If you are still Dying at th
 ## Healing After the Fight
 
 All Healing tests need a **Healing Kit**; without one they are at −2P. Each kit holds five uses, and every attempt spends one, success or failure.
+
+{{art:herbs}}
 
 **Ordinary damage.** After an encounter, a patient who is **not Wounded** can receive **one** Healing attempt before their next full rest. Success restores **1D4 HP**. It is one attempt, not one success: a failure cannot be retried.
 

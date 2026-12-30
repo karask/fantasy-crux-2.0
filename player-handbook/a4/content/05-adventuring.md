@@ -16,6 +16,8 @@ Describe what you do; the GM picks the skill. Routine work with time and tools n
 
 **Persuade or bargain.** Use Influence; the other side usually resists with Persistence or Influence. Success changes their immediate decision, never their basic self-preservation.
 
+{{art:climb}}
+
 **Haggle.** Oppose Trade. The winner moves the price **10%** their way, **20%** on a Critical; double it if the loser Fumbles. A Trade success also values an item to within 10%.
 
 **Rumours and contacts.** Streetwise takes **1D4 hours** to find information, a contact or illicit goods.
@@ -23,6 +25,8 @@ Describe what you do; the GM picks the skill. Routine work with time and tools n
 ### Stealth and fine work
 
 **Deception against Perception** covers sneaking, hiding things, disguise and sleight of hand. Picking a pocket or planting an item normally needs **a minute** of access.
+
+{{art:keys}}
 
 **Locks and traps** use Mechanisms and normally take at least a minute. A device built to resist tampering opposes you with its maker's Mechanisms.
 
@@ -35,6 +39,8 @@ Describe what you do; the GM picks the skill. Routine work with time and tools n
 ### Mounts, wagons and boats
 
 Walking a trained mount with tack, driving on flat ground and sailing calm water need no roll. Test Riding, Driving or Sailing when speed, terrain or weather make it dangerous.
+
+{{art:ferrypost}}
 
 ### Tools
 
@@ -71,6 +77,8 @@ Add up the ENC of your weapons, armour, containers and their contents. Your capa
 
 After strenuous activity, or during it if exhaustion might stop you, the GM calls for a **Resilience** test.
 
+{{art:fatigue}}
+
 {{fig:fatigue}}
 
 | State | All tests | Movement | Combat Order |
@@ -84,11 +92,15 @@ Failing while fresh makes you **Fatigued**. Failing another strenuous test while
 
 You can go without for a while: **shelter, CON hours; food, CON days; water, CON × 2 hours** (CON hours in arid land, CON ÷ 2 in extreme heat). After three days without food, Fatigue tests are at −1P even inside that time.
 
+{{art:loaf}}
+
 When the time runs out, each missing necessity costs **one Fatigue test at −1P and 1D6 damage per day**. That damage cannot heal until you fix the cause.
 
 ## Light and Darkness
 
 Check the light **at the target** for seeing and attacking, and **at the mover** for Movement.
+
+{{art:lantern}}
 
 {{fig:light}}
 
