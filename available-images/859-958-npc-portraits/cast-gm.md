@@ -22,9 +22,3 @@ The names and roles follow the linked source documents. Original visual details 
 | Portrait | Role | Source |
 |---|---|---|
 | [Aster Vael](originals/gm/911-aster-vael.png) | Imperial courier | [Character source](../../adventures/the-last-errand/02-npcs.md) |
-
-## Lullaby for a Dragon
-
-| Portrait | Role | Source |
-|---|---|---|
-| [Vermeil](originals/gm/923-vermeil.png) | Red-gold dragon beneath the Warm Hill | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |

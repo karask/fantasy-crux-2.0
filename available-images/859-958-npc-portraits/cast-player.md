@@ -106,18 +106,6 @@ The names and roles follow the linked source documents. Original visual details 
 | [Haldra Stonemoot](originals/player/921-haldra-stonemoot.png) | Compact debt-witness | [Character source](../../adventures/the-last-errand/02-npcs.md) |
 | [Rider-Captain Urza Ironvow](originals/player/922-urza-ironvow.png) | Red Switchback Banner captain | [Character source](../../adventures/the-last-errand/02-npcs.md) |
 
-## Lullaby for a Dragon
-
-| Portrait | Role | Source |
-|---|---|---|
-| [Lucan Vasse](originals/player/924-lucan-vasse.png) | Vasse prodigal | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Grell](originals/player/925-grell.png) | Rope carrier | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Wick](originals/player/926-wick.png) | Dexterous crew member | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Gran Perrine Vasse](originals/player/927-perrine-vasse.png) | Keeper of the harvest song | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Odile Vasse](originals/player/928-odile-vasse.png) | Warm Hill vintner | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Tobin Vasse](originals/player/929-tobin-vasse.png) | Young Warm Hill watchman | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-| [Lady Isaura Harrow](originals/player/930-isaura-harrow.png) | Collector of imperial art | [Character source](../../adventures/lullaby-for-a-dragon/02-npcs.md) |
-
 ## Reusable roles for future adventures
 
 | Portrait | Role | Source |
