@@ -56,7 +56,7 @@ The established four-PC choice remains **Mara, Pebb, Dori, and Tamsin**. Ilen is
 
 Everyone has Whitewater upbringing and own Language (River Crown), with fluent everyday speech. Their ancestry does not automatically teach a foreign culture or language. The shared promise is **nobody gets left behind**; none of the personal goals requires betraying another PC.
 
-For three players, the existing **Pebb, Dori, and Tamsin** option preserves negotiation, engineering, close-combat defence, and treatment. Dori's Athletics is only 36%, so plan physical rescues with ropes, tools, and assistance. The [player brief](../adventures/the-lamp-that-went-dark/03-party-and-player-brief.md) gives the revised three-player bond.
+For three players, the existing **Pebb, Dori, and Tamsin** option preserves negotiation, engineering, close-combat defence, and treatment. Dori's Athletics is only 36%, so plan physical rescues with ropes, tools, and assistance. The player brief in _The Lamp That Went Dark_ gives the revised three-player bond.
 
 The adventure supplies its shared rescue kit at the briefing. Those supplies are additional scene equipment and have not been copied into eight personal inventories. Encounter guidance still covers three to five PCs; the roster has been checked against creation rules, not playtested as an eight-PC encounter group.
 
