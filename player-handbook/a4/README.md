@@ -42,7 +42,8 @@ with DesignCraft in the same style as the adventure booklet. **Status: v03 draft
 
 One illustration per page. Openers keep their banner, the last page of a chapter gets its
 bottom plate, and every other page gets one piece from `available-images/` (prepared by
-`build/art.py`), so pages never carry a stack of images.
+`build/art.py`), so pages never carry a stack of images. Only the images the handbook uses
+are kept in `available-images/`; the full library is in karask/fc-images-1.
 
 - `{{art:name}}` in a chapter file marks where an illustration belongs; `art` in `book.json`
   gives its library number and kind (`vignette` scene or `cutout` object). The marker itself
