@@ -11,6 +11,14 @@ playwright-report/
 *.pem
 *.log
 
-# Adventure PDF build review output and the Horse Fair preview site (local only)
-adventures/print/review/
-adventures/the-dragon-at-the-horse-fair/pdf/download-site/
+# Game Master material lives in the private karask/fc-gamemaster-material repository.
+# These paths are ignored so a local copy laid over this checkout is never committed here.
+/adventures/
+/output/pdf/*-gm.pdf
+/output/pdf/seven-bells-for-no-king-mobile.pdf
+/potential-worlds/**/*-gm.md
+/potential-worlds/the-crownless-realms/the-crownless-realms.pdf
+/available-images/**/originals/gm/
+/available-images/**/maps/*-gm.svg
+/available-images/859-958-npc-portraits/cast-gm.md
+/available-images/651-750-book-art/adventure-art-plan.md
